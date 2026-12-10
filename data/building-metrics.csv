@@ -1,0 +1,61 @@
+metric,variant_id,units,value,source_field_id,source_label,excel_row
+treated_floor_area,code_min_boulder_co,ft2,1851.71550955,geometry.tfa,TFA,316
+building_envelope_area,code_min_boulder_co,ft2,5493.80045456,geometry.building_envelope_area,Building Envelope Area,319
+interior_net_volume,code_min_boulder_co,ft3,19294.8949388,geometry.vn50,Vn50,318
+gross_volume,code_min_boulder_co,ft3,25083.3634204,geometry.gross_volume,Gross Volume,320
+envelope_area_to_tfa,code_min_boulder_co,ft2/ft2,2.96687068085,,,
+envelope_area_to_gross_volume,code_min_boulder_co,ft2/ft3,0.219021682319,,,
+tfa_to_gross_volume,code_min_boulder_co,ft2/ft3,0.0738224566824,,,
+window_area_north,code_min_boulder_co,ft2,35.6409000109,geometry.window_area_north,Window Area (North),321
+window_area_east,code_min_boulder_co,ft2,0,geometry.window_area_east,Window Area (East),322
+window_area_south,code_min_boulder_co,ft2,351.213181978,geometry.window_area_south,Window Area (South),323
+window_area_west,code_min_boulder_co,ft2,0,geometry.window_area_west,Window Area (West),324
+window_area_horizontal,code_min_boulder_co,ft2,0,geometry.window_area_horiz,Window Area (Horiz),325
+treated_floor_area,as_drawn,ft2,1851.71550955,geometry.tfa,TFA,316
+building_envelope_area,as_drawn,ft2,5493.80045456,geometry.building_envelope_area,Building Envelope Area,319
+interior_net_volume,as_drawn,ft3,19294.8949388,geometry.vn50,Vn50,318
+gross_volume,as_drawn,ft3,25083.3634204,geometry.gross_volume,Gross Volume,320
+envelope_area_to_tfa,as_drawn,ft2/ft2,2.96687068085,,,
+envelope_area_to_gross_volume,as_drawn,ft2/ft3,0.219021682319,,,
+tfa_to_gross_volume,as_drawn,ft2/ft3,0.0738224566824,,,
+window_area_north,as_drawn,ft2,35.6409000109,geometry.window_area_north,Window Area (North),321
+window_area_east,as_drawn,ft2,0,geometry.window_area_east,Window Area (East),322
+window_area_south,as_drawn,ft2,351.213181978,geometry.window_area_south,Window Area (South),323
+window_area_west,as_drawn,ft2,0,geometry.window_area_west,Window Area (West),324
+window_area_horizontal,as_drawn,ft2,0,geometry.window_area_horiz,Window Area (Horiz),325
+treated_floor_area,better_erv,ft2,1851.71550955,geometry.tfa,TFA,316
+building_envelope_area,better_erv,ft2,5493.80045456,geometry.building_envelope_area,Building Envelope Area,319
+interior_net_volume,better_erv,ft3,19294.8949388,geometry.vn50,Vn50,318
+gross_volume,better_erv,ft3,25083.3634204,geometry.gross_volume,Gross Volume,320
+envelope_area_to_tfa,better_erv,ft2/ft2,2.96687068085,,,
+envelope_area_to_gross_volume,better_erv,ft2/ft3,0.219021682319,,,
+tfa_to_gross_volume,better_erv,ft2/ft3,0.0738224566824,,,
+window_area_north,better_erv,ft2,35.6409000109,geometry.window_area_north,Window Area (North),321
+window_area_east,better_erv,ft2,0,geometry.window_area_east,Window Area (East),322
+window_area_south,better_erv,ft2,351.213181978,geometry.window_area_south,Window Area (South),323
+window_area_west,better_erv,ft2,0,geometry.window_area_west,Window Area (West),324
+window_area_horizontal,better_erv,ft2,0,geometry.window_area_horiz,Window Area (Horiz),325
+treated_floor_area,envelope,ft2,1851.71550955,geometry.tfa,TFA,316
+building_envelope_area,envelope,ft2,5493.80045456,geometry.building_envelope_area,Building Envelope Area,319
+interior_net_volume,envelope,ft3,19294.8949388,geometry.vn50,Vn50,318
+gross_volume,envelope,ft3,25083.3634204,geometry.gross_volume,Gross Volume,320
+envelope_area_to_tfa,envelope,ft2/ft2,2.96687068085,,,
+envelope_area_to_gross_volume,envelope,ft2/ft3,0.219021682319,,,
+tfa_to_gross_volume,envelope,ft2/ft3,0.0738224566824,,,
+window_area_north,envelope,ft2,35.6409000109,geometry.window_area_north,Window Area (North),321
+window_area_east,envelope,ft2,0,geometry.window_area_east,Window Area (East),322
+window_area_south,envelope,ft2,351.213181978,geometry.window_area_south,Window Area (South),323
+window_area_west,envelope,ft2,0,geometry.window_area_west,Window Area (West),324
+window_area_horizontal,envelope,ft2,0,geometry.window_area_horiz,Window Area (Horiz),325
+treated_floor_area,hp_windows,ft2,1851.71550955,geometry.tfa,TFA,316
+building_envelope_area,hp_windows,ft2,5493.80045456,geometry.building_envelope_area,Building Envelope Area,319
+interior_net_volume,hp_windows,ft3,19294.8949388,geometry.vn50,Vn50,318
+gross_volume,hp_windows,ft3,25083.3634204,geometry.gross_volume,Gross Volume,320
+envelope_area_to_tfa,hp_windows,ft2/ft2,2.96687068085,,,
+envelope_area_to_gross_volume,hp_windows,ft2/ft3,0.219021682319,,,
+tfa_to_gross_volume,hp_windows,ft2/ft3,0.0738224566824,,,
+window_area_north,hp_windows,ft2,35.6409000109,geometry.window_area_north,Window Area (North),321
+window_area_east,hp_windows,ft2,0,geometry.window_area_east,Window Area (East),322
+window_area_south,hp_windows,ft2,351.213181978,geometry.window_area_south,Window Area (South),323
+window_area_west,hp_windows,ft2,0,geometry.window_area_west,Window Area (West),324
+window_area_horizontal,hp_windows,ft2,0,geometry.window_area_horiz,Window Area (Horiz),325

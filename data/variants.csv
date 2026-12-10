@@ -1,0 +1,881 @@
+section,field_id,phpp_label,variant_id,variant_name,datatype,units,value,excel_row
+geometry,geometry.tfa,TFA,code_min_boulder_co,Code Min (Boulder Co.),TFA,m2,172.03,316
+geometry,geometry.tfa,TFA,as_drawn,As-Drawn,TFA,m2,172.03,316
+geometry,geometry.tfa,TFA,better_erv,+Better ERV,TFA,m2,172.03,316
+geometry,geometry.tfa,TFA,envelope,+Envelope,TFA,m2,172.03,316
+geometry,geometry.tfa,TFA,hp_windows,+HP windows,TFA,m2,172.03,316
+geometry,geometry.vv,VV,code_min_boulder_co,Code Min (Boulder Co.),VV,m3,546.370580013,317
+geometry,geometry.vv,VV,as_drawn,As-Drawn,VV,m3,546.370580013,317
+geometry,geometry.vv,VV,better_erv,+Better ERV,VV,m3,546.370580013,317
+geometry,geometry.vv,VV,envelope,+Envelope,VV,m3,546.370580013,317
+geometry,geometry.vv,VV,hp_windows,+HP windows,VV,m3,546.370580013,317
+geometry,geometry.vn50,Vn50,code_min_boulder_co,Code Min (Boulder Co.),Vn50,m3,546.370580013,318
+geometry,geometry.vn50,Vn50,as_drawn,As-Drawn,Vn50,m3,546.370580013,318
+geometry,geometry.vn50,Vn50,better_erv,+Better ERV,Vn50,m3,546.370580013,318
+geometry,geometry.vn50,Vn50,envelope,+Envelope,Vn50,m3,546.370580013,318
+geometry,geometry.vn50,Vn50,hp_windows,+HP windows,Vn50,m3,546.370580013,318
+geometry,geometry.building_envelope_area,Building Envelope Area,code_min_boulder_co,Code Min (Boulder Co.),Building Envelope Area,m2,510.390763226,319
+geometry,geometry.building_envelope_area,Building Envelope Area,as_drawn,As-Drawn,Building Envelope Area,m2,510.390763226,319
+geometry,geometry.building_envelope_area,Building Envelope Area,better_erv,+Better ERV,Building Envelope Area,m2,510.390763226,319
+geometry,geometry.building_envelope_area,Building Envelope Area,envelope,+Envelope,Building Envelope Area,m2,510.390763226,319
+geometry,geometry.building_envelope_area,Building Envelope Area,hp_windows,+HP windows,Building Envelope Area,m2,510.390763226,319
+geometry,geometry.gross_volume,Gross Volume,code_min_boulder_co,Code Min (Boulder Co.),Gross Volume,m3,710.281754017,320
+geometry,geometry.gross_volume,Gross Volume,as_drawn,As-Drawn,Gross Volume,m3,710.281754017,320
+geometry,geometry.gross_volume,Gross Volume,better_erv,+Better ERV,Gross Volume,m3,710.281754017,320
+geometry,geometry.gross_volume,Gross Volume,envelope,+Envelope,Gross Volume,m3,710.281754017,320
+geometry,geometry.gross_volume,Gross Volume,hp_windows,+HP windows,Gross Volume,m3,710.281754017,320
+geometry,geometry.window_area_north,Window Area (North),code_min_boulder_co,Code Min (Boulder Co.),Window Area (North),m2,3.31114795834,321
+geometry,geometry.window_area_north,Window Area (North),as_drawn,As-Drawn,Window Area (North),m2,3.31114795834,321
+geometry,geometry.window_area_north,Window Area (North),better_erv,+Better ERV,Window Area (North),m2,3.31114795834,321
+geometry,geometry.window_area_north,Window Area (North),envelope,+Envelope,Window Area (North),m2,3.31114795834,321
+geometry,geometry.window_area_north,Window Area (North),hp_windows,+HP windows,Window Area (North),m2,3.31114795834,321
+geometry,geometry.window_area_east,Window Area (East),code_min_boulder_co,Code Min (Boulder Co.),Window Area (East),m2,0,322
+geometry,geometry.window_area_east,Window Area (East),as_drawn,As-Drawn,Window Area (East),m2,0,322
+geometry,geometry.window_area_east,Window Area (East),better_erv,+Better ERV,Window Area (East),m2,0,322
+geometry,geometry.window_area_east,Window Area (East),envelope,+Envelope,Window Area (East),m2,0,322
+geometry,geometry.window_area_east,Window Area (East),hp_windows,+HP windows,Window Area (East),m2,0,322
+geometry,geometry.window_area_south,Window Area (South),code_min_boulder_co,Code Min (Boulder Co.),Window Area (South),m2,32.6287722839,323
+geometry,geometry.window_area_south,Window Area (South),as_drawn,As-Drawn,Window Area (South),m2,32.6287722839,323
+geometry,geometry.window_area_south,Window Area (South),better_erv,+Better ERV,Window Area (South),m2,32.6287722839,323
+geometry,geometry.window_area_south,Window Area (South),envelope,+Envelope,Window Area (South),m2,32.6287722839,323
+geometry,geometry.window_area_south,Window Area (South),hp_windows,+HP windows,Window Area (South),m2,32.6287722839,323
+geometry,geometry.window_area_west,Window Area (West),code_min_boulder_co,Code Min (Boulder Co.),Window Area (West),m2,0,324
+geometry,geometry.window_area_west,Window Area (West),as_drawn,As-Drawn,Window Area (West),m2,0,324
+geometry,geometry.window_area_west,Window Area (West),better_erv,+Better ERV,Window Area (West),m2,0,324
+geometry,geometry.window_area_west,Window Area (West),envelope,+Envelope,Window Area (West),m2,0,324
+geometry,geometry.window_area_west,Window Area (West),hp_windows,+HP windows,Window Area (West),m2,0,324
+geometry,geometry.window_area_horiz,Window Area (Horiz),code_min_boulder_co,Code Min (Boulder Co.),Window Area (Horiz),m2,0,325
+geometry,geometry.window_area_horiz,Window Area (Horiz),as_drawn,As-Drawn,Window Area (Horiz),m2,0,325
+geometry,geometry.window_area_horiz,Window Area (Horiz),better_erv,+Better ERV,Window Area (Horiz),m2,0,325
+geometry,geometry.window_area_horiz,Window Area (Horiz),envelope,+Envelope,Window Area (Horiz),m2,0,325
+geometry,geometry.window_area_horiz,Window Area (Horiz),hp_windows,+HP windows,Window Area (Horiz),m2,0,325
+envelope,envelope.floor_bg,FLA-1,code_min_boulder_co,Code Min (Boulder Co.),FLA-1,hr-ft2-F/Btu,11.3,328
+envelope,envelope.floor_bg,FLA-1,as_drawn,As-Drawn,FLA-1,hr-ft2-F/Btu,31.2,328
+envelope,envelope.floor_bg,FLA-1,better_erv,+Better ERV,FLA-1,hr-ft2-F/Btu,31.2,328
+envelope,envelope.floor_bg,FLA-1,envelope,+Envelope,FLA-1,hr-ft2-F/Btu,41.2,328
+envelope,envelope.floor_bg,FLA-1,hp_windows,+HP windows,FLA-1,hr-ft2-F/Btu,41.2,328
+envelope,envelope.wall_bg,FLA-2,code_min_boulder_co,Code Min (Boulder Co.),FLA-2,hr-ft2-F/Btu,35.5,329
+envelope,envelope.wall_bg,FLA-2,as_drawn,As-Drawn,FLA-2,hr-ft2-F/Btu,40.8,329
+envelope,envelope.wall_bg,FLA-2,better_erv,+Better ERV,FLA-2,hr-ft2-F/Btu,40.8,329
+envelope,envelope.wall_bg,FLA-2,envelope,+Envelope,FLA-2,hr-ft2-F/Btu,51.6,329
+envelope,envelope.wall_bg,FLA-2,hp_windows,+HP windows,FLA-2,hr-ft2-F/Btu,51.6,329
+envelope,envelope.party_wall,EWA-1,code_min_boulder_co,Code Min (Boulder Co.),EWA-1,hr-ft2-F/Btu,24.7,330
+envelope,envelope.party_wall,EWA-1,as_drawn,As-Drawn,EWA-1,hr-ft2-F/Btu,33.1,330
+envelope,envelope.party_wall,EWA-1,better_erv,+Better ERV,EWA-1,hr-ft2-F/Btu,33.1,330
+envelope,envelope.party_wall,EWA-1,envelope,+Envelope,EWA-1,hr-ft2-F/Btu,44.9,330
+envelope,envelope.party_wall,EWA-1,hp_windows,+HP windows,EWA-1,hr-ft2-F/Btu,44.9,330
+envelope,envelope.wall_ag,EWA-2,code_min_boulder_co,Code Min (Boulder Co.),EWA-2,hr-ft2-F/Btu,24.7,331
+envelope,envelope.wall_ag,EWA-2,as_drawn,As-Drawn,EWA-2,hr-ft2-F/Btu,38.8,331
+envelope,envelope.wall_ag,EWA-2,better_erv,+Better ERV,EWA-2,hr-ft2-F/Btu,38.8,331
+envelope,envelope.wall_ag,EWA-2,envelope,+Envelope,EWA-2,hr-ft2-F/Btu,50.8,331
+envelope,envelope.wall_ag,EWA-2,hp_windows,+HP windows,EWA-2,hr-ft2-F/Btu,50.8,331
+envelope,envelope.roof,EWA-3,code_min_boulder_co,Code Min (Boulder Co.),EWA-3,hr-ft2-F/Btu,16.7,332
+envelope,envelope.roof,EWA-3,as_drawn,As-Drawn,EWA-3,hr-ft2-F/Btu,16.1,332
+envelope,envelope.roof,EWA-3,better_erv,+Better ERV,EWA-3,hr-ft2-F/Btu,16.1,332
+envelope,envelope.roof,EWA-3,envelope,+Envelope,EWA-3,hr-ft2-F/Btu,25.9,332
+envelope,envelope.roof,EWA-3,hp_windows,+HP windows,EWA-3,hr-ft2-F/Btu,25.9,332
+envelope,envelope.assembly_06,EWA-4,code_min_boulder_co,Code Min (Boulder Co.),EWA-4,hr-ft2-F/Btu,16.5,333
+envelope,envelope.assembly_06,EWA-4,as_drawn,As-Drawn,EWA-4,hr-ft2-F/Btu,17,333
+envelope,envelope.assembly_06,EWA-4,better_erv,+Better ERV,EWA-4,hr-ft2-F/Btu,17,333
+envelope,envelope.assembly_06,EWA-4,envelope,+Envelope,EWA-4,hr-ft2-F/Btu,32,333
+envelope,envelope.assembly_06,EWA-4,hp_windows,+HP windows,EWA-4,hr-ft2-F/Btu,32,333
+envelope,envelope.assembly_07,RA-1,code_min_boulder_co,Code Min (Boulder Co.),RA-1,hr-ft2-F/Btu,41.7,334
+envelope,envelope.assembly_07,RA-1,as_drawn,As-Drawn,RA-1,hr-ft2-F/Btu,50.1,334
+envelope,envelope.assembly_07,RA-1,better_erv,+Better ERV,RA-1,hr-ft2-F/Btu,50.1,334
+envelope,envelope.assembly_07,RA-1,envelope,+Envelope,RA-1,hr-ft2-F/Btu,62.7,334
+envelope,envelope.assembly_07,RA-1,hp_windows,+HP windows,RA-1,hr-ft2-F/Btu,62.7,334
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),code_min_boulder_co,Code Min (Boulder Co.),Thermal Bridge Allowance (% increase),% Increase,0.2,343
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),as_drawn,As-Drawn,Thermal Bridge Allowance (% increase),% Increase,0.1,343
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),better_erv,+Better ERV,Thermal Bridge Allowance (% increase),% Increase,0.1,343
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),envelope,+Envelope,Thermal Bridge Allowance (% increase),% Increase,0.05,343
+envelope,envelope.thermal_bridge_allowance_increase,Thermal Bridge Allowance (% increase),hp_windows,+HP windows,Thermal Bridge Allowance (% increase),% Increase,0.05,343
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),code_min_boulder_co,Code Min (Boulder Co.),Volumetric Air Leakage Rate (n50),ACH@50,3,344
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),as_drawn,As-Drawn,Volumetric Air Leakage Rate (n50),ACH@50,1.0250214729,344
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),better_erv,+Better ERV,Volumetric Air Leakage Rate (n50),ACH@50,1.0250214729,344
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),envelope,+Envelope,Volumetric Air Leakage Rate (n50),ACH@50,1.0250214729,344
+envelope,envelope.volumetric_air_leakage_rate_n50,Volumetric Air Leakage Rate (n50),hp_windows,+HP windows,Volumetric Air Leakage Rate (n50),ACH@50,1.0250214729,344
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),code_min_boulder_co,Code Min (Boulder Co.),Envelope Air Leakage Rate (q50),m3/hr-m2,3.2114839416,345
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),as_drawn,As-Drawn,Envelope Air Leakage Rate (q50),m3/hr-m2,1.09728,345
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),better_erv,+Better ERV,Envelope Air Leakage Rate (q50),m3/hr-m2,1.09728,345
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),envelope,+Envelope,Envelope Air Leakage Rate (q50),m3/hr-m2,1.09728,345
+envelope,envelope.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),hp_windows,+HP windows,Envelope Air Leakage Rate (q50),m3/hr-m2,1.09728,345
+envelope,envelope.window_u_value,Window U-value,code_min_boulder_co,Code Min (Boulder Co.),Window U-value (Installed),Btu/hr-ft2-F,0.294194085335,346
+envelope,envelope.window_u_value,Window U-value,as_drawn,As-Drawn,Window U-value (Installed),Btu/hr-ft2-F,0.21915352135,346
+envelope,envelope.window_u_value,Window U-value,better_erv,+Better ERV,Window U-value (Installed),Btu/hr-ft2-F,0.21915352135,346
+envelope,envelope.window_u_value,Window U-value,envelope,+Envelope,Window U-value (Installed),Btu/hr-ft2-F,0.21915352135,346
+envelope,envelope.window_u_value,Window U-value,hp_windows,+HP windows,Window U-value (Installed),Btu/hr-ft2-F,0.161765515957,346
+envelope,envelope.window_shgc,Window SHGC,code_min_boulder_co,Code Min (Boulder Co.),Window SHGC,-,0.4,347
+envelope,envelope.window_shgc,Window SHGC,as_drawn,As-Drawn,Window SHGC,-,0.4,347
+envelope,envelope.window_shgc,Window SHGC,better_erv,+Better ERV,Window SHGC,-,0.4,347
+envelope,envelope.window_shgc,Window SHGC,envelope,+Envelope,Window SHGC,-,0.4,347
+envelope,envelope.window_shgc,Window SHGC,hp_windows,+HP windows,Window SHGC,-,0.45,347
+systems,systems.ventilation_system,Ventilation System,code_min_boulder_co,Code Min (Boulder Co.),Ventilation System,,2-Extract air unit,350
+systems,systems.ventilation_system,Ventilation System,as_drawn,As-Drawn,Ventilation System,,1-Balanced PH ventilation with HR,350
+systems,systems.ventilation_system,Ventilation System,better_erv,+Better ERV,Ventilation System,,1-Balanced PH ventilation with HR,350
+systems,systems.ventilation_system,Ventilation System,envelope,+Envelope,Ventilation System,,1-Balanced PH ventilation with HR,350
+systems,systems.ventilation_system,Ventilation System,hp_windows,+HP windows,Ventilation System,,1-Balanced PH ventilation with HR,350
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,code_min_boulder_co,Code Min (Boulder Co.),Ventilation Unit HR Efficiency,%,,351
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,as_drawn,As-Drawn,Ventilation Unit HR Efficiency,%,0.708960705094,351
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,better_erv,+Better ERV,Ventilation Unit HR Efficiency,%,0.773645843436,351
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,envelope,+Envelope,Ventilation Unit HR Efficiency,%,0.773645843436,351
+systems,systems.ventilation_unit_hr_efficiency,Ventilation Unit HR Efficiency,hp_windows,+HP windows,Ventilation Unit HR Efficiency,%,0.773645843436,351
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,code_min_boulder_co,Code Min (Boulder Co.),Ventilation Unit ER Efficiency,%,,352
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,as_drawn,As-Drawn,Ventilation Unit ER Efficiency,%,0.53,352
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,better_erv,+Better ERV,Ventilation Unit ER Efficiency,%,0.71,352
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,envelope,+Envelope,Ventilation Unit ER Efficiency,%,0.71,352
+systems,systems.ventilation_unit_er_efficiency,Ventilation Unit ER Efficiency,hp_windows,+HP windows,Ventilation Unit ER Efficiency,%,0.71,352
+systems,systems.system_hr_efficiency,System HR Efficiency,code_min_boulder_co,Code Min (Boulder Co.),System HR Efficiency,%,,353
+systems,systems.system_hr_efficiency,System HR Efficiency,as_drawn,As-Drawn,System HR Efficiency,%,0.708960705094,353
+systems,systems.system_hr_efficiency,System HR Efficiency,better_erv,+Better ERV,System HR Efficiency,%,0.773645843436,353
+systems,systems.system_hr_efficiency,System HR Efficiency,envelope,+Envelope,System HR Efficiency,%,0.773645843436,353
+systems,systems.system_hr_efficiency,System HR Efficiency,hp_windows,+HP windows,System HR Efficiency,%,0.773645843436,353
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),code_min_boulder_co,Code Min (Boulder Co.),Cold Air Duct Length (ea),m,5,354
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),as_drawn,As-Drawn,Cold Air Duct Length (ea),m,4.8768,354
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),better_erv,+Better ERV,Cold Air Duct Length (ea),m,4.8768,354
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),envelope,+Envelope,Cold Air Duct Length (ea),m,4.8768,354
+systems,systems.cold_air_duct_length_ea,Cold Air Duct Length (ea),hp_windows,+HP windows,Cold Air Duct Length (ea),m,4.8768,354
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,code_min_boulder_co,Code Min (Boulder Co.),Cold Air Duct Insulation Thickness,mm,52,355
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,as_drawn,As-Drawn,Cold Air Duct Insulation Thickness,mm,50.8,355
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,better_erv,+Better ERV,Cold Air Duct Insulation Thickness,mm,50.8,355
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,envelope,+Envelope,Cold Air Duct Insulation Thickness,mm,50.8,355
+systems,systems.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,hp_windows,+HP windows,Cold Air Duct Insulation Thickness,mm,50.8,355
+systems,systems.heating_system,Heating System,code_min_boulder_co,Code Min (Boulder Co.),Heating System,,Heat pump(s),356
+systems,systems.heating_system,Heating System,as_drawn,As-Drawn,Heating System,,Heat pump(s),356
+systems,systems.heating_system,Heating System,better_erv,+Better ERV,Heating System,,Heat pump(s),356
+systems,systems.heating_system,Heating System,envelope,+Envelope,Heating System,,Heat pump(s),356
+systems,systems.heating_system,Heating System,hp_windows,+HP windows,Heating System,,Heat pump(s),356
+systems,systems.cooling_system,Cooling System,code_min_boulder_co,Code Min (Boulder Co.),Cooling System,,Elec. Heat Pump,357
+systems,systems.cooling_system,Cooling System,as_drawn,As-Drawn,Cooling System,,Elec. Heat Pump,357
+systems,systems.cooling_system,Cooling System,better_erv,+Better ERV,Cooling System,,Elec. Heat Pump,357
+systems,systems.cooling_system,Cooling System,envelope,+Envelope,Cooling System,,Elec. Heat Pump,357
+systems,systems.cooling_system,Cooling System,hp_windows,+HP windows,Cooling System,,Elec. Heat Pump,357
+systems,systems.dhw_system,DHW System,code_min_boulder_co,Code Min (Boulder Co.),DHW System,,Heat pump(s),358
+systems,systems.dhw_system,DHW System,as_drawn,As-Drawn,DHW System,,Heat pump(s),358
+systems,systems.dhw_system,DHW System,better_erv,+Better ERV,DHW System,,Heat pump(s),358
+systems,systems.dhw_system,DHW System,envelope,+Envelope,DHW System,,Heat pump(s),358
+systems,systems.dhw_system,DHW System,hp_windows,+HP windows,DHW System,,Heat pump(s),358
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,code_min_boulder_co,Code Min (Boulder Co.),Heat Demand Limit,kWh/m2,32.4922892158,363
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,as_drawn,As-Drawn,Heat Demand Limit,kWh/m2,32.4922892158,363
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,better_erv,+Better ERV,Heat Demand Limit,kWh/m2,32.4922892158,363
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,envelope,+Envelope,Heat Demand Limit,kWh/m2,32.4922892158,363
+certification_limits,certification_limits.heat_demand_limit,Heat Demand Limit,hp_windows,+HP windows,Heat Demand Limit,kWh/m2,32.4922892158,363
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,code_min_boulder_co,Code Min (Boulder Co.),Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,as_drawn,As-Drawn,Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,better_erv,+Better ERV,Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,envelope,+Envelope,Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.sensible_cooling_demand_limit,Sensible Cooling Demand Limit,hp_windows,+HP windows,Sensible Cooling Demand Limit,kWh/m2,15,364
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,code_min_boulder_co,Code Min (Boulder Co.),Latent Cooling Demand Limit,kWh/m2,7.7130565392,365
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,as_drawn,As-Drawn,Latent Cooling Demand Limit,kWh/m2,7.7130565392,365
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,better_erv,+Better ERV,Latent Cooling Demand Limit,kWh/m2,7.7130565392,365
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,envelope,+Envelope,Latent Cooling Demand Limit,kWh/m2,7.7130565392,365
+certification_limits,certification_limits.latent_cooling_demand_limit,Latent Cooling Demand Limit,hp_windows,+HP windows,Latent Cooling Demand Limit,kWh/m2,7.7130565392,365
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,code_min_boulder_co,Code Min (Boulder Co.),Total Cooling Demand Limit,kWh/m2,22.7130565392,366
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,as_drawn,As-Drawn,Total Cooling Demand Limit,kWh/m2,22.7130565392,366
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,better_erv,+Better ERV,Total Cooling Demand Limit,kWh/m2,22.7130565392,366
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,envelope,+Envelope,Total Cooling Demand Limit,kWh/m2,22.7130565392,366
+certification_limits,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,hp_windows,+HP windows,Total Cooling Demand Limit,kWh/m2,22.7130565392,366
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,code_min_boulder_co,Code Min (Boulder Co.),Peak Heat Load Limit,W/m2,23.659433895,367
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,as_drawn,As-Drawn,Peak Heat Load Limit,W/m2,23.659433895,367
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,better_erv,+Better ERV,Peak Heat Load Limit,W/m2,23.659433895,367
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,envelope,+Envelope,Peak Heat Load Limit,W/m2,23.659433895,367
+certification_limits,certification_limits.peak_heat_load_limit,Peak Heat Load Limit,hp_windows,+HP windows,Peak Heat Load Limit,W/m2,23.659433895,367
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,code_min_boulder_co,Code Min (Boulder Co.),Peak Cooling Load Limit,W/m2,9.1483144394,368
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,as_drawn,As-Drawn,Peak Cooling Load Limit,W/m2,9.1483144394,368
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,better_erv,+Better ERV,Peak Cooling Load Limit,W/m2,9.1483144394,368
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,envelope,+Envelope,Peak Cooling Load Limit,W/m2,9.1483144394,368
+certification_limits,certification_limits.peak_cooling_load_limit,Peak Cooling Load Limit,hp_windows,+HP windows,Peak Cooling Load Limit,W/m2,9.1483144394,368
+certification_limits,certification_limits.pe_limit,PE Limit,code_min_boulder_co,Code Min (Boulder Co.),PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.pe_limit,PE Limit,as_drawn,As-Drawn,PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.pe_limit,PE Limit,better_erv,+Better ERV,PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.pe_limit,PE Limit,envelope,+Envelope,PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.pe_limit,PE Limit,hp_windows,+HP windows,PE Limit,kWh/m2,0,369
+certification_limits,certification_limits.per_limit,PER Limit,code_min_boulder_co,Code Min (Boulder Co.),PER Limit,kWh/m2,0,370
+certification_limits,certification_limits.per_limit,PER Limit,as_drawn,As-Drawn,PER Limit,kWh/m2,0,370
+certification_limits,certification_limits.per_limit,PER Limit,better_erv,+Better ERV,PER Limit,kWh/m2,0,370
+certification_limits,certification_limits.per_limit,PER Limit,envelope,+Envelope,PER Limit,kWh/m2,0,370
+certification_limits,certification_limits.per_limit,PER Limit,hp_windows,+HP windows,PER Limit,kWh/m2,0,370
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,code_min_boulder_co,Code Min (Boulder Co.),PHIUS Net Source Energy Limit,kWh/m2,102.017090042,371
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,as_drawn,As-Drawn,PHIUS Net Source Energy Limit,kWh/m2,102.017090042,371
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,better_erv,+Better ERV,PHIUS Net Source Energy Limit,kWh/m2,102.017090042,371
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,envelope,+Envelope,PHIUS Net Source Energy Limit,kWh/m2,102.017090042,371
+certification_limits,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,hp_windows,+HP windows,PHIUS Net Source Energy Limit,kWh/m2,102.017090042,371
+heating_demand,heating_demand.walls_ag,Walls (AG),code_min_boulder_co,Code Min (Boulder Co.),Walls (AG),kWh,7346.63631131,376
+heating_demand,heating_demand.walls_ag,Walls (AG),as_drawn,As-Drawn,Walls (AG),kWh,5844.92333637,376
+heating_demand,heating_demand.walls_ag,Walls (AG),better_erv,+Better ERV,Walls (AG),kWh,5857.01956385,376
+heating_demand,heating_demand.walls_ag,Walls (AG),envelope,+Envelope,Walls (AG),kWh,4097.94544991,376
+heating_demand,heating_demand.walls_ag,Walls (AG),hp_windows,+HP windows,Walls (AG),kWh,4117.52981255,376
+heating_demand,heating_demand.walls_bg,Walls (BG),code_min_boulder_co,Code Min (Boulder Co.),Walls (BG),kWh,607.936966053,377
+heating_demand,heating_demand.walls_bg,Walls (BG),as_drawn,As-Drawn,Walls (BG),kWh,590.056467051,377
+heating_demand,heating_demand.walls_bg,Walls (BG),better_erv,+Better ERV,Walls (BG),kWh,590.056467051,377
+heating_demand,heating_demand.walls_bg,Walls (BG),envelope,+Envelope,Walls (BG),kWh,313.467498121,377
+heating_demand,heating_demand.walls_bg,Walls (BG),hp_windows,+HP windows,Walls (BG),kWh,313.467498121,377
+heating_demand,heating_demand.roofs,Roofs,code_min_boulder_co,Code Min (Boulder Co.),Roofs,kWh,1609.56290784,378
+heating_demand,heating_demand.roofs,Roofs,as_drawn,As-Drawn,Roofs,kWh,1349.91396119,378
+heating_demand,heating_demand.roofs,Roofs,better_erv,+Better ERV,Roofs,kWh,1352.70764477,378
+heating_demand,heating_demand.roofs,Roofs,envelope,+Envelope,Roofs,kWh,1070.66981357,378
+heating_demand,heating_demand.roofs,Roofs,hp_windows,+HP windows,Roofs,kWh,1075.78661812,378
+heating_demand,heating_demand.floor_slabs,Floor Slabs,code_min_boulder_co,Code Min (Boulder Co.),Floor Slabs,kWh,2034.45507621,379
+heating_demand,heating_demand.floor_slabs,Floor Slabs,as_drawn,As-Drawn,Floor Slabs,kWh,736.837896193,379
+heating_demand,heating_demand.floor_slabs,Floor Slabs,better_erv,+Better ERV,Floor Slabs,kWh,736.837896193,379
+heating_demand,heating_demand.floor_slabs,Floor Slabs,envelope,+Envelope,Floor Slabs,kWh,557.993746632,379
+heating_demand,heating_demand.floor_slabs,Floor Slabs,hp_windows,+HP windows,Floor Slabs,kWh,557.993746632,379
+heating_demand,heating_demand.windows,Windows,code_min_boulder_co,Code Min (Boulder Co.),Windows,kWh,7030.23010586,383
+heating_demand,heating_demand.windows,Windows,as_drawn,As-Drawn,Windows,kWh,5276.96071286,383
+heating_demand,heating_demand.windows,Windows,better_erv,+Better ERV,Windows,kWh,5287.88152628,383
+heating_demand,heating_demand.windows,Windows,envelope,+Envelope,Windows,kWh,5237.97167051,383
+heating_demand,heating_demand.windows,Windows,hp_windows,+HP windows,Windows,kWh,3884.82284154,383
+heating_demand,heating_demand.exterior_door,Exterior door,code_min_boulder_co,Code Min (Boulder Co.),Exterior door,kWh,,384
+heating_demand,heating_demand.exterior_door,Exterior door,as_drawn,As-Drawn,Exterior door,kWh,,384
+heating_demand,heating_demand.exterior_door,Exterior door,better_erv,+Better ERV,Exterior door,kWh,,384
+heating_demand,heating_demand.exterior_door,Exterior door,envelope,+Envelope,Exterior door,kWh,,384
+heating_demand,heating_demand.exterior_door,Exterior door,hp_windows,+HP windows,Exterior door,kWh,,384
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,code_min_boulder_co,Code Min (Boulder Co.),Thermal Bridges,kWh,3765.55125443,385
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,as_drawn,As-Drawn,Thermal Bridges,kWh,1425.28876492,385
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,better_erv,+Better ERV,Thermal Bridges,kWh,1428.2384387,385
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,envelope,+Envelope,Thermal Bridges,kWh,583.78336931,385
+heating_demand,heating_demand.thermal_bridges,Thermal Bridges,hp_windows,+HP windows,Thermal Bridges,kWh,517.664237351,385
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),code_min_boulder_co,Code Min (Boulder Co.),TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),as_drawn,As-Drawn,TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),better_erv,+Better ERV,TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),envelope,+Envelope,TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_perimeter,TB (Perimeter),hp_windows,+HP windows,TB (Perimeter),kWh,,386
+heating_demand,heating_demand.tb_bg,TB (BG),code_min_boulder_co,Code Min (Boulder Co.),TB (BG),kWh,,387
+heating_demand,heating_demand.tb_bg,TB (BG),as_drawn,As-Drawn,TB (BG),kWh,,387
+heating_demand,heating_demand.tb_bg,TB (BG),better_erv,+Better ERV,TB (BG),kWh,,387
+heating_demand,heating_demand.tb_bg,TB (BG),envelope,+Envelope,TB (BG),kWh,,387
+heating_demand,heating_demand.tb_bg,TB (BG),hp_windows,+HP windows,TB (BG),kWh,,387
+heating_demand,heating_demand.ventilation,Ventilation,code_min_boulder_co,Code Min (Boulder Co.),Ventilation,kWh,9011.60916804,388
+heating_demand,heating_demand.ventilation,Ventilation,as_drawn,As-Drawn,Ventilation,kWh,3836.993626,388
+heating_demand,heating_demand.ventilation,Ventilation,better_erv,+Better ERV,Ventilation,kWh,3330.35000606,388
+heating_demand,heating_demand.ventilation,Ventilation,envelope,+Envelope,Ventilation,kWh,3298.91638039,388
+heating_demand,heating_demand.ventilation,Ventilation,hp_windows,+HP windows,Ventilation,kWh,3314.68212825,388
+heating_demand,heating_demand.heating_demand,Heating Demand,code_min_boulder_co,Code Min (Boulder Co.),Heating Demand,kWh,21512.1128869,389
+heating_demand,heating_demand.heating_demand,Heating Demand,as_drawn,As-Drawn,Heating Demand,kWh,9743.96882247,389
+heating_demand,heating_demand.heating_demand,Heating Demand,better_erv,+Better ERV,Heating Demand,kWh,9287.27859538,389
+heating_demand,heating_demand.heating_demand,Heating Demand,envelope,+Envelope,Heating Demand,kWh,6385.65973214,389
+heating_demand,heating_demand.heating_demand,Heating Demand,hp_windows,+HP windows,Heating Demand,kWh,5222.85653765,389
+heating_demand,heating_demand.north,North,code_min_boulder_co,Code Min (Boulder Co.),North,kWh,80.3555851699,390
+heating_demand,heating_demand.north,North,as_drawn,As-Drawn,North,kWh,91.7204951003,390
+heating_demand,heating_demand.north,North,better_erv,+Better ERV,North,kWh,91.7204951003,390
+heating_demand,heating_demand.north,North,envelope,+Envelope,North,kWh,91.7204951003,390
+heating_demand,heating_demand.north,North,hp_windows,+HP windows,North,kWh,83.1862356827,390
+heating_demand,heating_demand.east,East,code_min_boulder_co,Code Min (Boulder Co.),East,kWh,0,391
+heating_demand,heating_demand.east,East,as_drawn,As-Drawn,East,kWh,0,391
+heating_demand,heating_demand.east,East,better_erv,+Better ERV,East,kWh,0,391
+heating_demand,heating_demand.east,East,envelope,+Envelope,East,kWh,0,391
+heating_demand,heating_demand.east,East,hp_windows,+HP windows,East,kWh,0,391
+heating_demand,heating_demand.south,South,code_min_boulder_co,Code Min (Boulder Co.),South,kWh,5043.49370897,392
+heating_demand,heating_demand.south,South,as_drawn,As-Drawn,South,kWh,5464.68530474,392
+heating_demand,heating_demand.south,South,better_erv,+Better ERV,South,kWh,5464.68530474,392
+heating_demand,heating_demand.south,South,envelope,+Envelope,South,kWh,5464.68530474,392
+heating_demand,heating_demand.south,South,hp_windows,+HP windows,South,kWh,5390.09337151,392
+heating_demand,heating_demand.west,West,code_min_boulder_co,Code Min (Boulder Co.),West,kWh,0,393
+heating_demand,heating_demand.west,West,as_drawn,As-Drawn,West,kWh,0,393
+heating_demand,heating_demand.west,West,better_erv,+Better ERV,West,kWh,0,393
+heating_demand,heating_demand.west,West,envelope,+Envelope,West,kWh,0,393
+heating_demand,heating_demand.west,West,hp_windows,+HP windows,West,kWh,0,393
+heating_demand,heating_demand.horizontal,Horizontal,code_min_boulder_co,Code Min (Boulder Co.),Horizontal,kWh,0,394
+heating_demand,heating_demand.horizontal,Horizontal,as_drawn,As-Drawn,Horizontal,kWh,0,394
+heating_demand,heating_demand.horizontal,Horizontal,better_erv,+Better ERV,Horizontal,kWh,0,394
+heating_demand,heating_demand.horizontal,Horizontal,envelope,+Envelope,Horizontal,kWh,0,394
+heating_demand,heating_demand.horizontal,Horizontal,hp_windows,+HP windows,Horizontal,kWh,0,394
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,code_min_boulder_co,Code Min (Boulder Co.),Sum opaque areas,kWh,2957.58690644,395
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,as_drawn,As-Drawn,Sum opaque areas,kWh,2011.65857894,395
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,better_erv,+Better ERV,Sum opaque areas,kWh,2011.65857894,395
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,envelope,+Envelope,Sum opaque areas,kWh,1421.73317171,395
+heating_demand,heating_demand.sum_opaque_areas,Sum opaque areas,hp_windows,+HP windows,Sum opaque areas,kWh,1378.94443053,395
+heating_demand,heating_demand.internal_gains,Internal Gains,code_min_boulder_co,Code Min (Boulder Co.),Internal Gains,kWh,2973.57929316,396
+heating_demand,heating_demand.internal_gains,Internal Gains,as_drawn,As-Drawn,Internal Gains,kWh,2973.57929316,396
+heating_demand,heating_demand.internal_gains,Internal Gains,better_erv,+Better ERV,Internal Gains,kWh,2973.57929316,396
+heating_demand,heating_demand.internal_gains,Internal Gains,envelope,+Envelope,Internal Gains,kWh,2973.57929316,396
+heating_demand,heating_demand.internal_gains,Internal Gains,hp_windows,+HP windows,Internal Gains,kWh,2973.57929316,396
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,code_min_boulder_co,Code Min (Boulder Co.),Cooling Demand,kWh,256.747910864,399
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,as_drawn,As-Drawn,Cooling Demand,kWh,485.058296689,399
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,better_erv,+Better ERV,Cooling Demand,kWh,507.912849561,399
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,envelope,+Envelope,Cooling Demand,kWh,672.016206724,399
+cooling_demand,cooling_demand.cooling_demand_2,Cooling Demand,hp_windows,+HP windows,Cooling Demand,kWh,805.398759553,399
+cooling_demand,cooling_demand.walls_ag,Walls (AG),code_min_boulder_co,Code Min (Boulder Co.),Walls (AG),kWh,10691.2839463,400
+cooling_demand,cooling_demand.walls_ag,Walls (AG),as_drawn,As-Drawn,Walls (AG),kWh,8427.19007024,400
+cooling_demand,cooling_demand.walls_ag,Walls (AG),better_erv,+Better ERV,Walls (AG),kWh,8427.19007024,400
+cooling_demand,cooling_demand.walls_ag,Walls (AG),envelope,+Envelope,Walls (AG),kWh,5913.59972505,400
+cooling_demand,cooling_demand.walls_ag,Walls (AG),hp_windows,+HP windows,Walls (AG),kWh,5959.18725489,400
+cooling_demand,cooling_demand.walls_bg,Walls (BG),code_min_boulder_co,Code Min (Boulder Co.),Walls (BG),kWh,984.169075193,401
+cooling_demand,cooling_demand.walls_bg,Walls (BG),as_drawn,As-Drawn,Walls (BG),kWh,955.222925923,401
+cooling_demand,cooling_demand.walls_bg,Walls (BG),better_erv,+Better ERV,Walls (BG),kWh,955.222925923,401
+cooling_demand,cooling_demand.walls_bg,Walls (BG),envelope,+Envelope,Walls (BG),kWh,507.462179397,401
+cooling_demand,cooling_demand.walls_bg,Walls (BG),hp_windows,+HP windows,Walls (BG),kWh,507.462179397,401
+cooling_demand,cooling_demand.roofs,Roofs,code_min_boulder_co,Code Min (Boulder Co.),Roofs,kWh,2342.33645821,402
+cooling_demand,cooling_demand.roofs,Roofs,as_drawn,As-Drawn,Roofs,kWh,1946.30123865,402
+cooling_demand,cooling_demand.roofs,Roofs,better_erv,+Better ERV,Roofs,kWh,1946.30123865,402
+cooling_demand,cooling_demand.roofs,Roofs,envelope,+Envelope,Roofs,kWh,1545.04563141,402
+cooling_demand,cooling_demand.roofs,Roofs,hp_windows,+HP windows,Roofs,kWh,1556.95628095,402
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,code_min_boulder_co,Code Min (Boulder Co.),Floor Slabs,kWh,3293.51212821,403
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,as_drawn,As-Drawn,Floor Slabs,kWh,1192.84253361,403
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,better_erv,+Better ERV,Floor Slabs,kWh,1192.84253361,403
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,envelope,+Envelope,Floor Slabs,kWh,903.317646814,403
+cooling_demand,cooling_demand.floor_slabs,Floor Slabs,hp_windows,+HP windows,Floor Slabs,kWh,903.317646814,403
+cooling_demand,cooling_demand.windows,Windows,code_min_boulder_co,Code Min (Boulder Co.),Windows,kWh,10230.8298771,407
+cooling_demand,cooling_demand.windows,Windows,as_drawn,As-Drawn,Windows,kWh,7608.30354159,407
+cooling_demand,cooling_demand.windows,Windows,better_erv,+Better ERV,Windows,kWh,7608.30354159,407
+cooling_demand,cooling_demand.windows,Windows,envelope,+Envelope,Windows,kWh,7558.73112739,407
+cooling_demand,cooling_demand.windows,Windows,hp_windows,+HP windows,Windows,kWh,5622.39687841,407
+cooling_demand,cooling_demand.exterior_door,Exterior door,code_min_boulder_co,Code Min (Boulder Co.),Exterior door,kWh,,408
+cooling_demand,cooling_demand.exterior_door,Exterior door,as_drawn,As-Drawn,Exterior door,kWh,,408
+cooling_demand,cooling_demand.exterior_door,Exterior door,better_erv,+Better ERV,Exterior door,kWh,,408
+cooling_demand,cooling_demand.exterior_door,Exterior door,envelope,+Envelope,Exterior door,kWh,,408
+cooling_demand,cooling_demand.exterior_door,Exterior door,hp_windows,+HP windows,Exterior door,kWh,,408
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,code_min_boulder_co,Code Min (Boulder Co.),Thermal Bridges,kWh,5479.8653383,409
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,as_drawn,As-Drawn,Thermal Bridges,kWh,2054.97636764,409
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,better_erv,+Better ERV,Thermal Bridges,kWh,2054.97636764,409
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,envelope,+Envelope,Thermal Bridges,kWh,842.437073514,409
+cooling_demand,cooling_demand.thermal_bridges,Thermal Bridges,hp_windows,+HP windows,Thermal Bridges,kWh,749.201163312,409
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),code_min_boulder_co,Code Min (Boulder Co.),TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),as_drawn,As-Drawn,TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),better_erv,+Better ERV,TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),envelope,+Envelope,TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_perimeter,TB (Perimeter),hp_windows,+HP windows,TB (Perimeter),kWh,,410
+cooling_demand,cooling_demand.tb_bg,TB (BG),code_min_boulder_co,Code Min (Boulder Co.),TB (BG),kWh,,411
+cooling_demand,cooling_demand.tb_bg,TB (BG),as_drawn,As-Drawn,TB (BG),kWh,,411
+cooling_demand,cooling_demand.tb_bg,TB (BG),better_erv,+Better ERV,TB (BG),kWh,,411
+cooling_demand,cooling_demand.tb_bg,TB (BG),envelope,+Envelope,TB (BG),kWh,,411
+cooling_demand,cooling_demand.tb_bg,TB (BG),hp_windows,+HP windows,TB (BG),kWh,,411
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),code_min_boulder_co,Code Min (Boulder Co.),Ventilation (Basic),kWh,3865.40290385,412
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),as_drawn,As-Drawn,Ventilation (Basic),kWh,2504.89120289,412
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),better_erv,+Better ERV,Ventilation (Basic),kWh,2218.58430241,412
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),envelope,+Envelope,Ventilation (Basic),kWh,2553.45809842,412
+cooling_demand,cooling_demand.ventilation_basic,Ventilation (Basic),hp_windows,+HP windows,Ventilation (Basic),kWh,2739.84132411,412
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),code_min_boulder_co,Code Min (Boulder Co.),Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),as_drawn,As-Drawn,Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),better_erv,+Better ERV,Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),envelope,+Envelope,Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),hp_windows,+HP windows,Ventilation (Addn'l),kWh,0,413
+cooling_demand,cooling_demand.north,North,code_min_boulder_co,Code Min (Boulder Co.),North,kWh,103.751550615,414
+cooling_demand,cooling_demand.north,North,as_drawn,As-Drawn,North,kWh,118.425415852,414
+cooling_demand,cooling_demand.north,North,better_erv,+Better ERV,North,kWh,118.425415852,414
+cooling_demand,cooling_demand.north,North,envelope,+Envelope,North,kWh,118.425415852,414
+cooling_demand,cooling_demand.north,North,hp_windows,+HP windows,North,kWh,107.406360412,414
+cooling_demand,cooling_demand.east,East,code_min_boulder_co,Code Min (Boulder Co.),East,kWh,0,415
+cooling_demand,cooling_demand.east,East,as_drawn,As-Drawn,East,kWh,0,415
+cooling_demand,cooling_demand.east,East,better_erv,+Better ERV,East,kWh,0,415
+cooling_demand,cooling_demand.east,East,envelope,+Envelope,East,kWh,0,415
+cooling_demand,cooling_demand.east,East,hp_windows,+HP windows,East,kWh,0,415
+cooling_demand,cooling_demand.south,South,code_min_boulder_co,Code Min (Boulder Co.),South,kWh,5849.06637446,416
+cooling_demand,cooling_demand.south,South,as_drawn,As-Drawn,South,kWh,6337.53285071,416
+cooling_demand,cooling_demand.south,South,better_erv,+Better ERV,South,kWh,6337.53285071,416
+cooling_demand,cooling_demand.south,South,envelope,+Envelope,South,kWh,6337.53285071,416
+cooling_demand,cooling_demand.south,South,hp_windows,+HP windows,South,kWh,6251.02671159,416
+cooling_demand,cooling_demand.west,West,code_min_boulder_co,Code Min (Boulder Co.),West,kWh,0,417
+cooling_demand,cooling_demand.west,West,as_drawn,As-Drawn,West,kWh,0,417
+cooling_demand,cooling_demand.west,West,better_erv,+Better ERV,West,kWh,0,417
+cooling_demand,cooling_demand.west,West,envelope,+Envelope,West,kWh,0,417
+cooling_demand,cooling_demand.west,West,hp_windows,+HP windows,West,kWh,0,417
+cooling_demand,cooling_demand.horizontal,Horizontal,code_min_boulder_co,Code Min (Boulder Co.),Horizontal,kWh,0,418
+cooling_demand,cooling_demand.horizontal,Horizontal,as_drawn,As-Drawn,Horizontal,kWh,0,418
+cooling_demand,cooling_demand.horizontal,Horizontal,better_erv,+Better ERV,Horizontal,kWh,0,418
+cooling_demand,cooling_demand.horizontal,Horizontal,envelope,+Envelope,Horizontal,kWh,0,418
+cooling_demand,cooling_demand.horizontal,Horizontal,hp_windows,+HP windows,Horizontal,kWh,0,418
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,code_min_boulder_co,Code Min (Boulder Co.),Sum opaque areas,kWh,3618.59009779,419
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,as_drawn,As-Drawn,Sum opaque areas,kWh,2455.40980493,419
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,better_erv,+Better ERV,Sum opaque areas,kWh,2455.40980493,419
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,envelope,+Envelope,Sum opaque areas,kWh,1716.91403714,419
+cooling_demand,cooling_demand.sum_opaque_areas,Sum opaque areas,hp_windows,+HP windows,Sum opaque areas,kWh,1674.70442723,419
+cooling_demand,cooling_demand.internal_gains,Internal Gains,code_min_boulder_co,Code Min (Boulder Co.),Internal Gains,kWh,5759.69750925,420
+cooling_demand,cooling_demand.internal_gains,Internal Gains,as_drawn,As-Drawn,Internal Gains,kWh,5759.69750925,420
+cooling_demand,cooling_demand.internal_gains,Internal Gains,better_erv,+Better ERV,Internal Gains,kWh,5759.69750925,420
+cooling_demand,cooling_demand.internal_gains,Internal Gains,envelope,+Envelope,Internal Gains,kWh,5759.69750925,420
+cooling_demand,cooling_demand.internal_gains,Internal Gains,hp_windows,+HP windows,Internal Gains,kWh,5759.69750925,420
+site_energy,site_energy.heating,Heating,code_min_boulder_co,Code Min (Boulder Co.),Heating,kWh,7454.51110209,423
+site_energy,site_energy.heating,Heating,as_drawn,As-Drawn,Heating,kWh,3877.3778926,423
+site_energy,site_energy.heating,Heating,better_erv,+Better ERV,Heating,kWh,3428.12770996,423
+site_energy,site_energy.heating,Heating,envelope,+Envelope,Heating,kWh,2460.92142222,423
+site_energy,site_energy.heating,Heating,hp_windows,+HP windows,Heating,kWh,2073.32035739,423
+site_energy,site_energy.cooling,Cooling,code_min_boulder_co,Code Min (Boulder Co.),Cooling,kWh,645.995615065,424
+site_energy,site_energy.cooling,Cooling,as_drawn,As-Drawn,Cooling,kWh,613.830340706,424
+site_energy,site_energy.cooling,Cooling,better_erv,+Better ERV,Cooling,kWh,412.737182149,424
+site_energy,site_energy.cooling,Cooling,envelope,+Envelope,Cooling,kWh,473.109067602,424
+site_energy,site_energy.cooling,Cooling,hp_windows,+HP windows,Cooling,kWh,523.350638628,424
+site_energy,site_energy.dhw,DHW,code_min_boulder_co,Code Min (Boulder Co.),DHW,kWh,1034.548072,425
+site_energy,site_energy.dhw,DHW,as_drawn,As-Drawn,DHW,kWh,1034.548072,425
+site_energy,site_energy.dhw,DHW,better_erv,+Better ERV,DHW,kWh,1034.548072,425
+site_energy,site_energy.dhw,DHW,envelope,+Envelope,DHW,kWh,1034.548072,425
+site_energy,site_energy.dhw,DHW,hp_windows,+HP windows,DHW,kWh,1034.548072,425
+site_energy,site_energy.dishwashing,Dishwashing,code_min_boulder_co,Code Min (Boulder Co.),Dishwashing,kWh,119.5,426
+site_energy,site_energy.dishwashing,Dishwashing,as_drawn,As-Drawn,Dishwashing,kWh,119.5,426
+site_energy,site_energy.dishwashing,Dishwashing,better_erv,+Better ERV,Dishwashing,kWh,119.5,426
+site_energy,site_energy.dishwashing,Dishwashing,envelope,+Envelope,Dishwashing,kWh,119.5,426
+site_energy,site_energy.dishwashing,Dishwashing,hp_windows,+HP windows,Dishwashing,kWh,119.5,426
+site_energy,site_energy.clothes_washing,Clothes Washing,code_min_boulder_co,Code Min (Boulder Co.),Clothes Washing,kWh,60.5,427
+site_energy,site_energy.clothes_washing,Clothes Washing,as_drawn,As-Drawn,Clothes Washing,kWh,60.5,427
+site_energy,site_energy.clothes_washing,Clothes Washing,better_erv,+Better ERV,Clothes Washing,kWh,60.5,427
+site_energy,site_energy.clothes_washing,Clothes Washing,envelope,+Envelope,Clothes Washing,kWh,60.5,427
+site_energy,site_energy.clothes_washing,Clothes Washing,hp_windows,+HP windows,Clothes Washing,kWh,60.5,427
+site_energy,site_energy.clothes_drying,Clothes Drying,code_min_boulder_co,Code Min (Boulder Co.),Clothes Drying,kWh,288.4196475,428
+site_energy,site_energy.clothes_drying,Clothes Drying,as_drawn,As-Drawn,Clothes Drying,kWh,288.4196475,428
+site_energy,site_energy.clothes_drying,Clothes Drying,better_erv,+Better ERV,Clothes Drying,kWh,288.4196475,428
+site_energy,site_energy.clothes_drying,Clothes Drying,envelope,+Envelope,Clothes Drying,kWh,288.4196475,428
+site_energy,site_energy.clothes_drying,Clothes Drying,hp_windows,+HP windows,Clothes Drying,kWh,288.4196475,428
+site_energy,site_energy.refrigerator,Refrigerator,code_min_boulder_co,Code Min (Boulder Co.),Refrigerator,kWh,445.3,429
+site_energy,site_energy.refrigerator,Refrigerator,as_drawn,As-Drawn,Refrigerator,kWh,445.3,429
+site_energy,site_energy.refrigerator,Refrigerator,better_erv,+Better ERV,Refrigerator,kWh,445.3,429
+site_energy,site_energy.refrigerator,Refrigerator,envelope,+Envelope,Refrigerator,kWh,445.3,429
+site_energy,site_energy.refrigerator,Refrigerator,hp_windows,+HP windows,Refrigerator,kWh,445.3,429
+site_energy,site_energy.cooking,Cooking,code_min_boulder_co,Code Min (Boulder Co.),Cooking,kWh,300,430
+site_energy,site_energy.cooking,Cooking,as_drawn,As-Drawn,Cooking,kWh,300,430
+site_energy,site_energy.cooking,Cooking,better_erv,+Better ERV,Cooking,kWh,300,430
+site_energy,site_energy.cooking,Cooking,envelope,+Envelope,Cooking,kWh,300,430
+site_energy,site_energy.cooking,Cooking,hp_windows,+HP windows,Cooking,kWh,300,430
+site_energy,site_energy.phi_lighting,PHI Lighting,code_min_boulder_co,Code Min (Boulder Co.),PHI Lighting,kWh,0,431
+site_energy,site_energy.phi_lighting,PHI Lighting,as_drawn,As-Drawn,PHI Lighting,kWh,0,431
+site_energy,site_energy.phi_lighting,PHI Lighting,better_erv,+Better ERV,PHI Lighting,kWh,0,431
+site_energy,site_energy.phi_lighting,PHI Lighting,envelope,+Envelope,PHI Lighting,kWh,0,431
+site_energy,site_energy.phi_lighting,PHI Lighting,hp_windows,+HP windows,PHI Lighting,kWh,0,431
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,code_min_boulder_co,Code Min (Boulder Co.),PHI Consumer Elec.,kWh,0,432
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,as_drawn,As-Drawn,PHI Consumer Elec.,kWh,0,432
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,better_erv,+Better ERV,PHI Consumer Elec.,kWh,0,432
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,envelope,+Envelope,PHI Consumer Elec.,kWh,0,432
+site_energy,site_energy.phi_consumer_elec,PHI Consumer Elec.,hp_windows,+HP windows,PHI Consumer Elec.,kWh,0,432
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,code_min_boulder_co,Code Min (Boulder Co.),PHI Small Appliances,kWh,0,433
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,as_drawn,As-Drawn,PHI Small Appliances,kWh,0,433
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,better_erv,+Better ERV,PHI Small Appliances,kWh,0,433
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,envelope,+Envelope,PHI Small Appliances,kWh,0,433
+site_energy,site_energy.phi_small_appliances,PHI Small Appliances,hp_windows,+HP windows,PHI Small Appliances,kWh,0,433
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,code_min_boulder_co,Code Min (Boulder Co.),Phius Int. Lighting,kWh,644.580482076,434
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,as_drawn,As-Drawn,Phius Int. Lighting,kWh,644.580482076,434
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,better_erv,+Better ERV,Phius Int. Lighting,kWh,644.580482076,434
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,envelope,+Envelope,Phius Int. Lighting,kWh,644.580482076,434
+site_energy,site_energy.phius_int_lighting,Phius Int. Lighting,hp_windows,+HP windows,Phius Int. Lighting,kWh,644.580482076,434
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,code_min_boulder_co,Code Min (Boulder Co.),Phius Ext. Lighting,kWh,38.510428,435
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,as_drawn,As-Drawn,Phius Ext. Lighting,kWh,38.510428,435
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,better_erv,+Better ERV,Phius Ext. Lighting,kWh,38.510428,435
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,envelope,+Envelope,Phius Ext. Lighting,kWh,38.510428,435
+site_energy,site_energy.phius_ext_lighting,Phius Ext. Lighting,hp_windows,+HP windows,Phius Ext. Lighting,kWh,38.510428,435
+site_energy,site_energy.phius_mel,Phius MEL,code_min_boulder_co,Code Min (Boulder Co.),Phius MEL,kWh,1788.3591584,436
+site_energy,site_energy.phius_mel,Phius MEL,as_drawn,As-Drawn,Phius MEL,kWh,1788.3591584,436
+site_energy,site_energy.phius_mel,Phius MEL,better_erv,+Better ERV,Phius MEL,kWh,1788.3591584,436
+site_energy,site_energy.phius_mel,Phius MEL,envelope,+Envelope,Phius MEL,kWh,1788.3591584,436
+site_energy,site_energy.phius_mel,Phius MEL,hp_windows,+HP windows,Phius MEL,kWh,1788.3591584,436
+site_energy,site_energy.aux_elec,Aux Elec,code_min_boulder_co,Code Min (Boulder Co.),Aux Elec,kWh,9.3,437
+site_energy,site_energy.aux_elec,Aux Elec,as_drawn,As-Drawn,Aux Elec,kWh,9.3,437
+site_energy,site_energy.aux_elec,Aux Elec,better_erv,+Better ERV,Aux Elec,kWh,9.3,437
+site_energy,site_energy.aux_elec,Aux Elec,envelope,+Envelope,Aux Elec,kWh,9.3,437
+site_energy,site_energy.aux_elec,Aux Elec,hp_windows,+HP windows,Aux Elec,kWh,9.3,437
+site_energy,site_energy.solar_pv,Solar PV,code_min_boulder_co,Code Min (Boulder Co.),Solar PV,kWh,0,438
+site_energy,site_energy.solar_pv,Solar PV,as_drawn,As-Drawn,Solar PV,kWh,0,438
+site_energy,site_energy.solar_pv,Solar PV,better_erv,+Better ERV,Solar PV,kWh,0,438
+site_energy,site_energy.solar_pv,Solar PV,envelope,+Envelope,Solar PV,kWh,0,438
+site_energy,site_energy.solar_pv,Solar PV,hp_windows,+HP windows,Solar PV,kWh,0,438
+primary_energy,primary_energy.heating,Heating,code_min_boulder_co,Code Min (Boulder Co.),Heating,kWh,14909.0222042,441
+primary_energy,primary_energy.heating,Heating,as_drawn,As-Drawn,Heating,kWh,7754.7557852,441
+primary_energy,primary_energy.heating,Heating,better_erv,+Better ERV,Heating,kWh,6856.25541992,441
+primary_energy,primary_energy.heating,Heating,envelope,+Envelope,Heating,kWh,4921.84284443,441
+primary_energy,primary_energy.heating,Heating,hp_windows,+HP windows,Heating,kWh,4146.64071477,441
+primary_energy,primary_energy.cooling,Cooling,code_min_boulder_co,Code Min (Boulder Co.),Cooling,kWh,1291.99123013,442
+primary_energy,primary_energy.cooling,Cooling,as_drawn,As-Drawn,Cooling,kWh,1227.66068141,442
+primary_energy,primary_energy.cooling,Cooling,better_erv,+Better ERV,Cooling,kWh,825.474364299,442
+primary_energy,primary_energy.cooling,Cooling,envelope,+Envelope,Cooling,kWh,946.218135203,442
+primary_energy,primary_energy.cooling,Cooling,hp_windows,+HP windows,Cooling,kWh,1046.70127726,442
+primary_energy,primary_energy.dhw,DHW,code_min_boulder_co,Code Min (Boulder Co.),DHW,kWh,2069.096144,443
+primary_energy,primary_energy.dhw,DHW,as_drawn,As-Drawn,DHW,kWh,2069.096144,443
+primary_energy,primary_energy.dhw,DHW,better_erv,+Better ERV,DHW,kWh,2069.096144,443
+primary_energy,primary_energy.dhw,DHW,envelope,+Envelope,DHW,kWh,2069.096144,443
+primary_energy,primary_energy.dhw,DHW,hp_windows,+HP windows,DHW,kWh,2069.096144,443
+primary_energy,primary_energy.dishwashing,Dishwashing,code_min_boulder_co,Code Min (Boulder Co.),Dishwashing,kWh,239,444
+primary_energy,primary_energy.dishwashing,Dishwashing,as_drawn,As-Drawn,Dishwashing,kWh,239,444
+primary_energy,primary_energy.dishwashing,Dishwashing,better_erv,+Better ERV,Dishwashing,kWh,239,444
+primary_energy,primary_energy.dishwashing,Dishwashing,envelope,+Envelope,Dishwashing,kWh,239,444
+primary_energy,primary_energy.dishwashing,Dishwashing,hp_windows,+HP windows,Dishwashing,kWh,239,444
+primary_energy,primary_energy.clothes_washing,Clothes Washing,code_min_boulder_co,Code Min (Boulder Co.),Clothes Washing,kWh,121,445
+primary_energy,primary_energy.clothes_washing,Clothes Washing,as_drawn,As-Drawn,Clothes Washing,kWh,121,445
+primary_energy,primary_energy.clothes_washing,Clothes Washing,better_erv,+Better ERV,Clothes Washing,kWh,121,445
+primary_energy,primary_energy.clothes_washing,Clothes Washing,envelope,+Envelope,Clothes Washing,kWh,121,445
+primary_energy,primary_energy.clothes_washing,Clothes Washing,hp_windows,+HP windows,Clothes Washing,kWh,121,445
+primary_energy,primary_energy.clothes_drying,Clothes Drying,code_min_boulder_co,Code Min (Boulder Co.),Clothes Drying,kWh,576.839295,446
+primary_energy,primary_energy.clothes_drying,Clothes Drying,as_drawn,As-Drawn,Clothes Drying,kWh,576.839295,446
+primary_energy,primary_energy.clothes_drying,Clothes Drying,better_erv,+Better ERV,Clothes Drying,kWh,576.839295,446
+primary_energy,primary_energy.clothes_drying,Clothes Drying,envelope,+Envelope,Clothes Drying,kWh,576.839295,446
+primary_energy,primary_energy.clothes_drying,Clothes Drying,hp_windows,+HP windows,Clothes Drying,kWh,576.839295,446
+primary_energy,primary_energy.refrigerator,Refrigerator,code_min_boulder_co,Code Min (Boulder Co.),Refrigerator,kWh,890.6,447
+primary_energy,primary_energy.refrigerator,Refrigerator,as_drawn,As-Drawn,Refrigerator,kWh,890.6,447
+primary_energy,primary_energy.refrigerator,Refrigerator,better_erv,+Better ERV,Refrigerator,kWh,890.6,447
+primary_energy,primary_energy.refrigerator,Refrigerator,envelope,+Envelope,Refrigerator,kWh,890.6,447
+primary_energy,primary_energy.refrigerator,Refrigerator,hp_windows,+HP windows,Refrigerator,kWh,890.6,447
+primary_energy,primary_energy.cooking,Cooking,code_min_boulder_co,Code Min (Boulder Co.),Cooking,kWh,600,448
+primary_energy,primary_energy.cooking,Cooking,as_drawn,As-Drawn,Cooking,kWh,600,448
+primary_energy,primary_energy.cooking,Cooking,better_erv,+Better ERV,Cooking,kWh,600,448
+primary_energy,primary_energy.cooking,Cooking,envelope,+Envelope,Cooking,kWh,600,448
+primary_energy,primary_energy.cooking,Cooking,hp_windows,+HP windows,Cooking,kWh,600,448
+primary_energy,primary_energy.phi_lighting,PHI Lighting,code_min_boulder_co,Code Min (Boulder Co.),PHI Lighting,kWh,0,449
+primary_energy,primary_energy.phi_lighting,PHI Lighting,as_drawn,As-Drawn,PHI Lighting,kWh,0,449
+primary_energy,primary_energy.phi_lighting,PHI Lighting,better_erv,+Better ERV,PHI Lighting,kWh,0,449
+primary_energy,primary_energy.phi_lighting,PHI Lighting,envelope,+Envelope,PHI Lighting,kWh,0,449
+primary_energy,primary_energy.phi_lighting,PHI Lighting,hp_windows,+HP windows,PHI Lighting,kWh,0,449
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,code_min_boulder_co,Code Min (Boulder Co.),PHI Consumer Elec.,kWh,0,450
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,as_drawn,As-Drawn,PHI Consumer Elec.,kWh,0,450
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,better_erv,+Better ERV,PHI Consumer Elec.,kWh,0,450
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,envelope,+Envelope,PHI Consumer Elec.,kWh,0,450
+primary_energy,primary_energy.phi_consumer_elec,PHI Consumer Elec.,hp_windows,+HP windows,PHI Consumer Elec.,kWh,0,450
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,code_min_boulder_co,Code Min (Boulder Co.),PHI Small Appliances,kWh,0,451
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,as_drawn,As-Drawn,PHI Small Appliances,kWh,0,451
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,better_erv,+Better ERV,PHI Small Appliances,kWh,0,451
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,envelope,+Envelope,PHI Small Appliances,kWh,0,451
+primary_energy,primary_energy.phi_small_appliances,PHI Small Appliances,hp_windows,+HP windows,PHI Small Appliances,kWh,0,451
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,code_min_boulder_co,Code Min (Boulder Co.),Phius Int. Lighting,kWh,1289.16096415,452
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,as_drawn,As-Drawn,Phius Int. Lighting,kWh,1289.16096415,452
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,better_erv,+Better ERV,Phius Int. Lighting,kWh,1289.16096415,452
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,envelope,+Envelope,Phius Int. Lighting,kWh,1289.16096415,452
+primary_energy,primary_energy.phius_int_lighting,Phius Int. Lighting,hp_windows,+HP windows,Phius Int. Lighting,kWh,1289.16096415,452
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,code_min_boulder_co,Code Min (Boulder Co.),Phius Ext. Lighting,kWh,77.020856,453
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,as_drawn,As-Drawn,Phius Ext. Lighting,kWh,77.020856,453
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,better_erv,+Better ERV,Phius Ext. Lighting,kWh,77.020856,453
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,envelope,+Envelope,Phius Ext. Lighting,kWh,77.020856,453
+primary_energy,primary_energy.phius_ext_lighting,Phius Ext. Lighting,hp_windows,+HP windows,Phius Ext. Lighting,kWh,77.020856,453
+primary_energy,primary_energy.phius_mel,Phius MEL,code_min_boulder_co,Code Min (Boulder Co.),Phius MEL,kWh,3576.7183168,454
+primary_energy,primary_energy.phius_mel,Phius MEL,as_drawn,As-Drawn,Phius MEL,kWh,3576.7183168,454
+primary_energy,primary_energy.phius_mel,Phius MEL,better_erv,+Better ERV,Phius MEL,kWh,3576.7183168,454
+primary_energy,primary_energy.phius_mel,Phius MEL,envelope,+Envelope,Phius MEL,kWh,3576.7183168,454
+primary_energy,primary_energy.phius_mel,Phius MEL,hp_windows,+HP windows,Phius MEL,kWh,3576.7183168,454
+primary_energy,primary_energy.aux_elec,Aux Elec,code_min_boulder_co,Code Min (Boulder Co.),Aux Elec,kWh,18.6,455
+primary_energy,primary_energy.aux_elec,Aux Elec,as_drawn,As-Drawn,Aux Elec,kWh,18.6,455
+primary_energy,primary_energy.aux_elec,Aux Elec,better_erv,+Better ERV,Aux Elec,kWh,18.6,455
+primary_energy,primary_energy.aux_elec,Aux Elec,envelope,+Envelope,Aux Elec,kWh,18.6,455
+primary_energy,primary_energy.aux_elec,Aux Elec,hp_windows,+HP windows,Aux Elec,kWh,18.6,455
+primary_energy,primary_energy.solar_pv,Solar PV,code_min_boulder_co,Code Min (Boulder Co.),Solar PV,kWh,0,456
+primary_energy,primary_energy.solar_pv,Solar PV,as_drawn,As-Drawn,Solar PV,kWh,0,456
+primary_energy,primary_energy.solar_pv,Solar PV,better_erv,+Better ERV,Solar PV,kWh,0,456
+primary_energy,primary_energy.solar_pv,Solar PV,envelope,+Envelope,Solar PV,kWh,0,456
+primary_energy,primary_energy.solar_pv,Solar PV,hp_windows,+HP windows,Solar PV,kWh,0,456
+certification_results,certification_results.heat_demand,Heat Demand,code_min_boulder_co,Code Min (Boulder Co.),Heat Demand,kWh/m2,125.048612957,459
+certification_results,certification_results.heat_demand,Heat Demand,as_drawn,As-Drawn,Heat Demand,kWh/m2,56.641102264,459
+certification_results,certification_results.heat_demand,Heat Demand,better_erv,+Better ERV,Heat Demand,kWh/m2,53.9863895563,459
+certification_results,certification_results.heat_demand,Heat Demand,envelope,+Envelope,Heat Demand,kWh/m2,37.1194543518,459
+certification_results,certification_results.heat_demand,Heat Demand,hp_windows,+HP windows,Heat Demand,kWh/m2,30.3601496114,459
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,code_min_boulder_co,Code Min (Boulder Co.),Sensible Cooling Demand,kWh/m2,1.49246009919,460
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,as_drawn,As-Drawn,Sensible Cooling Demand,kWh/m2,2.81961458286,460
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,better_erv,+Better ERV,Sensible Cooling Demand,kWh/m2,2.95246671837,460
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,envelope,+Envelope,Sensible Cooling Demand,kWh/m2,3.9063896223,460
+certification_results,certification_results.sensible_cooling_demand,Sensible Cooling Demand,hp_windows,+HP windows,Sensible Cooling Demand,kWh/m2,4.68173434606,460
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,code_min_boulder_co,Code Min (Boulder Co.),Latent Cooling Demand,kWh/m2,0,461
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,as_drawn,As-Drawn,Latent Cooling Demand,kWh/m2,0,461
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,better_erv,+Better ERV,Latent Cooling Demand,kWh/m2,0,461
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,envelope,+Envelope,Latent Cooling Demand,kWh/m2,0,461
+certification_results,certification_results.latent_cooling_demand,Latent Cooling Demand,hp_windows,+HP windows,Latent Cooling Demand,kWh/m2,0,461
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,code_min_boulder_co,Code Min (Boulder Co.),Total Cooling Demand,kWh/m2,1.49246009919,462
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,as_drawn,As-Drawn,Total Cooling Demand,kWh/m2,2.81961458286,462
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,better_erv,+Better ERV,Total Cooling Demand,kWh/m2,2.95246671837,462
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,envelope,+Envelope,Total Cooling Demand,kWh/m2,3.9063896223,462
+certification_results,certification_results.total_cooling_demand,Total Cooling Demand,hp_windows,+HP windows,Total Cooling Demand,kWh/m2,4.68173434606,462
+certification_results,certification_results.peak_heat_load,Peak Heat Load,code_min_boulder_co,Code Min (Boulder Co.),Peak Heat Load,W/m2,54.652093123,463
+certification_results,certification_results.peak_heat_load,Peak Heat Load,as_drawn,As-Drawn,Peak Heat Load,W/m2,30.0794081918,463
+certification_results,certification_results.peak_heat_load,Peak Heat Load,better_erv,+Better ERV,Peak Heat Load,W/m2,29.1740825866,463
+certification_results,certification_results.peak_heat_load,Peak Heat Load,envelope,+Envelope,Peak Heat Load,W/m2,23.3659342388,463
+certification_results,certification_results.peak_heat_load,Peak Heat Load,hp_windows,+HP windows,Peak Heat Load,W/m2,20.9039774693,463
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,code_min_boulder_co,Code Min (Boulder Co.),Peak Cooling Load,W/m2,1.66146573656,464
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,as_drawn,As-Drawn,Peak Cooling Load,W/m2,3.37549706554,464
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,better_erv,+Better ERV,Peak Cooling Load,W/m2,3.46252769959,464
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,envelope,+Envelope,Peak Cooling Load,W/m2,3.68756939875,464
+certification_results,certification_results.peak_cooling_load,Peak Cooling Load,hp_windows,+HP windows,Peak Cooling Load,W/m2,3.87814582587,464
+certification_results,certification_results.pe_demand,PE Demand,code_min_boulder_co,Code Min (Boulder Co.),PE Demand,kWh/m2,149.387019766,465
+certification_results,certification_results.pe_demand,PE Demand,as_drawn,As-Drawn,PE Demand,kWh/m2,107.42575157,465
+certification_results,certification_results.pe_demand,PE Demand,better_erv,+Better ERV,PE Demand,kWh/m2,99.864938442,465
+certification_results,certification_results.pe_demand,PE Demand,envelope,+Envelope,PE Demand,kWh/m2,89.3221912201,465
+certification_results,certification_results.pe_demand,PE Demand,hp_windows,+HP windows,PE Demand,kWh/m2,85.4000904957,465
+certification_results,certification_results.per_demand,PER Demand,code_min_boulder_co,Code Min (Boulder Co.),PER Demand,kWh/m2,110.876767173,466
+certification_results,certification_results.per_demand,PER Demand,as_drawn,As-Drawn,PER Demand,kWh/m2,70.2377884469,466
+certification_results,certification_results.per_demand,PER Demand,better_erv,+Better ERV,PER Demand,kWh/m2,64.7627787748,466
+certification_results,certification_results.per_demand,PER Demand,envelope,+Envelope,PER Demand,kWh/m2,56.431544042,466
+certification_results,certification_results.per_demand,PER Demand,hp_windows,+HP windows,PER Demand,kWh/m2,53.2753505609,466
+airtightness,airtightness.nv_system,"nV,system",code_min_boulder_co,Code Min (Boulder Co.),nV system,%,0.379374960013,470
+airtightness,airtightness.nv_system,"nV,system",as_drawn,As-Drawn,nV system,%,0.373155698374,470
+airtightness,airtightness.nv_system,"nV,system",better_erv,+Better ERV,nV system,%,0.373155698374,470
+airtightness,airtightness.nv_system,"nV,system",envelope,+Envelope,nV system,%,0.373155698374,470
+airtightness,airtightness.nv_system,"nV,system",hp_windows,+HP windows,nV system,%,0.373155698374,470
+airtightness,airtightness.hhr,hHR,code_min_boulder_co,Code Min (Boulder Co.),hHR,%,0,471
+airtightness,airtightness.hhr,hHR,as_drawn,As-Drawn,hHR,%,0.708960705094,471
+airtightness,airtightness.hhr,hHR,better_erv,+Better ERV,hHR,%,0.773645843436,471
+airtightness,airtightness.hhr,hHR,envelope,+Envelope,hHR,%,0.773645843436,471
+airtightness,airtightness.hhr,hHR,hp_windows,+HP windows,hHR,%,0.773645843436,471
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",code_min_boulder_co,Code Min (Boulder Co.),Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",as_drawn,As-Drawn,Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",better_erv,+Better ERV,Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",envelope,+Envelope,Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_e,"Wind protection coefficient, e",hp_windows,+HP windows,Wind protection coefficient  e,,0.07,472
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",code_min_boulder_co,Code Min (Boulder Co.),Wind protection coefficient  f,,15,473
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",as_drawn,As-Drawn,Wind protection coefficient  f,,15,473
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",better_erv,+Better ERV,Wind protection coefficient  f,,15,473
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",envelope,+Envelope,Wind protection coefficient  f,,15,473
+airtightness,airtightness.wind_protection_coefficient_f,"Wind protection coefficient, f",hp_windows,+HP windows,Wind protection coefficient  f,,15,473
+airtightness,airtightness.vn50,Vn50,code_min_boulder_co,Code Min (Boulder Co.),Vn50,m3,546.370580013,474
+airtightness,airtightness.vn50,Vn50,as_drawn,As-Drawn,Vn50,m3,546.370580013,474
+airtightness,airtightness.vn50,Vn50,better_erv,+Better ERV,Vn50,m3,546.370580013,474
+airtightness,airtightness.vn50,Vn50,envelope,+Envelope,Vn50,m3,546.370580013,474
+airtightness,airtightness.vn50,Vn50,hp_windows,+HP windows,Vn50,m3,546.370580013,474
+airtightness,airtightness.vv,VV,code_min_boulder_co,Code Min (Boulder Co.),VV,m3,546.370580013,475
+airtightness,airtightness.vv,VV,as_drawn,As-Drawn,VV,m3,546.370580013,475
+airtightness,airtightness.vv,VV,better_erv,+Better ERV,VV,m3,546.370580013,475
+airtightness,airtightness.vv,VV,envelope,+Envelope,VV,m3,546.370580013,475
+airtightness,airtightness.vv,VV,hp_windows,+HP windows,VV,m3,546.370580013,475
+airtightness,airtightness.gt,Gt,code_min_boulder_co,Code Min (Boulder Co.),Gt,kFh/a,117.101674623,476
+airtightness,airtightness.gt,Gt,as_drawn,As-Drawn,Gt,kFh/a,117.994811389,476
+airtightness,airtightness.gt,Gt,better_erv,+Better ERV,Gt,kFh/a,118.239004854,476
+airtightness,airtightness.gt,Gt,envelope,+Envelope,Gt,kFh/a,117.123001848,476
+airtightness,airtightness.gt,Gt,hp_windows,+HP windows,Gt,kFh/a,117.682740715,476
+r_values,r_values.assembly_01,01ud-FLA-1,code_min_boulder_co,Code Min (Boulder Co.),01ud-FLA-1,m2,#DIV/0!,480
+r_values,r_values.assembly_01,01ud-FLA-1,as_drawn,As-Drawn,01ud-FLA-1,m2,#DIV/0!,480
+r_values,r_values.assembly_01,01ud-FLA-1,better_erv,+Better ERV,01ud-FLA-1,m2,#DIV/0!,480
+r_values,r_values.assembly_01,01ud-FLA-1,envelope,+Envelope,01ud-FLA-1,m2,#DIV/0!,480
+r_values,r_values.assembly_01,01ud-FLA-1,hp_windows,+HP windows,01ud-FLA-1,m2,#DIV/0!,480
+r_values,r_values.assembly_02,02ud-FLA-2,code_min_boulder_co,Code Min (Boulder Co.),02ud-FLA-2,m2,#DIV/0!,481
+r_values,r_values.assembly_02,02ud-FLA-2,as_drawn,As-Drawn,02ud-FLA-2,m2,#DIV/0!,481
+r_values,r_values.assembly_02,02ud-FLA-2,better_erv,+Better ERV,02ud-FLA-2,m2,#DIV/0!,481
+r_values,r_values.assembly_02,02ud-FLA-2,envelope,+Envelope,02ud-FLA-2,m2,#DIV/0!,481
+r_values,r_values.assembly_02,02ud-FLA-2,hp_windows,+HP windows,02ud-FLA-2,m2,#DIV/0!,481
+r_values,r_values.assembly_03,03ud-EWA-1,code_min_boulder_co,Code Min (Boulder Co.),03ud-EWA-1,m2,#DIV/0!,482
+r_values,r_values.assembly_03,03ud-EWA-1,as_drawn,As-Drawn,03ud-EWA-1,m2,#DIV/0!,482
+r_values,r_values.assembly_03,03ud-EWA-1,better_erv,+Better ERV,03ud-EWA-1,m2,#DIV/0!,482
+r_values,r_values.assembly_03,03ud-EWA-1,envelope,+Envelope,03ud-EWA-1,m2,#DIV/0!,482
+r_values,r_values.assembly_03,03ud-EWA-1,hp_windows,+HP windows,03ud-EWA-1,m2,#DIV/0!,482
+r_values,r_values.assembly_04,04ud-EWA-2,code_min_boulder_co,Code Min (Boulder Co.),04ud-EWA-2,m2,#DIV/0!,483
+r_values,r_values.assembly_04,04ud-EWA-2,as_drawn,As-Drawn,04ud-EWA-2,m2,#DIV/0!,483
+r_values,r_values.assembly_04,04ud-EWA-2,better_erv,+Better ERV,04ud-EWA-2,m2,#DIV/0!,483
+r_values,r_values.assembly_04,04ud-EWA-2,envelope,+Envelope,04ud-EWA-2,m2,#DIV/0!,483
+r_values,r_values.assembly_04,04ud-EWA-2,hp_windows,+HP windows,04ud-EWA-2,m2,#DIV/0!,483
+r_values,r_values.assembly_05,05ud-EWA-3,code_min_boulder_co,Code Min (Boulder Co.),05ud-EWA-3,m2,#DIV/0!,484
+r_values,r_values.assembly_05,05ud-EWA-3,as_drawn,As-Drawn,05ud-EWA-3,m2,#DIV/0!,484
+r_values,r_values.assembly_05,05ud-EWA-3,better_erv,+Better ERV,05ud-EWA-3,m2,#DIV/0!,484
+r_values,r_values.assembly_05,05ud-EWA-3,envelope,+Envelope,05ud-EWA-3,m2,#DIV/0!,484
+r_values,r_values.assembly_05,05ud-EWA-3,hp_windows,+HP windows,05ud-EWA-3,m2,#DIV/0!,484
+r_values,r_values.assembly_06,06ud-EWA-4,code_min_boulder_co,Code Min (Boulder Co.),06ud-EWA-4,m2,#DIV/0!,485
+r_values,r_values.assembly_06,06ud-EWA-4,as_drawn,As-Drawn,06ud-EWA-4,m2,#DIV/0!,485
+r_values,r_values.assembly_06,06ud-EWA-4,better_erv,+Better ERV,06ud-EWA-4,m2,#DIV/0!,485
+r_values,r_values.assembly_06,06ud-EWA-4,envelope,+Envelope,06ud-EWA-4,m2,#DIV/0!,485
+r_values,r_values.assembly_06,06ud-EWA-4,hp_windows,+HP windows,06ud-EWA-4,m2,#DIV/0!,485
+r_values,r_values.assembly_07,07ud-RA-1,code_min_boulder_co,Code Min (Boulder Co.),07ud-RA-1,m2,#DIV/0!,486
+r_values,r_values.assembly_07,07ud-RA-1,as_drawn,As-Drawn,07ud-RA-1,m2,#DIV/0!,486
+r_values,r_values.assembly_07,07ud-RA-1,better_erv,+Better ERV,07ud-RA-1,m2,#DIV/0!,486
+r_values,r_values.assembly_07,07ud-RA-1,envelope,+Envelope,07ud-RA-1,m2,#DIV/0!,486
+r_values,r_values.assembly_07,07ud-RA-1,hp_windows,+HP windows,07ud-RA-1,m2,#DIV/0!,486
+r_values,r_values.gt_a,Gt-A,code_min_boulder_co,Code Min (Boulder Co.),Gt-A,kFh/y,117.101674623,490
+r_values,r_values.gt_a,Gt-A,as_drawn,As-Drawn,Gt-A,kFh/y,117.994811389,490
+r_values,r_values.gt_a,Gt-A,better_erv,+Better ERV,Gt-A,kFh/y,118.239004854,490
+r_values,r_values.gt_a,Gt-A,envelope,+Envelope,Gt-A,kFh/y,117.123001848,490
+r_values,r_values.gt_a,Gt-A,hp_windows,+HP windows,Gt-A,kFh/y,117.682740715,490
+r_values,r_values.gt_b,Gt-B,code_min_boulder_co,Code Min (Boulder Co.),Gt-B,kFh/y,80.7888,491
+r_values,r_values.gt_b,Gt-B,as_drawn,As-Drawn,Gt-B,kFh/y,80.7888,491
+r_values,r_values.gt_b,Gt-B,better_erv,+Better ERV,Gt-B,kFh/y,80.7888,491
+r_values,r_values.gt_b,Gt-B,envelope,+Envelope,Gt-B,kFh/y,80.7888,491
+r_values,r_values.gt_b,Gt-B,hp_windows,+HP windows,Gt-B,kFh/y,80.7888,491
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,code_min_boulder_co,Code Min (Boulder Co.),Certification Compliant?,,-,493
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,as_drawn,As-Drawn,Certification Compliant?,,-,493
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,better_erv,+Better ERV,Certification Compliant?,,-,493
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,envelope,+Envelope,Certification Compliant?,,-,493
+certification_compliant,certification_compliant.certification_compliant_2,Certification Compliant?,hp_windows,+HP windows,Certification Compliant?,,-,493
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,code_min_boulder_co,Code Min (Boulder Co.),Peak Heat Load,Btuh,32080.2752224,497
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,as_drawn,As-Drawn,Peak Heat Load,Btuh,17656.3355249,497
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,better_erv,+Better ERV,Peak Heat Load,Btuh,17124.9177343,497
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,envelope,+Envelope,Peak Heat Load,Btuh,13715.5881573,497
+peak_loads,peak_loads.peak_heat_load,Peak Heat Load,hp_windows,+HP windows,Peak Heat Load,Btuh,12270.4422125,497
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,code_min_boulder_co,Code Min (Boulder Co.),Peak Sensible Cooling Load,Btuh,975.26508237,498
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,as_drawn,As-Drawn,Peak Sensible Cooling Load,Btuh,1981.38568327,498
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,better_erv,+Better ERV,Peak Sensible Cooling Load,Btuh,2032.47186375,498
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,envelope,+Envelope,Peak Sensible Cooling Load,Btuh,2164.56926813,498
+peak_loads,peak_loads.peak_sensible_cooling_load,Peak Sensible Cooling Load,hp_windows,+HP windows,Peak Sensible Cooling Load,Btuh,2276.43587531,498
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,code_min_boulder_co,Code Min (Boulder Co.),Peak Latent Cooling Load,Btuh,0,499
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,as_drawn,As-Drawn,Peak Latent Cooling Load,Btuh,0,499
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,better_erv,+Better ERV,Peak Latent Cooling Load,Btuh,0,499
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,envelope,+Envelope,Peak Latent Cooling Load,Btuh,0,499
+peak_loads,peak_loads.peak_latent_cooling_load,Peak Latent Cooling Load,hp_windows,+HP windows,Peak Latent Cooling Load,Btuh,0,499
+co2e,co2e.heating,Heating,code_min_boulder_co,Code Min (Boulder Co.),Heating,tonsCO2e,3.87098806687,502
+co2e,co2e.heating,Heating,as_drawn,As-Drawn,Heating,tonsCO2e,2.01344975511,502
+co2e,co2e.heating,Heating,better_erv,+Better ERV,Heating,tonsCO2e,1.78016254523,502
+co2e,co2e.heating,Heating,envelope,+Envelope,Heating,tonsCO2e,1.27791042611,502
+co2e,co2e.heating,Heating,hp_windows,+HP windows,Heating,tonsCO2e,1.07663644903,502
+co2e,co2e.cooling,Cooling,code_min_boulder_co,Code Min (Boulder Co.),Cooling,tonsCO2e,0.335453429865,503
+co2e,co2e.cooling,Cooling,as_drawn,As-Drawn,Cooling,tonsCO2e,0.318750605025,503
+co2e,co2e.cooling,Cooling,better_erv,+Better ERV,Cooling,tonsCO2e,0.21432669225,503
+co2e,co2e.cooling,Cooling,envelope,+Envelope,Cooling,tonsCO2e,0.245676682204,503
+co2e,co2e.cooling,Cooling,hp_windows,+HP windows,Cooling,tonsCO2e,0.271766189515,503
+co2e,co2e.dhw,DHW,code_min_boulder_co,Code Min (Boulder Co.),DHW,tonsCO2e,0.53722144705,504
+co2e,co2e.dhw,DHW,as_drawn,As-Drawn,DHW,tonsCO2e,0.53722144705,504
+co2e,co2e.dhw,DHW,better_erv,+Better ERV,DHW,tonsCO2e,0.53722144705,504
+co2e,co2e.dhw,DHW,envelope,+Envelope,DHW,tonsCO2e,0.53722144705,504
+co2e,co2e.dhw,DHW,hp_windows,+HP windows,DHW,tonsCO2e,0.53722144705,504
+co2e,co2e.dishwashing,Dishwashing,code_min_boulder_co,Code Min (Boulder Co.),Dishwashing,tonsCO2e,0.06205411296,505
+co2e,co2e.dishwashing,Dishwashing,as_drawn,As-Drawn,Dishwashing,tonsCO2e,0.06205411296,505
+co2e,co2e.dishwashing,Dishwashing,better_erv,+Better ERV,Dishwashing,tonsCO2e,0.06205411296,505
+co2e,co2e.dishwashing,Dishwashing,envelope,+Envelope,Dishwashing,tonsCO2e,0.06205411296,505
+co2e,co2e.dishwashing,Dishwashing,hp_windows,+HP windows,Dishwashing,tonsCO2e,0.06205411296,505
+co2e,co2e.clothes_washing,Clothes Washing,code_min_boulder_co,Code Min (Boulder Co.),Clothes Washing,tonsCO2e,0.03141651744,506
+co2e,co2e.clothes_washing,Clothes Washing,as_drawn,As-Drawn,Clothes Washing,tonsCO2e,0.03141651744,506
+co2e,co2e.clothes_washing,Clothes Washing,better_erv,+Better ERV,Clothes Washing,tonsCO2e,0.03141651744,506
+co2e,co2e.clothes_washing,Clothes Washing,envelope,+Envelope,Clothes Washing,tonsCO2e,0.03141651744,506
+co2e,co2e.clothes_washing,Clothes Washing,hp_windows,+HP windows,Clothes Washing,tonsCO2e,0.03141651744,506
+co2e,co2e.clothes_drying,Clothes Drying,code_min_boulder_co,Code Min (Boulder Co.),Clothes Drying,tonsCO2e,0.149770923731,507
+co2e,co2e.clothes_drying,Clothes Drying,as_drawn,As-Drawn,Clothes Drying,tonsCO2e,0.149770923731,507
+co2e,co2e.clothes_drying,Clothes Drying,better_erv,+Better ERV,Clothes Drying,tonsCO2e,0.149770923731,507
+co2e,co2e.clothes_drying,Clothes Drying,envelope,+Envelope,Clothes Drying,tonsCO2e,0.149770923731,507
+co2e,co2e.clothes_drying,Clothes Drying,hp_windows,+HP windows,Clothes Drying,tonsCO2e,0.149770923731,507
+co2e,co2e.refrigerator,Refrigerator,code_min_boulder_co,Code Min (Boulder Co.),Refrigerator,tonsCO2e,0.231235953984,508
+co2e,co2e.refrigerator,Refrigerator,as_drawn,As-Drawn,Refrigerator,tonsCO2e,0.231235953984,508
+co2e,co2e.refrigerator,Refrigerator,better_erv,+Better ERV,Refrigerator,tonsCO2e,0.231235953984,508
+co2e,co2e.refrigerator,Refrigerator,envelope,+Envelope,Refrigerator,tonsCO2e,0.231235953984,508
+co2e,co2e.refrigerator,Refrigerator,hp_windows,+HP windows,Refrigerator,tonsCO2e,0.231235953984,508
+co2e,co2e.cooking,Cooking,code_min_boulder_co,Code Min (Boulder Co.),Cooking,tonsCO2e,0.155784384,509
+co2e,co2e.cooking,Cooking,as_drawn,As-Drawn,Cooking,tonsCO2e,0.155784384,509
+co2e,co2e.cooking,Cooking,better_erv,+Better ERV,Cooking,tonsCO2e,0.155784384,509
+co2e,co2e.cooking,Cooking,envelope,+Envelope,Cooking,tonsCO2e,0.155784384,509
+co2e,co2e.cooking,Cooking,hp_windows,+HP windows,Cooking,tonsCO2e,0.155784384,509
+co2e,co2e.phi_lighting,PHI Lighting,code_min_boulder_co,Code Min (Boulder Co.),PHI Lighting,tonsCO2e,0,510
+co2e,co2e.phi_lighting,PHI Lighting,as_drawn,As-Drawn,PHI Lighting,tonsCO2e,0,510
+co2e,co2e.phi_lighting,PHI Lighting,better_erv,+Better ERV,PHI Lighting,tonsCO2e,0,510
+co2e,co2e.phi_lighting,PHI Lighting,envelope,+Envelope,PHI Lighting,tonsCO2e,0,510
+co2e,co2e.phi_lighting,PHI Lighting,hp_windows,+HP windows,PHI Lighting,tonsCO2e,0,510
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,code_min_boulder_co,Code Min (Boulder Co.),PHI Consumer Elec.,tonsCO2e,0,511
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,as_drawn,As-Drawn,PHI Consumer Elec.,tonsCO2e,0,511
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,better_erv,+Better ERV,PHI Consumer Elec.,tonsCO2e,0,511
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,envelope,+Envelope,PHI Consumer Elec.,tonsCO2e,0,511
+co2e,co2e.phi_consumer_elec,PHI Consumer Elec.,hp_windows,+HP windows,PHI Consumer Elec.,tonsCO2e,0,511
+co2e,co2e.phi_small_appliances,PHI Small Appliances,code_min_boulder_co,Code Min (Boulder Co.),PHI Small Appliances,tonsCO2e,0,512
+co2e,co2e.phi_small_appliances,PHI Small Appliances,as_drawn,As-Drawn,PHI Small Appliances,tonsCO2e,0,512
+co2e,co2e.phi_small_appliances,PHI Small Appliances,better_erv,+Better ERV,PHI Small Appliances,tonsCO2e,0,512
+co2e,co2e.phi_small_appliances,PHI Small Appliances,envelope,+Envelope,PHI Small Appliances,tonsCO2e,0,512
+co2e,co2e.phi_small_appliances,PHI Small Appliances,hp_windows,+HP windows,PHI Small Appliances,tonsCO2e,0,512
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,code_min_boulder_co,Code Min (Boulder Co.),Phius Int. Lighting,tonsCO2e,0.334718577795,513
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,as_drawn,As-Drawn,Phius Int. Lighting,tonsCO2e,0.334718577795,513
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,better_erv,+Better ERV,Phius Int. Lighting,tonsCO2e,0.334718577795,513
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,envelope,+Envelope,Phius Int. Lighting,tonsCO2e,0.334718577795,513
+co2e,co2e.phius_int_lighting,Phius Int. Lighting,hp_windows,+HP windows,Phius Int. Lighting,tonsCO2e,0.334718577795,513
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,code_min_boulder_co,Code Min (Boulder Co.),Phius Ext. Lighting,tonsCO2e,0.0199977443452,514
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,as_drawn,As-Drawn,Phius Ext. Lighting,tonsCO2e,0.0199977443452,514
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,better_erv,+Better ERV,Phius Ext. Lighting,tonsCO2e,0.0199977443452,514
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,envelope,+Envelope,Phius Ext. Lighting,tonsCO2e,0.0199977443452,514
+co2e,co2e.phius_ext_lighting,Phius Ext. Lighting,hp_windows,+HP windows,Phius Ext. Lighting,tonsCO2e,0.0199977443452,514
+co2e,co2e.phius_mel,Phius MEL,code_min_boulder_co,Code Min (Boulder Co.),Phius MEL,tonsCO2e,0.928661432874,515
+co2e,co2e.phius_mel,Phius MEL,as_drawn,As-Drawn,Phius MEL,tonsCO2e,0.928661432874,515
+co2e,co2e.phius_mel,Phius MEL,better_erv,+Better ERV,Phius MEL,tonsCO2e,0.928661432874,515
+co2e,co2e.phius_mel,Phius MEL,envelope,+Envelope,Phius MEL,tonsCO2e,0.928661432874,515
+co2e,co2e.phius_mel,Phius MEL,hp_windows,+HP windows,Phius MEL,tonsCO2e,0.928661432874,515
+co2e,co2e.aux_elec,Aux Elec,code_min_boulder_co,Code Min (Boulder Co.),Aux Elec,tonsCO2e,0.004829315904,516
+co2e,co2e.aux_elec,Aux Elec,as_drawn,As-Drawn,Aux Elec,tonsCO2e,0.004829315904,516
+co2e,co2e.aux_elec,Aux Elec,better_erv,+Better ERV,Aux Elec,tonsCO2e,0.004829315904,516
+co2e,co2e.aux_elec,Aux Elec,envelope,+Envelope,Aux Elec,tonsCO2e,0.004829315904,516
+co2e,co2e.aux_elec,Aux Elec,hp_windows,+HP windows,Aux Elec,tonsCO2e,0.004829315904,516
+co2e,co2e.ipcc_limit,IPCC Limit,code_min_boulder_co,Code Min (Boulder Co.),IPCC Limit,tonsCO2e,3,517
+co2e,co2e.ipcc_limit,IPCC Limit,as_drawn,As-Drawn,IPCC Limit,tonsCO2e,3,517
+co2e,co2e.ipcc_limit,IPCC Limit,better_erv,+Better ERV,IPCC Limit,tonsCO2e,3,517
+co2e,co2e.ipcc_limit,IPCC Limit,envelope,+Envelope,IPCC Limit,tonsCO2e,3,517
+co2e,co2e.ipcc_limit,IPCC Limit,hp_windows,+HP windows,IPCC Limit,tonsCO2e,3,517
+primary_energy_renewable,primary_energy_renewable.heating,Heating,code_min_boulder_co,Code Min (Boulder Co.),Heating,kWh,14536.2966491,520
+primary_energy_renewable,primary_energy_renewable.heating,Heating,as_drawn,As-Drawn,Heating,kWh,7560.88689057,520
+primary_energy_renewable,primary_energy_renewable.heating,Heating,better_erv,+Better ERV,Heating,kWh,6684.84903443,520
+primary_energy_renewable,primary_energy_renewable.heating,Heating,envelope,+Envelope,Heating,kWh,4798.79677332,520
+primary_energy_renewable,primary_energy_renewable.heating,Heating,hp_windows,+HP windows,Heating,kWh,4042.97469691,520
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,code_min_boulder_co,Code Min (Boulder Co.),Cooling,kWh,872.094080338,521
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,as_drawn,As-Drawn,Cooling,kWh,828.670959953,521
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,better_erv,+Better ERV,Cooling,kWh,557.195195902,521
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,envelope,+Envelope,Cooling,kWh,638.697241262,521
+primary_energy_renewable,primary_energy_renewable.cooling,Cooling,hp_windows,+HP windows,Cooling,kWh,706.523362148,521
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,code_min_boulder_co,Code Min (Boulder Co.),DHW,kWh,1241.4576864,522
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,as_drawn,As-Drawn,DHW,kWh,1241.4576864,522
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,better_erv,+Better ERV,DHW,kWh,1241.4576864,522
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,envelope,+Envelope,DHW,kWh,1241.4576864,522
+primary_energy_renewable,primary_energy_renewable.dhw,DHW,hp_windows,+HP windows,DHW,kWh,1241.4576864,522
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,code_min_boulder_co,Code Min (Boulder Co.),Dishwashing,kWh,143.4,523
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,as_drawn,As-Drawn,Dishwashing,kWh,143.4,523
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,better_erv,+Better ERV,Dishwashing,kWh,143.4,523
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,envelope,+Envelope,Dishwashing,kWh,143.4,523
+primary_energy_renewable,primary_energy_renewable.dishwashing,Dishwashing,hp_windows,+HP windows,Dishwashing,kWh,143.4,523
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,code_min_boulder_co,Code Min (Boulder Co.),Clothes Washing,kWh,72.6,524
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,as_drawn,As-Drawn,Clothes Washing,kWh,72.6,524
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,better_erv,+Better ERV,Clothes Washing,kWh,72.6,524
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,envelope,+Envelope,Clothes Washing,kWh,72.6,524
+primary_energy_renewable,primary_energy_renewable.clothes_washing,Clothes Washing,hp_windows,+HP windows,Clothes Washing,kWh,72.6,524
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,code_min_boulder_co,Code Min (Boulder Co.),Clothes Drying,kWh,346.103577,525
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,as_drawn,As-Drawn,Clothes Drying,kWh,346.103577,525
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,better_erv,+Better ERV,Clothes Drying,kWh,346.103577,525
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,envelope,+Envelope,Clothes Drying,kWh,346.103577,525
+primary_energy_renewable,primary_energy_renewable.clothes_drying,Clothes Drying,hp_windows,+HP windows,Clothes Drying,kWh,346.103577,525
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,code_min_boulder_co,Code Min (Boulder Co.),Refrigerator,kWh,534.36,526
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,as_drawn,As-Drawn,Refrigerator,kWh,534.36,526
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,better_erv,+Better ERV,Refrigerator,kWh,534.36,526
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,envelope,+Envelope,Refrigerator,kWh,534.36,526
+primary_energy_renewable,primary_energy_renewable.refrigerator,Refrigerator,hp_windows,+HP windows,Refrigerator,kWh,534.36,526
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,code_min_boulder_co,Code Min (Boulder Co.),Cooking,kWh,360,527
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,as_drawn,As-Drawn,Cooking,kWh,360,527
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,better_erv,+Better ERV,Cooking,kWh,360,527
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,envelope,+Envelope,Cooking,kWh,360,527
+primary_energy_renewable,primary_energy_renewable.cooking,Cooking,hp_windows,+HP windows,Cooking,kWh,360,527
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,code_min_boulder_co,Code Min (Boulder Co.),PHI Lighting,kWh,0,528
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,as_drawn,As-Drawn,PHI Lighting,kWh,0,528
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,better_erv,+Better ERV,PHI Lighting,kWh,0,528
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,envelope,+Envelope,PHI Lighting,kWh,0,528
+primary_energy_renewable,primary_energy_renewable.phi_lighting,PHI Lighting,hp_windows,+HP windows,PHI Lighting,kWh,0,528
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,code_min_boulder_co,Code Min (Boulder Co.),PHI Consumer Elec.,kWh,0,529
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,as_drawn,As-Drawn,PHI Consumer Elec.,kWh,0,529
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,better_erv,+Better ERV,PHI Consumer Elec.,kWh,0,529
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,envelope,+Envelope,PHI Consumer Elec.,kWh,0,529
+primary_energy_renewable,primary_energy_renewable.phi_consumer_elec,PHI Consumer Elec.,hp_windows,+HP windows,PHI Consumer Elec.,kWh,0,529
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,code_min_boulder_co,Code Min (Boulder Co.),PHI Small Appliances,kWh,0,530
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,as_drawn,As-Drawn,PHI Small Appliances,kWh,0,530
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,better_erv,+Better ERV,PHI Small Appliances,kWh,0,530
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,envelope,+Envelope,PHI Small Appliances,kWh,0,530
+primary_energy_renewable,primary_energy_renewable.phi_small_appliances,PHI Small Appliances,hp_windows,+HP windows,PHI Small Appliances,kWh,0,530
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,code_min_boulder_co,Code Min (Boulder Co.),Phius Int. Lighting,kWh,773.496578491,531
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,as_drawn,As-Drawn,Phius Int. Lighting,kWh,773.496578491,531
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,better_erv,+Better ERV,Phius Int. Lighting,kWh,773.496578491,531
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,envelope,+Envelope,Phius Int. Lighting,kWh,773.496578491,531
+primary_energy_renewable,primary_energy_renewable.phius_int_lighting,Phius Int. Lighting,hp_windows,+HP windows,Phius Int. Lighting,kWh,773.496578491,531
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,code_min_boulder_co,Code Min (Boulder Co.),Phius Ext. Lighting,kWh,46.2125136,532
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,as_drawn,As-Drawn,Phius Ext. Lighting,kWh,46.2125136,532
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,better_erv,+Better ERV,Phius Ext. Lighting,kWh,46.2125136,532
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,envelope,+Envelope,Phius Ext. Lighting,kWh,46.2125136,532
+primary_energy_renewable,primary_energy_renewable.phius_ext_lighting,Phius Ext. Lighting,hp_windows,+HP windows,Phius Ext. Lighting,kWh,46.2125136,532
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,code_min_boulder_co,Code Min (Boulder Co.),Phius MEL,kWh,2146.03099008,533
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,as_drawn,As-Drawn,Phius MEL,kWh,2146.03099008,533
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,better_erv,+Better ERV,Phius MEL,kWh,2146.03099008,533
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,envelope,+Envelope,Phius MEL,kWh,2146.03099008,533
+primary_energy_renewable,primary_energy_renewable.phius_mel,Phius MEL,hp_windows,+HP windows,Phius MEL,kWh,2146.03099008,533
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,code_min_boulder_co,Code Min (Boulder Co.),Aux Elec,kWh,11.16,534
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,as_drawn,As-Drawn,Aux Elec,kWh,11.16,534
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,better_erv,+Better ERV,Aux Elec,kWh,11.16,534
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,envelope,+Envelope,Aux Elec,kWh,11.16,534
+primary_energy_renewable,primary_energy_renewable.aux_elec,Aux Elec,hp_windows,+HP windows,Aux Elec,kWh,11.16,534
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,code_min_boulder_co,Code Min (Boulder Co.),Solar PV,kWh,0,535
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,as_drawn,As-Drawn,Solar PV,kWh,0,535
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,better_erv,+Better ERV,Solar PV,kWh,0,535
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,envelope,+Envelope,Solar PV,kWh,0,535
+primary_energy_renewable,primary_energy_renewable.solar_pv,Solar PV,hp_windows,+HP windows,Solar PV,kWh,0,535
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),code_min_boulder_co,Code Min (Boulder Co.),Envelope Air Leakage Rate (q50),cfm/ft2,0.175606077564,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),code_min_boulder_co,Code Min (Boulder Co.),Cold Air Duct Length (ea),ft,16.404199475,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,code_min_boulder_co,Code Min (Boulder Co.),Cold Air Duct Insulation Thickness,inches,2.047244108,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,code_min_boulder_co,Code Min (Boulder Co.),Heat Demand,kWh/yr,21512.112887,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,code_min_boulder_co,Code Min (Boulder Co.),Cooling Demand,kWh/yr,256.747910864,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,code_min_boulder_co,Code Min (Boulder Co.),Total Primary Energy,kWh/yr,25659.0490103,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,code_min_boulder_co,Code Min (Boulder Co.),Total Site Energy,kWh/yr,12829.5245051,
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),as_drawn,As-Drawn,Envelope Air Leakage Rate (q50),cfm/ft2,0.0600000000912,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),as_drawn,As-Drawn,Cold Air Duct Length (ea),ft,15.9999999999,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,as_drawn,As-Drawn,Cold Air Duct Insulation Thickness,inches,2.0000000132,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,as_drawn,As-Drawn,Heat Demand,kWh/yr,9743.96882248,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,as_drawn,As-Drawn,Cooling Demand,kWh/yr,485.058296689,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,as_drawn,As-Drawn,Total Primary Energy,kWh/yr,18440.4520426,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,as_drawn,As-Drawn,Total Site Energy,kWh/yr,9220.22602128,
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),better_erv,+Better ERV,Envelope Air Leakage Rate (q50),cfm/ft2,0.0600000000912,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),better_erv,+Better ERV,Cold Air Duct Length (ea),ft,15.9999999999,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,better_erv,+Better ERV,Cold Air Duct Insulation Thickness,inches,2.0000000132,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,better_erv,+Better ERV,Heat Demand,kWh/yr,9287.27859537,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,better_erv,+Better ERV,Cooling Demand,kWh/yr,507.912849561,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,better_erv,+Better ERV,Total Primary Energy,kWh/yr,17139.7653602,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,better_erv,+Better ERV,Total Site Energy,kWh/yr,8569.88268009,
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),envelope,+Envelope,Envelope Air Leakage Rate (q50),cfm/ft2,0.0600000000912,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),envelope,+Envelope,Cold Air Duct Length (ea),ft,15.9999999999,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,envelope,+Envelope,Cold Air Duct Insulation Thickness,inches,2.0000000132,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,envelope,+Envelope,Heat Demand,kWh/yr,6385.65973214,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,envelope,+Envelope,Cooling Demand,kWh/yr,672.016206724,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,envelope,+Envelope,Total Primary Energy,kWh/yr,15326.0965556,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,envelope,+Envelope,Total Site Energy,kWh/yr,7663.0482778,
+report_inputs,report_inputs.envelope_air_leakage_rate_q50,Envelope Air Leakage Rate (q50),hp_windows,+HP windows,Envelope Air Leakage Rate (q50),cfm/ft2,0.0600000000912,345
+report_inputs,report_inputs.cold_air_duct_length_ea,Cold Air Duct Length (ea),hp_windows,+HP windows,Cold Air Duct Length (ea),ft,15.9999999999,354
+report_inputs,report_inputs.cold_air_duct_insulation_thickness,Cold Air Duct Insulation Thickness,hp_windows,+HP windows,Cold Air Duct Insulation Thickness,inches,2.0000000132,355
+report_inputs,report_inputs.heat_demand_annual,Heat Demand,hp_windows,+HP windows,Heat Demand,kWh/yr,5222.85653765,459
+report_inputs,report_inputs.cooling_demand_annual,Total Cooling Demand,hp_windows,+HP windows,Cooling Demand,kWh/yr,805.398759553,462
+report_inputs,report_inputs.total_primary_energy,Total Primary Energy,hp_windows,+HP windows,Total Primary Energy,kWh/yr,14651.377568,
+report_inputs,report_inputs.total_site_energy,Total Site Energy,hp_windows,+HP windows,Total Site Energy,kWh/yr,7325.68878399,

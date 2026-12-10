@@ -1,27 +1,49 @@
 ---
 kicker: "01"
 title: "Window Thermal Comfort"
-dek: "Connect window package assumptions to occupant comfort near large glazed areas."
+dek: "Window performance needed for comfort near the glass in winter."
 ---
 
-In any high-performance building, both the energy and occupant comfort impacts of the glazing must be carefully
-assessed. For a building seeking any of the PHI or Phius certifications, a very stringent evaluation and quantification
-of this thermal comfort impact must be executed. This comfort evaluation looks at both the overall occupant comfort as a
-result of air-temperature and relative-humidity but also the localized thermal discomfort caused by cold-surfaces and
-drafts at the glazing surface.
+In winter, the inside face of a window is the coldest surface in the room. If it gets too cold, people nearby feel
+chilled and cold air drops off the glass as a draft, even when the room itself is warm. Good enough windows avoid this
+without a heater below the glass.
 
-In particular, the localized discomfort which results from a radiant temperature asymmetry (a difference in the
-temperature of the surfaces surrounding the body) must be assessed in order to evaluate the possibility of eliminating
-perimeter heating. If the radiant temperature asymmetry exceeds a certain level, a compensating heat source may be
-required in order to offset the potential discomfort. Typically, this would mean a radiator of some form, installed
-beneath the window.
+Phius limits how cold the inside of a window can be on a design winter day using the official **Phius Window Comfort &
+Condensation Risk Assessment Tool**. For the Broomfield/Jeffco station, that tool uses an ASHRAE 99% design temperature
+of <Var k="narrative.climate.ashrae_winter_design_temp_F"/>°F (<Var k="narrative.climate.ashrae_winter_design_temp_C"/>°C)
+(note that a custom Phius climate dataset for the 7,100 ft site may be colder still). The higher the top of the window
+sits above the finished floor, the stricter the limit. Because the living and dining room is double-height, its upper
+south windows carry the strictest limit in the house: a whole-window U-value of
+<Var k="narrative.windows.comfort_target_u_value" /> Btu/hr·ft²·°F (R-<Var k="narrative.windows.comfort_target_r_value" />)
+or lower.
 
-Many engineering reference standards suggests that ideal thermal comfort is found when there are temperature differences
-of less than 7.6°F [4.2°K] between all the surfaces around a person’s body. The windows are important in this respect,
-as this is where the coldest surface temperatures in the building will typically occur during the winter months.
+| Windows | Top of window above floor | Phius limit (U-value) | As drawn (Marvin Ultimate) | Recommended |
+| --- | --- | --- | --- | --- |
+| Level 0 glass doors | 7.3 ft | 0.179 | 0.174 | 0.124 |
+| Level 1 south | 7.9 ft | 0.170 | **0.173 to 0.201** | 0.123 to 0.138 |
+| South, small units below the upper windows | 9.3 ft | 0.150 | **0.246 to 0.259** | **0.156 to 0.159** |
+| South, upper windows | 17.2 ft | 0.115 | **0.173 to 0.201** | **0.123 to 0.138** |
+| North, bedroom and office | 7.2 ft | 0.180 | **0.210** | 0.141 |
 
-For <Var k="narrative.energy_code.zone" />’s winter comfort-design weather conditions [ <Var k="narrative.climate.ashrae_winter_design_temp_F"/>°F (<Var k="narrative.climate.ashrae_winter_design_temp_C"/>°C) ], Passive House certification guidelines for
-this climate would recommend that as long as windows with an Installed R-Value higher than <Var k="narrative.windows.comfort_target_r_value" /> hr-ft2-F/Btu [ U-Value
-less than <Var k="narrative.windows.comfort_target_u_value" /> Btu/hr-ft2-F ] are used this will lead to surface temperatures which PHI finds acceptable for thermal
-comfort. Note, for smaller windows with a lower ‘view-factor’ (less visible to the occupants) slightly lower R-Values
-may still achieve the desired thermal comfort targets.
+Phius evaluates comfort **one individual lite at a time** (blended or stacked assembly U-values are not permitted), using
+**either** the manufacturer's **NFRC standard-size whole-window U-value** or the project-specific U-value at the as-built
+lite size from WUFI Passive. The values in the table above are calculated at the drawn window sizes (without wall
+installation thermal bridges). For small lites such as the 9.3 ft south units, using the NFRC standard-size rating is
+usually much more favorable because the standard test size dilutes the frame fraction.
+
+- **As drawn:** at −2.2°F, the Marvin windows fail the Phius comfort limit everywhere except the Level 0 glass doors
+  (failing ranges shown in bold).
+- **Recommended:** the generic Passive House windows in the recommended variant pass at Level 0, Level 1 south, and the
+  north windows. The small 9.3 ft south units are slightly over the limit at their drawn size (`0.156–0.159` vs.
+  `0.150`) and should be checked using NFRC standard-size whole-window ratings. The tall upper south windows (`17.2 ft`)
+  require `U ≤ 0.115`—tighter than the modeled `0.123–0.138`—so they will need either ultra-low-U glazing/frames
+  confirmed by datasheet or the perimeter-heating compliance path below.
+- **Perimeter-heating alternative (comfort only):** Phius (Appendix N-3) allows active heating located within **3 ft in
+  plan** of a window to satisfy the comfort criterion. Two key rules apply: (1) if the perimeter heat is a
+  **supplementary** system rather than the primary heat source, Phius requires adding an extra source-energy penalty to
+  the energy model; and (2) **perimeter heating satisfies comfort only—never condensation risk** (Appendix I-2.2).
+  Whether the radiant floor shown on the drawings qualifies for the upper windows 17 ft above the floor must be confirmed
+  with Phius in writing before relying on it.
+- **Condensation risk:** Phius (Section 1.3.3.3) separately requires that **both the glass and the frame** of every
+  non-exempt window pass condensation risk criteria (ISO 13788 `fRsi` check or accepted AAMA CRF, NFRC 500-2020+ CR, or
+  CSA TI ratings). This will be verified once a specific window product is selected.

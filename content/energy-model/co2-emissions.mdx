@@ -4,31 +4,24 @@ title: "CO2 Emissions"
 dek: "Connect energy use to operational carbon impacts."
 ---
 
-Carbon Dioxide and other types of pollution which results from energy consumption are mainly responsible for the
-increased warming of the earth's atmosphere and water. In order to reduce the risk of global climate change it is
-important to reduce all CO<sub>2e</sub> (CO<sub>2</sub> Equivalent) emissions related to the buildings, industry and transportation across all
-sectors. While there is much debate about the specific targets these reductions should achieve, one useful method
-suggests that by 2030 each individual will need to meet an annual 'Carbon Budget' of roughly 2.3 tons-CO<sub>2e</sub> per person
-for all activities. This would mean that an average individual's annual carbon emissions might include approximately 1
-ton-CO<sub>2e</sub> / year related to their housing and building inhabitation, 1 ton-CO<sub>2e</sub> / year for their transportation, and
-another 0.3 tons-CO<sub>2e</sub> / year for food. For reference, a single US-to-Europe round trip flight currently releases
-approximately 4 tons of warming gases into the atmosphere. This 1 ton/person target for building emissions gives us a
-useful benchmark for this building's annual CO<sub>2e</sub> emissions. Given an average annual occupancy of 
-approximately <Var k="building.total_num_occupants" /> people, this building should ideally see a total annual 
-CO<sub>2e</sub> emissions footprint of less than about <Var k="narrative.co2.target_tons" /> tons-CO<sub>2e</sub> / year.
+Every kilowatt-hour of electricity a home uses carries a carbon footprint tied to how power is generated on the local
+grid. To put this home's operational carbon footprint in context, climate researchers often use a 2030 benchmark of
+roughly **1 ton of CO<sub>2</sub>-equivalent (CO<sub>2e</sub>) per person per year** for housing—part of an overall
+~2.3-ton personal budget that also covers travel and food. (For scale, a single U.S.-to-Europe round-trip flight emits
+about 4 tons.)
 
-Based on the modeled source energy and fuel types for the various energy uses of the building we can approximate the
-average annual CO<sub>2e</sub> emissions which will result. CO<sub>2e</sub> emission totals shown below are those which result from fuel usage
-by the building for heating, cooling, hot-water and all other plug-loads. The total amount of CO<sub>2e</sub> emitted as a result
-of each use-type depends on both the amount of fuel used as well as the type of fuel (gas, electricity, etc.). Although
-fuel-fired heating systems are permitted by Code, for this evaluation we have modeled all variants with electric-powered
-heat-pump systems only.
+With a modeled occupancy of <Var k="building.total_num_occupants" /> people, a helpful long-term benchmark for this home
+is under **<Var k="narrative.co2.target_tons" /> tons of CO<sub>2e</sub> per year**.
 
-Output Emission Rates used are from the <strong><Var k="narrative.co2.epa_subgrid_name" /></strong> Subregion. For more information on these factors see 
-the [EPA eGRID Data Explorer](https://www.epa.gov/egrid/data-explorer). Source Energy Factors for all fuel types are taken
-from the [EPA EnergyStar Portfolio Manager Technical Reference (2023)](https://www.energystar.gov/buildings/tools-and-resources/portfolio-manager-technical-reference-source-energy).
+The chart below estimates annual operational emissions across all five variants for heating, cooling, hot water, and
+household plug loads using regional grid emission rates from the
+<strong><Var k="narrative.co2.epa_subgrid_name" /></strong> subregion
+([EPA eGRID Data Explorer](https://www.epa.gov/egrid/data-explorer)). Although building code allows gas heating, all
+five variants are modeled as all-electric with heat pumps so emissions drop automatically as Colorado's electric grid
+adds more renewable energy. For Phius 2024 source-energy accounting, the model uses the Phius national electricity
+source-energy factor (2.0 in WUFI Passive; Guidebook 2.014 for U.S. electricity).
 
 <div class="btwr-callout">
-    While CO<sub>2e</sub> emissions are calculated within the Passive House energy modeling software (PHPP), CO<sub>2e</sub> is not one of
-    the certification metrics for Passive House projects. The following is for informational purposes only.
+    <strong>For context only:</strong> Operational CO<sub>2e</sub> emissions are calculated for reference, but Phius
+    certification is based on space-conditioning and source-energy limits rather than a separate carbon cap.
 </div>

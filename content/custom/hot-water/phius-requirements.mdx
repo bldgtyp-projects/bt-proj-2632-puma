@@ -1,0 +1,86 @@
+---
+kicker: "04"
+title: "Phius Hot Water Requirements"
+dek: "Hot water delivery, design, and documentation for Phius certification."
+---
+
+Phius does not prescribe a particular hot water system. Instead, the water heater's efficiency and the heat lost from
+the piping and storage tank are calculated in the energy model, and certification requires documentation showing that
+the system is built as modeled. Phius also requires that hot water reaches every fixture quickly.
+
+#### Hot water delivery (time to hot)
+
+<div class="btwr-callout btwr-callout--critical">
+  <span>
+    This requirement surprises many project teams. It applies to every hot water fixture, it is tested on site, and it
+    is hard to fix once the plumbing is in, so the water heater location and pipe routing need to be planned with it in
+    mind now.
+  </span>
+</div>
+
+Phius certification includes the DOE Zero Energy Ready Home (ZERH V2) requirements. Under the standard ZERH V2
+compliance path built into WUFI Passive for single-family houses, the piping between the hot water source and each
+fixture may hold no more than **0.5 gallons** of water (clothes washers and dishwashers are excluded from the fixture
+list; alternative ZERH compliance paths must be coordinated with Phius). The water already sitting in the pipes runs
+cold down the drain before hot water arrives, so this limit keeps the wait short and saves water.
+
+- **The limit counts all the piping to the fixture,** including the main run from the water heater, not just the
+  final branch.
+- **It does not take much pipe.** Using the Phius pipe volume tables, 0.5 gallons is about 54 ft of ½" PEX, or about
+  27 ft of ¾" PEX. A ¾" main from Level 0 to the primary bath on Level 2 could use up most of the limit on its own.
+- **It is checked in the energy model and on site.** Phius's hot water piping calculator estimates the volume and the
+  time to hot for each fixture from the plumbing layout. At 1 gallon per minute, a fixture that takes 60 seconds or
+  more to get hot fails. The rater then measures it at the fixtures.
+- **The fixes are design decisions:** place the water heater close to the kitchen, laundry, and bathrooms (the wet
+  rooms), keep wet areas stacked vertically where possible, use short runs of small-diameter pipe, or add a demand
+  recirculation loop (see [Recirculation and Heat Recovery](#hot-water-recirculation)).
+
+#### Design recommendations
+
+- **Planning:** prioritize compact plumbing layouts with stacked kitchen, laundry, and bathrooms, and locate the water
+  heater as centrally as practical.
+- **Branch piping:** keep branch piping as short as possible, and use the smallest pipe diameter suitable for the
+  application.
+- **Recirculation:** in a single-family home, Phius allows only demand-controlled recirculation. Timer-based or
+  continuously running recirculation is not permitted.
+- **Fixtures:** use EPA WaterSense low-flow fixtures. They are credited in the Phius energy model when shown on the
+  fixture schedule.
+- **Pipe insulation:** Insulate all hot water piping to at least **R-3** (required under ZERH/Phius to claim the "All
+  pipes insulated" credit in WUFI Passive), and note "all hot water piping insulated" on the plumbing drawings. As a
+  BLDGTYP best practice, we recommend insulation at least as thick as the pipe diameter (2x recommended), continued
+  through fittings, valves, and pipe hangers.
+- **Waste-water stacks (BLDGTYP best practice):** Where code allows, use one-way plumbing air vents (air admittance
+  valves) instead of roof-vented stacks. Roof-vented stacks inside the envelope lose heat as warm air rises up the
+  pipe; if they are needed, insulate the full vertical stack with 2" (50 mm) of insulation.
+
+#### What Phius checks
+
+- **Water heater:** a data sheet showing the rated efficiency (Uniform Energy Factor, UEF). A heat pump water heater
+  with its tank and compressor inside the house is modeled with a reduced efficiency, because it draws heat from the
+  house in winter, and must also meet ZERH V2 Advisory Item 12 (mandatory under Phius 2024 for in-dwelling HPWHs). A
+  split unit with its heat pump outdoors, such as the SanCO2, is modeled with a Phius calculator specific to the
+  climate.
+- **Storage tank:** a data sheet showing the tank's standby heat loss, or the tank size and insulation level.
+- **Piping:** the length, diameter, and material of each hot water pipe, from the water heater to each fixture, are
+  entered in the energy model and checked against the plumbing drawings.
+- **Pumps:** the power and controls of any recirculation pump.
+
+#### Required submission documentation
+
+Ensure that the plumbing plans and specifications include, at a minimum:
+
+- **Piping** (hot water distribution and any recirculation):
+  - Position and length of all piping, including the main runs, branches, and the final run to each fixture
+  - Nominal pipe diameter
+  - Pipe material (copper, PEX, etc.)
+  - Insulation type and thickness
+- **Equipment:**
+  - Locations of the water heater, tanks, and pumps on the plumbing plans
+  - Make, model, and size in the plumbing schedules
+  - Data sheets for all equipment, including the water heater's rated efficiency and the tank's heat loss
+  - Any pumps or circulators, and their controls
+- **Fixtures:** a fixture schedule showing the flow rates.
+- **System description:** a brief description of the hot water system with schematic diagrams.
+
+For more information, see the
+[Phius Certification Guidebook](https://www.phius.org/sites/default/files/2025-09/Phius%20Certification%20Guidebook%20v25.1.0.pdf).

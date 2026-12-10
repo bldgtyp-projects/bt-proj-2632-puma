@@ -1,0 +1,46 @@
+---
+kicker: "03"
+title: "Recirculation and Heat Recovery"
+dek: "Demand recirculation, swing tanks, and drain-water heat recovery."
+---
+
+#### Demand recirculation and swing tanks
+
+A compact plumbing layout that delivers hot water quickly without recirculation is the best option. If recirculation
+is needed to reach distant fixtures, Phius allows only demand-controlled recirculation in a single-family home: the
+pump runs for a short time when someone presses a button or a motion sensor detects someone at the fixture, and stops
+once hot water reaches it. Timer-based or continuously running recirculation is not permitted.
+
+In this house, a demand recirculation loop is the usual fix if the primary bath on Level 2 is too far from the water
+heater. Phius counts the water in a demand-recirculated main as already hot, so only the branch from the loop to each
+fixture counts toward the hot water delivery limit. The loop's supply piping and circulating pump energy still must be
+entered in the energy model to account for heat loss and auxiliary electricity.
+
+If recirculation is used with a heat pump water heater, a swing tank design should be considered. The
+recirculation return goes to a small electric-resistance swing tank rather than back to the heat pump tank, so the
+heat pump is not forced to reheat lukewarm return water. This keeps the heat pump running at its best efficiency while
+also adding hot water capacity to the system.
+
+<img
+  src="/assets/hot-water/swing-tank.png"
+  alt="Schematic of a heat pump water heater feeding an electric-resistance swing tank, with a recirculation pump, check valve, and mixing valve supplying hot water to the fixtures."
+/>
+
+#### Drain-water heat recovery
+
+To reduce hot water energy use and extend the capacity of the hot water tank, we recommend installing an in-line
+drain-water heat recovery unit on the shower drains. This simple element has no moving parts and recovers heat from the
+shower drain water that would otherwise be lost to the sewer, typically saving 15-25% of the energy in that water.
+It is a vertical pipe, so it needs a straight drop below the showers: the Level 2 primary bath shower draining down
+through Levels 1 and 0 is a good candidate. To receive modeled credit in WUFI Passive for Phius 2024 certification, the
+unit's efficiency must be rated and labeled in accordance with **CSA B55.1**. Given the modest first cost and quick
+payback, we strongly recommend installing a product of this sort. Some product options to review include:
+
+- [RenewABILITY Power-Pipe](https://renewability.com/)
+- [EcoInnovation ThermoDrain](https://ecoinnovation.ca/)
+- [ecodrain](https://ecodrain.com/en/)
+
+<img
+  src="/assets/hot-water/drain-water-heat-recovery.png"
+  alt="Three piping diagrams for shower drain-water heat recovery: good (preheating the cold water to the shower), better (preheating the water to the hot water tank), and best (preheating both)."
+/>

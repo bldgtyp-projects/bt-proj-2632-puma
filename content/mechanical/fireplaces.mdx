@@ -1,0 +1,108 @@
+---
+kicker: "06"
+title: "Fireplaces"
+dek: "Choose and connect the wood fireplace so it meets the Phius requirements."
+---
+
+The drawings show a wood-burning fireplace in the Level 1 living room: FP-1, a Ventis HE325 zero-clearance wood
+fireplace with a stainless steel flue (sheets A1.3, A3.1 and A7.1). The A0.1 notes say it will be wood burning with no
+gas ignition. The plans show the fireplace connected to the supply air, and the HVAC notes on A7.1 describe tying it
+to a forced-air fan to spread its heat through the house.
+
+A fireplace inside an airtight house needs careful selection and coordination with the ventilation system. Open
+fireplaces cool the house through air leakage whether in use or not, and contribute to poor indoor air quality with a
+higher risk of unhealthy carbon monoxide, NOx and particulate levels, which can aggravate respiratory problems for
+occupants.
+
+#### Phius requirements for fireplaces
+
+Phius sets the following conditions for fireplaces in a certified building:
+
+- **No open, unvented, or ethanol fireplaces.** Natural-draft (open) fireplaces, unvented fireplaces, and ethanol
+  fireplaces are not permitted.
+- **Airtight firebox with outdoor combustion air.** A wood fireplace or stove must have an airtight firebox, with its
+  combustion air brought from outdoors through a dedicated duct connected to the firebox.
+- **Carbon monoxide detectors** placed so that they can be heard throughout the house. Phius also recommends
+  depressurization sensors: if the ventilation system's supply fan fails and the house goes negative, it can draw
+  combustion gases into the home even with an airtight firebox.
+- **The Phius fireplace disclaimer.** Phius asks that the owners are told that the firebox must be completely airtight
+  to the room, that a fire should never be left burning unattended, and that the stove should not be used if smoke is
+  seen leaking into the room.
+- **No gas fireplaces under Phius ZERO.** A wood fireplace is allowed under both Phius CORE and Phius ZERO, so the
+  wood-only choice on A0.1 keeps both options open. A gas fireplace would only be allowed under Phius CORE, with a
+  circuit for an equivalent electric unit run to within 6 ft of it.
+
+<div class="btwr-callout btwr-callout--critical">
+  <span>
+    Confirm with Ventis that the HE325 has an airtight firebox with a sealed, ducted outdoor combustion-air connection.
+    Many fireplaces sold with an "outside air kit" still draw some of their air from the room, and these do not meet
+    the Phius requirement. If the HE325 does not qualify, choose a room-sealed unit instead.
+  </span>
+</div>
+
+#### Energy model
+
+Phius counts a wood fireplace as a heat source. By default it is modeled as supplying 25% of the home's heating at 60%
+efficiency (or the planned unit's rated thermal efficiency, if documented), using Phius's 0.2 source-energy factor for
+biomass. The results in this report do not include the fireplace yet: the heat pump covers all of the heating. Adding
+it does not change the heating demand or the heating and cooling loads, but it does change the modeled source energy.
+We will add the fireplace to the model once the unit and its rated efficiency are confirmed.
+
+#### Our recommendations for this house
+
+- **Use the smallest firebox that meets the design goals.** The house needs very little heat, so even a small unit
+  will heat the living room quickly. Occupants may find they need to open a window during use to avoid overheating.
+  Spreading the heat to other rooms is not needed for comfort.
+- **A self-closing, tightly sealing firebox door**, with the installation instructions showing the sealed outdoor-air
+  connection as mandatory, not optional.
+- **A sealed combustion-air duct and flue.** Build the outdoor combustion-air duct with airtight, gasketed or
+  mastic-sealed metal ductwork, paired with a seamless flue connector tightly sealed to the fireplace and chimney. Seal
+  both the flue and duct cleanly where they cross the air barrier, and wrap the combustion-air duct in closed-cell
+  (vapor-closed) insulation wherever it runs through conditioned space.
+
+<div class="btwr-callout">
+  <span>
+    <strong>Note on summer exhaust through the chimney:</strong> The A7.1 notes describe cooling with exhaust from the
+    top of the chimney. We don't fully understand this concept yet, and we suggest reviewing it together. As we read
+    it, an opening there would be a permanent hole in the airtight layer and would unbalance the ventilation system.
+    The heat pump and the ERV can handle cooling without it.
+  </span>
+</div>
+
+#### Choosing a fireplace
+
+When confirming the HE325 or choosing an alternative, check:
+
+- That the manufacturer documents the unit as room-sealed (room-air independent), with a sealed firebox and door, and
+  with the combustion air drawn only through the outdoor-air connection.
+- That the model is listed in the [EPA certified wood heater database](https://cfpub.epa.gov/oarweb/woodstove/index.cfm?fuseaction=app.search),
+  and that it meets the Boulder County requirements for wood-burning devices. Many room-sealed stoves are European
+  models, so check the US distributor and listing before specifying.
+- That the installation instructions show the sealed outdoor-air connection as **mandatory**, not optional.
+
+<img
+  src="/assets/mechanical/stove-morso-7443.png"
+  alt="Morsø 7443 wood-burning stove, a black cylindrical stove with side windows and a log store below."
+/>
+
+_Example of a room-sealed wood stove with a sealed outdoor combustion-air connection: Morsø 7443, from the 7300/7400
+series. Image: Morsø._
+
+#### Coordination with the ERV
+
+The ERV should always run balanced. Any imbalance settings, including those used for frost protection, should be
+disabled or confirmed with the manufacturer not to depressurize the house. At this altitude and climate, a
+frost-protection preheater helps make this possible.
+
+#### Commissioning and testing
+
+As a BLDGTYP safety best practice (not a formal Phius certification test), plan a fireplace-room pressure test for the
+same site visit as the final blower-door test. It is a separate test, done with the blower door off: the technician
+measures the pressure in the living room relative to outdoors with the fire lit and the range hood, ERV, dryer and all
+other exhaust devices at their highest settings. This follows the German "4 Pa test" (DVGW G 625) that chimney
+inspectors use. The room should stay within 4 Pa of outdoors. The 4 Pa limit is conservative, and does not rely on the
+fireplace's own airtightness.
+
+A step-by-step field procedure, including the test sequence, data log and photo checklist, is available here:
+[Wood Stove Field Pressure Test Procedure (PDF)](/assets/mechanical/wood-stove-field-pressure-test-procedure.pdf).
+Repeat this test periodically as part of ongoing building maintenance.

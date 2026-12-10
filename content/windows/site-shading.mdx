@@ -1,7 +1,7 @@
 ---
 kicker: "02"
 title: "Site Shading"
-dek: "Document site context and fixed shading conditions that affect window solar exposure."
+dek: "Orientation and shading that affect solar gains at the windows."
 sun_path_plan_image: "/assets/windows/site-shading/sun-path-plan.optimized.png"
 sun_path_plan_image_full: "/assets/windows/site-shading/sun-path-plan.full.png"
 sun_path_plan_alt: "Plan-view sun-path diagram showing site obstructions and solar orientation."
@@ -12,14 +12,23 @@ sun_path_iso_alt: "Axonometric sun-path diagram showing surrounding shading obst
 sun_path_iso_caption: "Axonometric sun-path and site-shading context."
 ---
 
-The energy balance of the windows is critical on any high-performance building project. The goal for this climate should
-be to take some advantage of wintertime solar gains in order to reduce overall heating energy need, while being
-extremely cautious about the potential for overheating and increasing cooling energy need. This can be particularly
-challenging with highly glazed rooms or space which feature large amounts of south or west facing glass.
+The windows need to let in sun in winter, when it reduces heating, without overheating the house in summer. Almost all of
+the glass in this house faces south: 351 of 387 ft². The south wall faces about 14° east of true south, which is close to
+ideal for winter sun. There are no windows on the east or west sides, where low sun is hardest to shade.
 
-All radiation values presented consider the local shading context. Where relevant, this context is created using
-satellite images from google maps and plot lines from [OpenStreet
-Map](https://www.openstreetmap.org/#map=5/38.01/-95.84) and
-[CadMapper](https://cadmapper.com/pro/login/?next=/pro/home). The site shading and orientation includes the following:
+The energy model includes shading from the roof overhang, the Level 1 deck, the evergreen trees around the house, and the
+surrounding hills (modeled as a simplified horizon). This table shows how much of the sunlight on each side of the house
+reaches the windows after shading:
 
-Orientation / Sun-Path Diagrams:
+| Windows | Area | January | July |
+| --- | --- | --- | --- |
+| South, upper level | 160 ft² | 79% | 22% |
+| South, Level 1 | 137 ft² | 78% | 50% |
+| South, Level 0 glass doors | 54 ft² | 24% | 7% |
+| North, bedroom and office | 36 ft² | 41% | 31% |
+
+**The trees matter.** The pines to the southwest and west block some of the low winter sun, mostly in the afternoon. In
+the model they reduce the winter sun on the south windows by about 13% and raise the heating demand by about 1 kBtu/ft²
+per year. The design still meets the Phius heating limit, but with less margin. Keep the trees close to the south side of
+the house to a minimum, and check with us before planting new evergreens there. If more trees are removed, the heating
+demand will go down.

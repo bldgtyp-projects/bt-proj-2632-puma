@@ -1,0 +1,166 @@
+demand_type,contribution_type,item,variant_id,units,value,source_field_id,source_label,excel_row
+heating,loss,walls_ag,code_min_boulder_co,kWh,7346.63631131,heating_demand.walls_ag,Walls (AG),376
+heating,loss,walls_bg,code_min_boulder_co,kWh,607.936966053,heating_demand.walls_bg,Walls (BG),377
+heating,loss,roofs,code_min_boulder_co,kWh,1609.56290784,heating_demand.roofs,Roofs,378
+heating,loss,floor_slabs,code_min_boulder_co,kWh,2034.45507621,heating_demand.floor_slabs,Floor Slabs,379
+heating,loss,windows,code_min_boulder_co,kWh,7030.23010586,heating_demand.windows,Windows,383
+heating,loss,thermal_bridges,code_min_boulder_co,kWh,3765.55125443,heating_demand.thermal_bridges,Thermal Bridges,385
+heating,loss,ventilation,code_min_boulder_co,kWh,9011.60916804,heating_demand.ventilation,Ventilation,388
+heating,gain,heating_demand,code_min_boulder_co,kWh,21512.1128869,heating_demand.heating_demand,Heating Demand,389
+heating,gain,north,code_min_boulder_co,kWh,80.3555851699,heating_demand.north,North,390
+heating,gain,east,code_min_boulder_co,kWh,0,heating_demand.east,East,391
+heating,gain,south,code_min_boulder_co,kWh,5043.49370897,heating_demand.south,South,392
+heating,gain,west,code_min_boulder_co,kWh,0,heating_demand.west,West,393
+heating,gain,horizontal,code_min_boulder_co,kWh,0,heating_demand.horizontal,Horizontal,394
+heating,gain,sum_opaque_areas,code_min_boulder_co,kWh,2957.58690644,heating_demand.sum_opaque_areas,Sum opaque areas,395
+heating,gain,internal_gains,code_min_boulder_co,kWh,2973.57929316,heating_demand.internal_gains,Internal Gains,396
+heating,limit,demand_limit,code_min_boulder_co,kWh,5589.64851379,certification_limits.heat_demand_limit,Heat Demand Limit,363
+cooling,loss,cooling_demand_2,code_min_boulder_co,kWh,256.747910864,cooling_demand.cooling_demand_2,Cooling Demand,399
+cooling,loss,walls_ag,code_min_boulder_co,kWh,10691.2839463,cooling_demand.walls_ag,Walls (AG),400
+cooling,loss,walls_bg,code_min_boulder_co,kWh,984.169075193,cooling_demand.walls_bg,Walls (BG),401
+cooling,loss,roofs,code_min_boulder_co,kWh,2342.33645821,cooling_demand.roofs,Roofs,402
+cooling,loss,floor_slabs,code_min_boulder_co,kWh,3293.51212821,cooling_demand.floor_slabs,Floor Slabs,403
+cooling,loss,windows,code_min_boulder_co,kWh,10230.8298771,cooling_demand.windows,Windows,407
+cooling,loss,thermal_bridges,code_min_boulder_co,kWh,5479.8653383,cooling_demand.thermal_bridges,Thermal Bridges,409
+cooling,loss,ventilation_basic,code_min_boulder_co,kWh,3865.40290385,cooling_demand.ventilation_basic,Ventilation (Basic),412
+cooling,loss,ventilation_addn_l,code_min_boulder_co,kWh,0,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),413
+cooling,gain,north,code_min_boulder_co,kWh,103.751550615,cooling_demand.north,North,414
+cooling,gain,east,code_min_boulder_co,kWh,0,cooling_demand.east,East,415
+cooling,gain,south,code_min_boulder_co,kWh,5849.06637446,cooling_demand.south,South,416
+cooling,gain,west,code_min_boulder_co,kWh,0,cooling_demand.west,West,417
+cooling,gain,horizontal,code_min_boulder_co,kWh,0,cooling_demand.horizontal,Horizontal,418
+cooling,gain,sum_opaque_areas,code_min_boulder_co,kWh,3618.59009779,cooling_demand.sum_opaque_areas,Sum opaque areas,419
+cooling,gain,internal_gains,code_min_boulder_co,kWh,5759.69750925,cooling_demand.internal_gains,Internal Gains,420
+cooling,limit,demand_limit,code_min_boulder_co,kWh,3907.32711644,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366
+heating,loss,walls_ag,as_drawn,kWh,5844.92333637,heating_demand.walls_ag,Walls (AG),376
+heating,loss,walls_bg,as_drawn,kWh,590.056467051,heating_demand.walls_bg,Walls (BG),377
+heating,loss,roofs,as_drawn,kWh,1349.91396119,heating_demand.roofs,Roofs,378
+heating,loss,floor_slabs,as_drawn,kWh,736.837896193,heating_demand.floor_slabs,Floor Slabs,379
+heating,loss,windows,as_drawn,kWh,5276.96071286,heating_demand.windows,Windows,383
+heating,loss,thermal_bridges,as_drawn,kWh,1425.28876492,heating_demand.thermal_bridges,Thermal Bridges,385
+heating,loss,ventilation,as_drawn,kWh,3836.993626,heating_demand.ventilation,Ventilation,388
+heating,gain,heating_demand,as_drawn,kWh,9743.96882247,heating_demand.heating_demand,Heating Demand,389
+heating,gain,north,as_drawn,kWh,91.7204951003,heating_demand.north,North,390
+heating,gain,east,as_drawn,kWh,0,heating_demand.east,East,391
+heating,gain,south,as_drawn,kWh,5464.68530474,heating_demand.south,South,392
+heating,gain,west,as_drawn,kWh,0,heating_demand.west,West,393
+heating,gain,horizontal,as_drawn,kWh,0,heating_demand.horizontal,Horizontal,394
+heating,gain,sum_opaque_areas,as_drawn,kWh,2011.65857894,heating_demand.sum_opaque_areas,Sum opaque areas,395
+heating,gain,internal_gains,as_drawn,kWh,2973.57929316,heating_demand.internal_gains,Internal Gains,396
+heating,limit,demand_limit,as_drawn,kWh,5589.64851379,certification_limits.heat_demand_limit,Heat Demand Limit,363
+cooling,loss,cooling_demand_2,as_drawn,kWh,485.058296689,cooling_demand.cooling_demand_2,Cooling Demand,399
+cooling,loss,walls_ag,as_drawn,kWh,8427.19007024,cooling_demand.walls_ag,Walls (AG),400
+cooling,loss,walls_bg,as_drawn,kWh,955.222925923,cooling_demand.walls_bg,Walls (BG),401
+cooling,loss,roofs,as_drawn,kWh,1946.30123865,cooling_demand.roofs,Roofs,402
+cooling,loss,floor_slabs,as_drawn,kWh,1192.84253361,cooling_demand.floor_slabs,Floor Slabs,403
+cooling,loss,windows,as_drawn,kWh,7608.30354159,cooling_demand.windows,Windows,407
+cooling,loss,thermal_bridges,as_drawn,kWh,2054.97636764,cooling_demand.thermal_bridges,Thermal Bridges,409
+cooling,loss,ventilation_basic,as_drawn,kWh,2504.89120289,cooling_demand.ventilation_basic,Ventilation (Basic),412
+cooling,loss,ventilation_addn_l,as_drawn,kWh,0,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),413
+cooling,gain,north,as_drawn,kWh,118.425415852,cooling_demand.north,North,414
+cooling,gain,east,as_drawn,kWh,0,cooling_demand.east,East,415
+cooling,gain,south,as_drawn,kWh,6337.53285071,cooling_demand.south,South,416
+cooling,gain,west,as_drawn,kWh,0,cooling_demand.west,West,417
+cooling,gain,horizontal,as_drawn,kWh,0,cooling_demand.horizontal,Horizontal,418
+cooling,gain,sum_opaque_areas,as_drawn,kWh,2455.40980493,cooling_demand.sum_opaque_areas,Sum opaque areas,419
+cooling,gain,internal_gains,as_drawn,kWh,5759.69750925,cooling_demand.internal_gains,Internal Gains,420
+cooling,limit,demand_limit,as_drawn,kWh,3907.32711644,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366
+heating,loss,walls_ag,better_erv,kWh,5857.01956385,heating_demand.walls_ag,Walls (AG),376
+heating,loss,walls_bg,better_erv,kWh,590.056467051,heating_demand.walls_bg,Walls (BG),377
+heating,loss,roofs,better_erv,kWh,1352.70764477,heating_demand.roofs,Roofs,378
+heating,loss,floor_slabs,better_erv,kWh,736.837896193,heating_demand.floor_slabs,Floor Slabs,379
+heating,loss,windows,better_erv,kWh,5287.88152628,heating_demand.windows,Windows,383
+heating,loss,thermal_bridges,better_erv,kWh,1428.2384387,heating_demand.thermal_bridges,Thermal Bridges,385
+heating,loss,ventilation,better_erv,kWh,3330.35000606,heating_demand.ventilation,Ventilation,388
+heating,gain,heating_demand,better_erv,kWh,9287.27859538,heating_demand.heating_demand,Heating Demand,389
+heating,gain,north,better_erv,kWh,91.7204951003,heating_demand.north,North,390
+heating,gain,east,better_erv,kWh,0,heating_demand.east,East,391
+heating,gain,south,better_erv,kWh,5464.68530474,heating_demand.south,South,392
+heating,gain,west,better_erv,kWh,0,heating_demand.west,West,393
+heating,gain,horizontal,better_erv,kWh,0,heating_demand.horizontal,Horizontal,394
+heating,gain,sum_opaque_areas,better_erv,kWh,2011.65857894,heating_demand.sum_opaque_areas,Sum opaque areas,395
+heating,gain,internal_gains,better_erv,kWh,2973.57929316,heating_demand.internal_gains,Internal Gains,396
+heating,limit,demand_limit,better_erv,kWh,5589.64851379,certification_limits.heat_demand_limit,Heat Demand Limit,363
+cooling,loss,cooling_demand_2,better_erv,kWh,507.912849561,cooling_demand.cooling_demand_2,Cooling Demand,399
+cooling,loss,walls_ag,better_erv,kWh,8427.19007024,cooling_demand.walls_ag,Walls (AG),400
+cooling,loss,walls_bg,better_erv,kWh,955.222925923,cooling_demand.walls_bg,Walls (BG),401
+cooling,loss,roofs,better_erv,kWh,1946.30123865,cooling_demand.roofs,Roofs,402
+cooling,loss,floor_slabs,better_erv,kWh,1192.84253361,cooling_demand.floor_slabs,Floor Slabs,403
+cooling,loss,windows,better_erv,kWh,7608.30354159,cooling_demand.windows,Windows,407
+cooling,loss,thermal_bridges,better_erv,kWh,2054.97636764,cooling_demand.thermal_bridges,Thermal Bridges,409
+cooling,loss,ventilation_basic,better_erv,kWh,2218.58430241,cooling_demand.ventilation_basic,Ventilation (Basic),412
+cooling,loss,ventilation_addn_l,better_erv,kWh,0,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),413
+cooling,gain,north,better_erv,kWh,118.425415852,cooling_demand.north,North,414
+cooling,gain,east,better_erv,kWh,0,cooling_demand.east,East,415
+cooling,gain,south,better_erv,kWh,6337.53285071,cooling_demand.south,South,416
+cooling,gain,west,better_erv,kWh,0,cooling_demand.west,West,417
+cooling,gain,horizontal,better_erv,kWh,0,cooling_demand.horizontal,Horizontal,418
+cooling,gain,sum_opaque_areas,better_erv,kWh,2455.40980493,cooling_demand.sum_opaque_areas,Sum opaque areas,419
+cooling,gain,internal_gains,better_erv,kWh,5759.69750925,cooling_demand.internal_gains,Internal Gains,420
+cooling,limit,demand_limit,better_erv,kWh,3907.32711644,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366
+heating,loss,walls_ag,envelope,kWh,4097.94544991,heating_demand.walls_ag,Walls (AG),376
+heating,loss,walls_bg,envelope,kWh,313.467498121,heating_demand.walls_bg,Walls (BG),377
+heating,loss,roofs,envelope,kWh,1070.66981357,heating_demand.roofs,Roofs,378
+heating,loss,floor_slabs,envelope,kWh,557.993746632,heating_demand.floor_slabs,Floor Slabs,379
+heating,loss,windows,envelope,kWh,5237.97167051,heating_demand.windows,Windows,383
+heating,loss,thermal_bridges,envelope,kWh,583.78336931,heating_demand.thermal_bridges,Thermal Bridges,385
+heating,loss,ventilation,envelope,kWh,3298.91638039,heating_demand.ventilation,Ventilation,388
+heating,gain,heating_demand,envelope,kWh,6385.65973214,heating_demand.heating_demand,Heating Demand,389
+heating,gain,north,envelope,kWh,91.7204951003,heating_demand.north,North,390
+heating,gain,east,envelope,kWh,0,heating_demand.east,East,391
+heating,gain,south,envelope,kWh,5464.68530474,heating_demand.south,South,392
+heating,gain,west,envelope,kWh,0,heating_demand.west,West,393
+heating,gain,horizontal,envelope,kWh,0,heating_demand.horizontal,Horizontal,394
+heating,gain,sum_opaque_areas,envelope,kWh,1421.73317171,heating_demand.sum_opaque_areas,Sum opaque areas,395
+heating,gain,internal_gains,envelope,kWh,2973.57929316,heating_demand.internal_gains,Internal Gains,396
+heating,limit,demand_limit,envelope,kWh,5589.64851379,certification_limits.heat_demand_limit,Heat Demand Limit,363
+cooling,loss,cooling_demand_2,envelope,kWh,672.016206724,cooling_demand.cooling_demand_2,Cooling Demand,399
+cooling,loss,walls_ag,envelope,kWh,5913.59972505,cooling_demand.walls_ag,Walls (AG),400
+cooling,loss,walls_bg,envelope,kWh,507.462179397,cooling_demand.walls_bg,Walls (BG),401
+cooling,loss,roofs,envelope,kWh,1545.04563141,cooling_demand.roofs,Roofs,402
+cooling,loss,floor_slabs,envelope,kWh,903.317646814,cooling_demand.floor_slabs,Floor Slabs,403
+cooling,loss,windows,envelope,kWh,7558.73112739,cooling_demand.windows,Windows,407
+cooling,loss,thermal_bridges,envelope,kWh,842.437073514,cooling_demand.thermal_bridges,Thermal Bridges,409
+cooling,loss,ventilation_basic,envelope,kWh,2553.45809842,cooling_demand.ventilation_basic,Ventilation (Basic),412
+cooling,loss,ventilation_addn_l,envelope,kWh,0,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),413
+cooling,gain,north,envelope,kWh,118.425415852,cooling_demand.north,North,414
+cooling,gain,east,envelope,kWh,0,cooling_demand.east,East,415
+cooling,gain,south,envelope,kWh,6337.53285071,cooling_demand.south,South,416
+cooling,gain,west,envelope,kWh,0,cooling_demand.west,West,417
+cooling,gain,horizontal,envelope,kWh,0,cooling_demand.horizontal,Horizontal,418
+cooling,gain,sum_opaque_areas,envelope,kWh,1716.91403714,cooling_demand.sum_opaque_areas,Sum opaque areas,419
+cooling,gain,internal_gains,envelope,kWh,5759.69750925,cooling_demand.internal_gains,Internal Gains,420
+cooling,limit,demand_limit,envelope,kWh,3907.32711644,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366
+heating,loss,walls_ag,hp_windows,kWh,4117.52981255,heating_demand.walls_ag,Walls (AG),376
+heating,loss,walls_bg,hp_windows,kWh,313.467498121,heating_demand.walls_bg,Walls (BG),377
+heating,loss,roofs,hp_windows,kWh,1075.78661812,heating_demand.roofs,Roofs,378
+heating,loss,floor_slabs,hp_windows,kWh,557.993746632,heating_demand.floor_slabs,Floor Slabs,379
+heating,loss,windows,hp_windows,kWh,3884.82284154,heating_demand.windows,Windows,383
+heating,loss,thermal_bridges,hp_windows,kWh,517.664237351,heating_demand.thermal_bridges,Thermal Bridges,385
+heating,loss,ventilation,hp_windows,kWh,3314.68212825,heating_demand.ventilation,Ventilation,388
+heating,gain,heating_demand,hp_windows,kWh,5222.85653765,heating_demand.heating_demand,Heating Demand,389
+heating,gain,north,hp_windows,kWh,83.1862356827,heating_demand.north,North,390
+heating,gain,east,hp_windows,kWh,0,heating_demand.east,East,391
+heating,gain,south,hp_windows,kWh,5390.09337151,heating_demand.south,South,392
+heating,gain,west,hp_windows,kWh,0,heating_demand.west,West,393
+heating,gain,horizontal,hp_windows,kWh,0,heating_demand.horizontal,Horizontal,394
+heating,gain,sum_opaque_areas,hp_windows,kWh,1378.94443053,heating_demand.sum_opaque_areas,Sum opaque areas,395
+heating,gain,internal_gains,hp_windows,kWh,2973.57929316,heating_demand.internal_gains,Internal Gains,396
+heating,limit,demand_limit,hp_windows,kWh,5589.64851379,certification_limits.heat_demand_limit,Heat Demand Limit,363
+cooling,loss,cooling_demand_2,hp_windows,kWh,805.398759553,cooling_demand.cooling_demand_2,Cooling Demand,399
+cooling,loss,walls_ag,hp_windows,kWh,5959.18725489,cooling_demand.walls_ag,Walls (AG),400
+cooling,loss,walls_bg,hp_windows,kWh,507.462179397,cooling_demand.walls_bg,Walls (BG),401
+cooling,loss,roofs,hp_windows,kWh,1556.95628095,cooling_demand.roofs,Roofs,402
+cooling,loss,floor_slabs,hp_windows,kWh,903.317646814,cooling_demand.floor_slabs,Floor Slabs,403
+cooling,loss,windows,hp_windows,kWh,5622.39687841,cooling_demand.windows,Windows,407
+cooling,loss,thermal_bridges,hp_windows,kWh,749.201163312,cooling_demand.thermal_bridges,Thermal Bridges,409
+cooling,loss,ventilation_basic,hp_windows,kWh,2739.84132411,cooling_demand.ventilation_basic,Ventilation (Basic),412
+cooling,loss,ventilation_addn_l,hp_windows,kWh,0,cooling_demand.ventilation_addn_l,Ventilation (Addn'l),413
+cooling,gain,north,hp_windows,kWh,107.406360412,cooling_demand.north,North,414
+cooling,gain,east,hp_windows,kWh,0,cooling_demand.east,East,415
+cooling,gain,south,hp_windows,kWh,6251.02671159,cooling_demand.south,South,416
+cooling,gain,west,hp_windows,kWh,0,cooling_demand.west,West,417
+cooling,gain,horizontal,hp_windows,kWh,0,cooling_demand.horizontal,Horizontal,418
+cooling,gain,sum_opaque_areas,hp_windows,kWh,1674.70442723,cooling_demand.sum_opaque_areas,Sum opaque areas,419
+cooling,gain,internal_gains,hp_windows,kWh,5759.69750925,cooling_demand.internal_gains,Internal Gains,420
+cooling,limit,demand_limit,hp_windows,kWh,3907.32711644,certification_limits.total_cooling_demand_limit,Total Cooling Demand Limit,366

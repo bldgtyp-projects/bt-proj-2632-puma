@@ -1,9 +1,55 @@
 {
-  "status": "pending",
-  "project": {
-    "slug": "0000-example-report",
-    "name": "Example Passive House Report"
-  },
-  "schema_version": "0.1.0",
-  "variants": []
+  "schema_version": "1.0.0",
+  "phpp_version": "10.6",
+  "generated_at": "2026-12-10T18:30:16.768148Z",
+  "generator": "btwr@0.0.1",
+  "status": "ok",
+  "variants": [
+    {
+      "id": "code_min_boulder_co",
+      "name": "Code Min (Boulder Co.)",
+      "order": 0,
+      "color": "auto",
+      "recommended": false,
+      "source_column": "G"
+    },
+    {
+      "id": "as_drawn",
+      "name": "As-Drawn",
+      "order": 1,
+      "color": "auto",
+      "recommended": false,
+      "source_column": "H"
+    },
+    {
+      "id": "better_erv",
+      "name": "+Better ERV",
+      "order": 2,
+      "color": "auto",
+      "recommended": false,
+      "source_column": "I"
+    },
+    {
+      "id": "envelope",
+      "name": "+Envelope",
+      "order": 3,
+      "color": "auto",
+      "recommended": false,
+      "source_column": "J"
+    },
+    {
+      "id": "hp_windows",
+      "name": "+HP windows",
+      "order": 4,
+      "color": "auto",
+      "recommended": true,
+      "source_column": "K"
+    }
+  ],
+  "recommended_variant_id": "hp_windows",
+  "source_workbook": {
+    "path": "/Users/johnmitchell/Dropbox/bldgtyp/2632 198 Puma/07_PHPP/2632 198 Puma.xlsx",
+    "sha256": "a160c0a07ec99bc3208c4810528863953a08ce01c533e288f7d4740ed21fecce",
+    "size_bytes": 12861157
+  }
 }

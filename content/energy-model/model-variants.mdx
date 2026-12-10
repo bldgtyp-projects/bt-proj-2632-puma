@@ -1,30 +1,52 @@
 ---
 kicker: "02"
 title: "Model Variants"
-dek: "Compare the design options that define the energy-model decision space."
+dek: "The five design options tested in the energy model."
 ---
 
-As shown in the results below, in order to assess the building performance we have tested the building in five distinct
-configurations (variants):
+We tested the house in five configurations (variants). The first is a code-minimum house for comparison. The second is
+the current design, and each one after that adds one set of improvements to the one before it:
 
-1. **Code-Minimum:** A version which meets but does not exceed the **<VarLink
+1. **Code Min (Boulder Co.):** The same house built to meet, but not exceed, the **<VarLink
 hrefKey="narrative.energy_code.code_base_url" target="_blank" rel="noopener noreferrer"><Var
-k="narrative.energy_code.name" /> / <Var k="narrative.energy_code.zone" /></VarLink>** code minimums for assembly
-R-values, window U-values, airtightness and equipment efficiencies. This variant assumes a typical residential
-"extract-only" (bath fan) ventilation system, and that the building uses all-electric appliances and equipment for
-heating, cooling, hot-water and cooking.
+k="narrative.energy_code.name" /> / <Var k="narrative.climate.ashrae_location_name" /></VarLink>** minimums for insulation,
+windows (U-<Var k="narrative.energy_code.window_min_u_value" />), and airtightness (<Var
+k="narrative.energy_code.ach_limit" /> ACH50). It has exhaust-only (bath fan) ventilation with no heat recovery.
 
-2. **Improved Envelope:** This variant improves the window U-values, assembly R-values, and total airtightness of the
-building beyond the "code-minimum" levels, but not quite to full "Passive House" level. 
+2. **As-Drawn:** The assemblies in the November 25 drawing set, with assumptions where details are not drawn yet (see
+[Envelope Assemblies](/building_envelope/#recommended-assemblies)), and the Marvin Ultimate triple-pane windows
+specified on A7.1. The drawings do not set an airtightness target or a ventilation unit. We assumed the Phius
+airtightness limit of 0.06 cfm50/ft² of envelope (about 1.0 ACH50) and a mid-range energy recovery ventilator (ERV),
+the RenewAire EV Premium X.
 
-3. **Improved HVAC:** This variant includes a dedicated fresh-air ventilation system with heat recovery (HRV). This 
-system is assumed to be a "basic" HRV with 70% heat-recovery (unit). This variant shows a slight increase in the overall 
-site-energy, due to the increased fan-energy needed.
+3. **+Better ERV:** Replaces the ERV with a high-performance unit, the Zehnder ComfoAir Q450 ERV. It recovers more heat
+(82% instead of 75%, as rated by the Home Ventilation Institute) and more moisture (71% instead of 53%), which helps
+keep the indoor air from getting too dry in winter. It also uses much less fan power: about 17 watts instead of 116.
 
-4. **PHI EnerPHit 'By Component' [RECOMMENDED]:** A variant which meets the stringent Passive House Institute (PHI) EnerPHit
-(Energy Retrofit) standard's prescriptive targets for envelope U-values, airtightness, windows, and equipment efficiencies.
-This variant also includes a high performance ERV system for fresh-air ventilation.
+4. **+Envelope:** Upgrades every floor, wall, and roof assembly to the recommended version on the
+[Envelope](/building_envelope/#recommended-assemblies) page. It also assumes better detailing where assemblies meet and
+around the windows, which cuts the thermal-bridge allowance from 10% to 5%. This variant meets the Phius CORE
+peak heating load limit and comes close to the heating demand limit, but does not meet it.
 
-5. **PHI EnerPHit 'By Demand' :** A version which increases assembly R-values, window U-values, and mechanical system efficiencies 
-to meet the PHI-EnerPHit 'by Demand'  energy performance certification criteria. Due to the higher level of wall insulation required
-at the existing brick masonry, this variant is not recommended in this case.
+5. **+HP windows [RECOMMENDED]:** Replaces the windows with Passive House-quality triple-pane windows with insulated
+frames. The average installed U-value (how fast heat escapes—lower is better) drops from 0.22 to 0.16 Btu/hr·ft²·°F,
+and the glass lets in slightly more winter sun (solar heat gain coefficient, SHGC, of 0.45 instead of 0.40). No
+manufacturer has been selected; these are target values. **This variant meets all of the Phius CORE 2024 energy and
+airtightness limits.**
+
+**Thermal-bridge allowance and installation details.** Extra heat is lost where assemblies meet, such as wall-to-floor,
+wall-to-roof, and window-to-wall junctions. For early design, the model uses a percentage allowance (10% in Variants
+2–3; 5% in Variants 4–5). By our estimate the recommended variant would exceed the heating demand limit at 10%.
+Note that **Phius certification does not accept a percentage allowance**: once details are drawn, every positive
+thermal bridge with ψ > 0.006 Btu/hr·ft·°F must be calculated in 2D and entered by linear foot, and all thermally
+bridged details must pass Phius's ISO 13788 moisture check (interior surface relative humidity below 80%). Window
+installation thermal bridges use the conservative Phius default ψ-install of 0.030 Btu/hr·ft·°F (0.052 W/mK) across
+Variants 2–5; setting windows mid-wall in line with the thermal insulation layer (Phius 0.020 default) or calculating
+project-specific ψ-install values provides additional heating-demand margin.
+
+**Wind screening.** The model assumes moderate wind screening based on the surrounding trees and terrain. For Phius
+certification, moderate screening must be justified with a site plan and written narrative.
+
+**Heating, cooling, and hot water.** Every variant, including As-Drawn, assumes electric heat pumps for all three. The
+radiant floor heating, wood-burning fireplace, and hot water branch piping are not included in these results yet. None
+of the variants includes solar panels.

@@ -4,23 +4,23 @@ project_title: Puma
 client_name: Vista Homes
 building_name: Puma Home
 phase: Design Analysis
-report_date: '2026-12-07'
+report_date: '2026-12-10'
 prepared_by: bldgtyp, llc
 contact_email: ed@bldgtyp.com
-target_standard: TBD
-certification_program: TBD
-certification_path: TBD
-recommended_variant_id: null
+target_standard: Phius CORE 2024
+certification_program: Design analysis only
+certification_path: Phius CORE 2024 performance targets; certification not yet decided
+recommended_variant_id: hp_windows
 building:
-  address: TBD
-  city: TBD
-  state: TBD
-  climate_zone: TBD
-  building_type: TBD
-  total_num_occupants: null
+  address: 198 Puma Drive
+  city: Boulder
+  state: CO
+  climate_zone: ASHRAE 5B
+  building_type: single-family residential
+  total_num_occupants: 3
 source_files:
   phpp_path: ../07_PHPP/2632 198 Puma.xlsx
-  cad_files_received_date: null
+  cad_files_received_date: November 25, 2026
   data_dir: data
   assets_dir: public/assets
 publishing:
@@ -29,59 +29,66 @@ publishing:
   access:
     mode: public
     allowed_emails: []
-certification_pathways: null
+custom_pages:
+- slug: hot-water
+  label: Hot Water
+certification_pathways:
+  show:
+  - phius-core-2024
+  - phius-zero-2024
+  recommended: phius-core-2024
 narrative:
   certification:
-    target: null
-    ph_ach_limit: null
-    phi_lcd_limit: null
-    phi_cd_limit: null
-    phi_leb_cd_limit: null
-    enph_hd_limit: null
-    enph_per_limit: null
-    enph_bg_limit: null
-    enph_ag_ext_limit: null
-    enph_ag_int_limit: null
-    enph_uw_limit: null
-    phius_hd_limit: null
-    phius_cd_limit: null
-    phius_hl_limit: null
-    phius_cl_limit: null
-    phius_nse_limit: null
-    phius_cfm50_limit: null
+    target: Phius CORE 2024
+    ph_ach_limit: '1.0'
+    phi_lcd_limit:
+    phi_cd_limit:
+    phi_leb_cd_limit:
+    enph_hd_limit:
+    enph_per_limit:
+    enph_bg_limit:
+    enph_ag_ext_limit:
+    enph_ag_int_limit:
+    enph_uw_limit:
+    phius_hd_limit: '10.3'
+    phius_cd_limit: '7.2'
+    phius_hl_limit: '7.5'
+    phius_cl_limit: '2.9'
+    phius_nse_limit: '5850'
+    phius_cfm50_limit: '0.06'
   climate:
-    weather_station_name: null
-    weather_station_url: null
-    state_name: null
-    state_name_abbreviation: null
-    ashrae_location_name: null
-    ashrae_design_temps: null
-    ashrae_winter_design_temp_F: null
-    ashrae_winter_design_temp_C: null
+    weather_station_name: 'Broomfield/Jeffco [Boulder - SURFRAD] :: 724699 :: Phius climate data, adjusted to site elevation (7,120 ft)'
+    weather_station_url: https://energyplus-weather.s3.amazonaws.com/north_and_central_america_wmo_region_4/USA/CO/USA_CO_Boulder-Broomfield-Jefferson.County.AP.724699_TMY3/USA_CO_Boulder-Broomfield-Jefferson.County.AP.724699_TMY3.zip
+    state_name: Colorado
+    state_name_abbreviation: CO
+    ashrae_location_name: Zone 5(B)
+    ashrae_design_temps: -2.2°F (-19.0°C)
+    ashrae_winter_design_temp_F: '-2.2'
+    ashrae_winter_design_temp_C: '-19.0'
   energy_code:
-    name: null
-    zone: null
-    link: null
-    code_base_url: null
-    code_airtightness_url: null
-    u_val_link: null
-    ach_link: null
-    ach_limit: null
-    window_min_u_value: null
+    name: Boulder County BuildSmart Code
+    zone: ''
+    link: https://bouldercounty.gov/property-and-land/land-use/building/building-code-amendments/
+    code_base_url: https://bouldercounty.gov/property-and-land/land-use/building/building-code-amendments/
+    code_airtightness_url: https://assets.bouldercounty.gov/wp-content/uploads/2026/06/cpp-boulder-county-building-code-amendments-2026.pdf
+    u_val_link: https://assets.bouldercounty.gov/wp-content/uploads/2026/06/cpp-boulder-county-building-code-amendments-2026.pdf
+    ach_link: https://assets.bouldercounty.gov/wp-content/uploads/2026/06/cpp-boulder-county-building-code-amendments-2026.pdf
+    ach_limit: '3.0'
+    window_min_u_value: '0.27'
   co2:
-    subregion_name: null
-    epa_subgrid_name: null
-    occupancy: null
-    target_tons: null
-    taget_co2_per_person: null
+    subregion_name: WECC Rockies eGRID (2020)
+    epa_subgrid_name: WECC Rockies (RMPA)
+    occupancy: '3'
+    target_tons: '3'
+    taget_co2_per_person: '1.0'
   windows:
-    ph_window_u_value: null
-    ph_window_r_value: null
-    comfort_target_r_value: null
-    comfort_target_u_value: null
+    ph_window_u_value: '0.162'
+    ph_window_r_value: '6.2'
+    comfort_target_r_value: '8.7'
+    comfort_target_u_value: '0.115'
   mechanical:
     erv:
-      manufacturer_name: null
-      type_name: null
-      link: null
+      manufacturer_name: Zehnder America
+      type_name: ComfoAir Q450 ERV
+      link: https://zehnderamerica.com/products/ventilator/comfoair-q/
   user_defined: {}

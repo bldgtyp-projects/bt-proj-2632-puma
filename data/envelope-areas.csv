@@ -1,0 +1,8 @@
+assembly_id,assembly_name,envelope_field_id,group_number,exposure,area_m2,area_ft2,surface_count
+01ud,FLA-1,envelope.floor_bg,11,B,50.1164156352,539.448608469,1
+02ud,FLA-2,envelope.wall_bg,12,A,49.4552725959,532.332124019,1
+03ud,EWA-1,envelope.party_wall,8,A,145.566165322,1566.86116371,6
+04ud,EWA-2,envelope.wall_ag,8,A,62.9800910269,677.912058057,3
+05ud,EWA-3,envelope.roof,8,A,43.5203951594,468.449634939,3
+06ud,EWA-4,envelope.assembly_06,9,B,21.8673396423,235.378085034,2
+07ud,RA-1,envelope.assembly_07,10,A,100.945163602,1086.56469835,1
