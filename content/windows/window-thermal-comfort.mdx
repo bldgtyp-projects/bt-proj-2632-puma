@@ -9,21 +9,21 @@ chilled and cold air drops off the glass as a draft, even when the room itself i
 without a heater below the glass.
 
 Phius limits how cold the inside of a window can be on a design winter day using the official **Phius Window Comfort &
-Condensation Risk Assessment Tool**. For the Broomfield/Jeffco station, that tool uses an ASHRAE 99% design temperature
-of <Var k="narrative.climate.ashrae_winter_design_temp_F"/>°F (<Var k="narrative.climate.ashrae_winter_design_temp_C"/>°C)
-(note that a custom Phius climate dataset for the 7,100 ft site may be colder still). The higher the top of the window
-sits above the finished floor, the stricter the limit. Because the living and dining room is double-height, its upper
-south windows carry the strictest limit in the house: a whole-window U-value of
+Condensation Risk Assessment Tool**. For the official Puma Drive custom Phius climate dataset (Climate Zone 6B), that
+tool uses an ASHRAE 99% design temperature of
+<Var k="narrative.climate.ashrae_winter_design_temp_F"/>°F (<Var k="narrative.climate.ashrae_winter_design_temp_C"/>°C).
+The higher the top of the window sits above the finished floor, the stricter the limit. Because the living and dining
+room is double-height, its upper south windows carry the strictest limit in the house: a whole-window U-value of
 <Var k="narrative.windows.comfort_target_u_value" /> Btu/hr·ft²·°F (R-<Var k="narrative.windows.comfort_target_r_value" />)
 or lower.
 
 | Windows | Top of window above floor | Phius limit (U-value) | As drawn (Marvin Ultimate) | Recommended |
 | --- | --- | --- | --- | --- |
-| Level 0 glass doors | 7.3 ft | 0.179 | 0.174 | 0.124 |
-| Level 1 south | 7.9 ft | 0.170 | **0.173 to 0.201** | 0.123 to 0.138 |
-| South, small units below the upper windows | 9.3 ft | 0.150 | **0.246 to 0.259** | **0.156 to 0.159** |
-| South, upper windows | 17.2 ft | 0.115 | **0.173 to 0.201** | **0.123 to 0.138** |
-| North, bedroom and office | 7.2 ft | 0.180 | **0.210** | 0.141 |
+| Level 0 glass doors | 7.3 ft | 0.185 | 0.174 | 0.124 |
+| Level 1 south | 7.9 ft | 0.176 | **0.173 to 0.201** | 0.123 to 0.138 |
+| South, small units below the upper windows | 9.3 ft | 0.156 | **0.246 to 0.259** | **0.156 to 0.159** |
+| South, upper windows | 17.2 ft | 0.120 | **0.173 to 0.201** | **0.123 to 0.138** |
+| North, bedroom and office | 7.2 ft | 0.187 | **0.210** | 0.141 |
 
 Phius evaluates comfort **one individual lite at a time** (blended or stacked assembly U-values are not permitted), using
 **either** the manufacturer's **NFRC standard-size whole-window U-value** or the project-specific U-value at the as-built
@@ -31,13 +31,13 @@ lite size from WUFI Passive. The values in the table above are calculated at the
 installation thermal bridges). For small lites such as the 9.3 ft south units, using the NFRC standard-size rating is
 usually much more favorable because the standard test size dilutes the frame fraction.
 
-- **As drawn:** at −2.2°F, the Marvin windows fail the Phius comfort limit everywhere except the Level 0 glass doors
-  (failing ranges shown in bold).
+- **As drawn:** at 0.3°F, the Marvin windows fail the Phius comfort limit on most facades—passing only at the Level 0
+  glass doors and the widest Level 1 south lites (ranges with failing units shown in bold).
 - **Recommended:** the generic Passive House windows in the recommended variant pass at Level 0, Level 1 south, and the
-  north windows. The small 9.3 ft south units are slightly over the limit at their drawn size (`0.156–0.159` vs.
-  `0.150`) and should be checked using NFRC standard-size whole-window ratings. The tall upper south windows (`17.2 ft`)
-  require `U ≤ 0.115`—tighter than the modeled `0.123–0.138`—so they will need either ultra-low-U glazing/frames
-  confirmed by datasheet or the perimeter-heating compliance path below.
+  north windows. The narrowest of the small 9.3 ft south units are just over the limit at their drawn size
+  (`0.156–0.159` vs. `0.156`) and should be checked using NFRC standard-size whole-window ratings. The tall upper south
+  windows (`17.2 ft`) require `U ≤ 0.120`—tighter than the modeled `0.123–0.138`—so they will need either ultra-low-U
+  glazing/frames confirmed by datasheet or the perimeter-heating compliance path below.
 - **Perimeter-heating alternative (comfort only):** Phius (Appendix N-3) allows active heating located within **3 ft in
   plan** of a window to satisfy the comfort criterion. Two key rules apply: (1) if the perimeter heat is a
   **supplementary** system rather than the primary heat source, Phius requires adding an extra source-energy penalty to

@@ -4,20 +4,22 @@ title: "Climate Data"
 dek: "Document the climate file and monthly conditions driving the model."
 ---
 
-All five variants use Phius's nearest standard weather dataset, adjusted for the home's ~7,120 ft elevation:
+All five variants use the official custom Phius certification climate dataset issued for 198 Puma Drive (**Climate Zone
+6B**, station elevation 7,096 ft, adjusted to the home's ~7,120 ft site elevation):
 
 <VarLink hrefKey="narrative.climate.weather_station_url" target="_blank" rel="noopener noreferrer">
     - <Var k="narrative.climate.weather_station_name" />
 </VarLink>
 
 Phius energy models use Meteonorm-generated monthly average temperatures and solar radiation—paired with extreme winter
-and summer design-day conditions—rather than hour-by-hour weather files. That keeps the inputs transparent while still
-capturing cold mountain winters and strong Colorado sun.
+and summer design-day conditions (99% heating dry-bulb <Var k="narrative.climate.ashrae_design_temps" />, 1% cooling
+dry-bulb 83.7°F)—rather than hour-by-hour weather files. That keeps the inputs transparent while still capturing cold
+mountain winters and strong Colorado sun.
 
 <div class="btwr-callout">
-    <strong>Custom climate data required for certification:</strong> Phius requires an approved climate dataset within
-    50 linear miles and 400 ft of the site's elevation. Because the Broomfield/Jeffco station sits roughly 1,580 ft
-    below 198 Puma Drive, Phius certification requires a custom climate dataset for the site (which also supplies
-    custom space-conditioning targets). We have requested this dataset from Phius; results and targets in this report
-    are preliminary until it is applied.
+    <strong>Official Phius custom climate dataset applied:</strong> Phius requires an approved climate dataset within 50
+    linear miles and 400 ft of the site's elevation. Because the nearest standard station (Broomfield/Jeffco) sits
+    roughly 1,580 ft below 198 Puma Drive, Phius issued this site-specific climate dataset along with custom Climate
+    Zone 6B space-conditioning targets. All modeled results and Phius 2024 thresholds in this report reflect this
+    official dataset.
 </div>

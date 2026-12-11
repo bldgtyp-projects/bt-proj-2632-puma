@@ -9,7 +9,7 @@ the current design, and each one after that adds one set of improvements to the 
 
 1. **Code Min (Boulder Co.):** The same house built to meet, but not exceed, the **<VarLink
 hrefKey="narrative.energy_code.code_base_url" target="_blank" rel="noopener noreferrer"><Var
-k="narrative.energy_code.name" /> / <Var k="narrative.climate.ashrae_location_name" /></VarLink>** minimums for insulation,
+k="narrative.energy_code.name" /> / <Var k="narrative.energy_code.zone" /></VarLink>** minimums for insulation,
 windows (U-<Var k="narrative.energy_code.window_min_u_value" />), and airtightness (<Var
 k="narrative.energy_code.ach_limit" /> ACH50). It has exhaust-only (bath fan) ventilation with no heat recovery.
 
@@ -36,7 +36,9 @@ airtightness limits.**
 
 **Thermal-bridge allowance and installation details.** Extra heat is lost where assemblies meet, such as wall-to-floor,
 wall-to-roof, and window-to-wall junctions. For early design, the model uses a percentage allowance (10% in Variants
-2–3; 5% in Variants 4–5). By our estimate the recommended variant would exceed the heating demand limit at 10%.
+2–3; 5% in Variants 4–5). Under the custom Climate Zone 6B limit (12.1 kBtu/ft²·yr), the recommended variant has about
+12–13% heating-demand margin at 5% and would still remain inside the limit at a 10% allowance, though with much tighter
+margin (~5%).
 Note that **Phius certification does not accept a percentage allowance**: once details are drawn, every positive
 thermal bridge with ψ > 0.006 Btu/hr·ft·°F must be calculated in 2D and entered by linear foot, and all thermally
 bridged details must pass Phius's ISO 13788 moisture check (interior surface relative humidity below 80%). Window

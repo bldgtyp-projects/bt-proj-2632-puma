@@ -4,7 +4,7 @@ project_title: Puma
 client_name: Vista Homes
 building_name: Puma Home
 phase: Design Analysis
-report_date: '2026-12-10'
+report_date: '2026-12-11'
 prepared_by: bldgtyp, llc
 contact_email: ed@bldgtyp.com
 target_standard: Phius CORE 2024
@@ -15,7 +15,7 @@ building:
   address: 198 Puma Drive
   city: Boulder
   state: CO
-  climate_zone: ASHRAE 5B
+  climate_zone: ASHRAE 6B
   building_type: single-family residential
   total_num_occupants: 3
 source_files:
@@ -50,24 +50,24 @@ narrative:
     enph_ag_ext_limit:
     enph_ag_int_limit:
     enph_uw_limit:
-    phius_hd_limit: '10.3'
-    phius_cd_limit: '7.2'
-    phius_hl_limit: '7.5'
-    phius_cl_limit: '2.9'
+    phius_hd_limit: '12.1'
+    phius_cd_limit: '5.5'
+    phius_hl_limit: '7.1'
+    phius_cl_limit: '2.8'
     phius_nse_limit: '5850'
     phius_cfm50_limit: '0.06'
   climate:
-    weather_station_name: 'Broomfield/Jeffco [Boulder - SURFRAD] :: 724699 :: Phius climate data, adjusted to site elevation (7,120 ft)'
-    weather_station_url: https://energyplus-weather.s3.amazonaws.com/north_and_central_america_wmo_region_4/USA/CO/USA_CO_Boulder-Broomfield-Jefferson.County.AP.724699_TMY3/USA_CO_Boulder-Broomfield-Jefferson.County.AP.724699_TMY3.zip
+    weather_station_name: 'Puma Dr, Boulder CO :: Phius Custom Certification Climate File (7,096 ft station, adjusted to 7,120 ft site)'
+    weather_station_url: https://www.phius.org/climate-data
     state_name: Colorado
     state_name_abbreviation: CO
-    ashrae_location_name: Zone 5(B)
-    ashrae_design_temps: -2.2°F (-19.0°C)
-    ashrae_winter_design_temp_F: '-2.2'
-    ashrae_winter_design_temp_C: '-19.0'
+    ashrae_location_name: Zone 6B
+    ashrae_design_temps: 0.3°F (-17.6°C)
+    ashrae_winter_design_temp_F: '0.3'
+    ashrae_winter_design_temp_C: '-17.6'
   energy_code:
     name: Boulder County BuildSmart Code
-    zone: ''
+    zone: Zone 5B
     link: https://bouldercounty.gov/property-and-land/land-use/building/building-code-amendments/
     code_base_url: https://bouldercounty.gov/property-and-land/land-use/building/building-code-amendments/
     code_airtightness_url: https://assets.bouldercounty.gov/wp-content/uploads/2026/06/cpp-boulder-county-building-code-amendments-2026.pdf
@@ -84,8 +84,8 @@ narrative:
   windows:
     ph_window_u_value: '0.162'
     ph_window_r_value: '6.2'
-    comfort_target_r_value: '8.7'
-    comfort_target_u_value: '0.115'
+    comfort_target_r_value: '8.3'
+    comfort_target_u_value: '0.120'
   mechanical:
     erv:
       manufacturer_name: Zehnder America

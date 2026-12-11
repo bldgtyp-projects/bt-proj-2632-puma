@@ -23,7 +23,7 @@ recommendations throughout this report.
 
 1. **The current design is already a good starting point.** With the Marvin triple-pane windows, a balanced ventilation
    system with heat recovery, and Phius-level airtightness (which the drawings do not specify yet), the as-drawn house
-   needs less than half the heating of the code-minimum house (about 18 kBtu/ft² per year against about 40), and uses
+   needs less than half the heating of the code-minimum house (about 19 kBtu/ft² per year against about 42), and uses
    about 28% less energy overall.
 
 2. **Thicker insulation is the biggest remaining step.** Stepping up insulation on the walls, roof, and below-grade
@@ -34,24 +34,25 @@ recommendations throughout this report.
 3. **Passive House-quality windows are needed to meet Phius, and for comfort.** With the insulation upgrades alone,
    the house meets the Phius peak heating load limit but not the heating demand limit. Better-insulated windows close
    that gap. They are also needed for winter thermal comfort near the glass: under the Phius Window Comfort Tool for
-   Broomfield/Jeffco (−2.2°F design temperature), the Marvin windows fail the comfort limit on most facades, and the
-   tall upper south windows in the double-height living room (U ≤ 0.115) will require either ultra-low-U units or a
-   Phius-confirmed perimeter-heating strategy. See [Window Thermal Comfort](/windows/#window-thermal-comfort).
+   the official Puma Drive custom climate dataset (0.3°F design temperature), the Marvin windows fail the comfort limit
+   on most facades, and the tall upper south windows in the double-height living room (U ≤ 0.120) will require either
+   ultra-low-U units or a Phius-confirmed perimeter-heating strategy. See
+   [Window Thermal Comfort](/windows/#window-thermal-comfort).
 
 4. **The recommended variant meets all Phius CORE 2024 energy and airtightness targets.** It cuts total site energy use
    by about 43% compared with a code-minimum house, with a very small peak heating load (about 1 ton) and comfortable
-   margin on cooling and source energy. Heating demand has about a 7% margin, so careful detailing at wall, roof, and
-   foundation junctions—verified by calculation—will remain important. See
-   [Passive House Thresholds](/energy_model/#passive-house-thresholds) for the full breakdown.
+   margin on cooling and source energy. Heating demand has about a 12–13% margin, though careful detailing at wall, roof,
+   and foundation junctions—verified by calculation—remains important for both thermal performance and moisture safety.
+   See [Passive House Thresholds](/energy_model/#passive-house-thresholds) for the full breakdown.
 
 5. **The sun does a lot of the heating.** Almost all of the glass faces south, and in winter it
    brings in more solar heat than it loses. The evergreens to the southwest and west block some of the low winter sun
    and add about 1 kBtu/ft² per year to the heating demand. In summer, the roof overhang shades the upper windows, but
-   without cooling the house would be above 77°F for about 23% of the year, so the heat pump cooling is needed. See
+   without cooling the house would be above 77°F for about 22% of the year, so the heat pump cooling is needed. See
    [Site Shading](/windows/#site-shading).
 
 <div class="btwr-callout">
-    <strong>Climate data:</strong> The energy model uses the nearest Phius climate data set (Broomfield/Jeffco, about 13 miles away), adjusted to the site elevation. Phius only accepts a climate data set within 400 ft of the site's elevation, and this station is about 1,580 ft lower. Phius certification would require a custom climate data set for the site. We have requested one from Phius and have not received it yet. The results and the Phius targets in this report could change once it is used.
+    <strong>Climate data:</strong> The energy model and performance targets use the official custom Phius climate dataset issued for 198 Puma Drive (Climate Zone 6B, station elevation 7,096 ft adjusted to the 7,120 ft site), replacing the lower-elevation Broomfield/Jeffco station used earlier in design.
 </div>
 
 #### What we recommend
@@ -61,8 +62,9 @@ recommendations throughout this report.
   certification or not. See [Passive House Certifications](/energy_model/#passive-house-certifications).
 - Increase **insulation across the outer shell** as shown in the
   [Recommended Assemblies](/building_envelope/#recommended-assemblies): 6" of exterior insulation on the walls
-  (about R-45 to R-51 above grade, R-32 below grade), 6" of below-deck closed-cell spray foam in the roof (about R-63),
-  and 8" of sub-slab insulation (about R-41).
+  (about R-45 to R-51 above grade, R-32 below grade), 6" of below-deck closed-cell spray foam in the roof (about R-63;
+  specify a higher R-value foam than the conservative R-6/in modeled to exceed the Climate Zone 6B >50% foam-share
+  moisture rule), and 8" of sub-slab insulation (about R-41).
 - Detail the **wall, roof, and foundation junctions** to limit extra heat loss (thermal bridges)—including the eave,
   rake, sill, foundation, and concrete-to-wood wall transition—and verify them by 2D calculation for both heat loss
   and moisture safety.

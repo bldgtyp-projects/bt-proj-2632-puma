@@ -1,97 +1,97 @@
 month,metric,orientation,units,value,source_label,excel_row
-jan,exterior_temperature,,degF,26.4452,Exterior temperature,26
-feb,exterior_temperature,,degF,27.8852,Exterior temperature,26
-mar,exterior_temperature,,degF,35.6252,Exterior temperature,26
-apr,exterior_temperature,,degF,44.4452,Exterior temperature,26
-may,exterior_temperature,,degF,51.8252,Exterior temperature,26
-jun,exterior_temperature,,degF,61.0052,Exterior temperature,26
-jul,exterior_temperature,,degF,68.2052,Exterior temperature,26
-aug,exterior_temperature,,degF,65.8652,Exterior temperature,26
-sep,exterior_temperature,,degF,57.0452,Exterior temperature,26
-oct,exterior_temperature,,degF,45.7052,Exterior temperature,26
-nov,exterior_temperature,,degF,35.0852,Exterior temperature,26
-dec,exterior_temperature,,degF,23.9252,Exterior temperature,26
-jan,solar_radiation,north,kWh/ft2,2.78709119915,Radiation North,27
+jan,exterior_temperature,,degF,24.1844,Exterior temperature,26
+feb,exterior_temperature,,degF,24.5444,Exterior temperature,26
+mar,exterior_temperature,,degF,33.9044,Exterior temperature,26
+apr,exterior_temperature,,degF,40.2044,Exterior temperature,26
+may,exterior_temperature,,degF,49.0244,Exterior temperature,26
+jun,exterior_temperature,,degF,60.7244,Exterior temperature,26
+jul,exterior_temperature,,degF,67.0244,Exterior temperature,26
+aug,exterior_temperature,,degF,64.5044,Exterior temperature,26
+sep,exterior_temperature,,degF,56.7644,Exterior temperature,26
+oct,exterior_temperature,,degF,44.3444,Exterior temperature,26
+nov,exterior_temperature,,degF,33.0044,Exterior temperature,26
+dec,exterior_temperature,,degF,23.8244,Exterior temperature,26
+jan,solar_radiation,north,kWh/ft2,2.04386687938,Radiation North,27
 feb,solar_radiation,north,kWh/ft2,2.78709119915,Radiation North,27
-mar,solar_radiation,north,kWh/ft2,3.53031551892,Radiation North,27
-apr,solar_radiation,north,kWh/ft2,4.08773375875,Radiation North,27
-may,solar_radiation,north,kWh/ft2,5.10966719844,Radiation North,27
-jun,solar_radiation,north,kWh/ft2,5.38837631835,Radiation North,27
-jul,solar_radiation,north,kWh/ft2,5.10966719844,Radiation North,27
-aug,solar_radiation,north,kWh/ft2,3.90192767881,Radiation North,27
-sep,solar_radiation,north,kWh/ft2,2.87999423912,Radiation North,27
-oct,solar_radiation,north,kWh/ft2,2.32257599929,Radiation North,27
-nov,solar_radiation,north,kWh/ft2,1.9509638394,Radiation North,27
-dec,solar_radiation,north,kWh/ft2,2.6012851192,Radiation North,27
-jan,solar_radiation,east,kWh/ft2,6.13160063813,Radiation East,28
-feb,solar_radiation,east,kWh/ft2,6.41030975804,Radiation East,28
-mar,solar_radiation,east,kWh/ft2,8.8257887973,Radiation East,28
-apr,solar_radiation,east,kWh/ft2,9.66191615705,Radiation East,28
-may,solar_radiation,east,kWh/ft2,10.7767526367,Radiation East,28
-jun,solar_radiation,east,kWh/ft2,11.5199769565,Radiation East,28
-jul,solar_radiation,east,kWh/ft2,12.2632012763,Radiation East,28
-aug,solar_radiation,east,kWh/ft2,11.1483647966,Radiation East,28
-sep,solar_radiation,east,kWh/ft2,9.19740095719,Radiation East,28
-oct,solar_radiation,east,kWh/ft2,7.5251462377,Radiation East,28
-nov,solar_radiation,east,kWh/ft2,5.20257023841,Radiation East,28
-dec,solar_radiation,east,kWh/ft2,5.48127935832,Radiation East,28
-jan,solar_radiation,south,kWh/ft2,13.192231676,Radiation South,29
-feb,solar_radiation,south,kWh/ft2,11.8915891164,Radiation South,29
-mar,solar_radiation,south,kWh/ft2,12.2632012763,Radiation South,29
-apr,solar_radiation,south,kWh/ft2,9.84772223699,Radiation South,29
-may,solar_radiation,south,kWh/ft2,8.1754675175,Radiation South,29
-jun,solar_radiation,south,kWh/ft2,6.8748249579,Radiation South,29
-jul,solar_radiation,south,kWh/ft2,7.33934015776,Radiation South,29
-aug,solar_radiation,south,kWh/ft2,9.01159487725,Radiation South,29
-sep,solar_radiation,south,kWh/ft2,11.2412678366,Radiation South,29
-oct,solar_radiation,south,kWh/ft2,12.8206195161,Radiation South,29
-nov,solar_radiation,south,kWh/ft2,12.1702982363,Radiation South,29
-dec,solar_radiation,south,kWh/ft2,13.192231676,Radiation South,29
-jan,solar_radiation,west,kWh/ft2,5.38837631835,Radiation West,30
-feb,solar_radiation,west,kWh/ft2,5.94579455818,Radiation West,30
-mar,solar_radiation,west,kWh/ft2,7.5251462377,Radiation West,30
-apr,solar_radiation,west,kWh/ft2,8.91869183727,Radiation West,30
-may,solar_radiation,west,kWh/ft2,9.66191615705,Radiation West,30
-jun,solar_radiation,west,kWh/ft2,9.75481919702,Radiation West,30
-jul,solar_radiation,west,kWh/ft2,8.63998271736,Radiation West,30
-aug,solar_radiation,west,kWh/ft2,7.98966143756,Radiation West,30
-sep,solar_radiation,west,kWh/ft2,7.80385535761,Radiation West,30
-oct,solar_radiation,west,kWh/ft2,6.2245036781,Radiation West,30
-nov,solar_radiation,west,kWh/ft2,4.92386111849,Radiation West,30
-dec,solar_radiation,west,kWh/ft2,5.38837631835,Radiation West,30
-jan,solar_radiation,horizontal,kWh/ft2,6.96772799787,Horizontal radiation,31
-feb,solar_radiation,horizontal,kWh/ft2,8.08256447753,Horizontal radiation,31
-mar,solar_radiation,horizontal,kWh/ft2,12.4490073562,Horizontal radiation,31
-apr,solar_radiation,horizontal,kWh/ft2,15.7006137552,Horizontal radiation,31
-may,solar_radiation,horizontal,kWh/ft2,18.3018988744,Horizontal radiation,31
-jun,solar_radiation,horizontal,kWh/ft2,18.5806079943,Horizontal radiation,31
-jul,solar_radiation,horizontal,kWh/ft2,18.1160927945,Horizontal radiation,31
-aug,solar_radiation,horizontal,kWh/ft2,16.443838075,Horizontal radiation,31
-sep,solar_radiation,horizontal,kWh/ft2,13.6567468758,Horizontal radiation,31
-oct,solar_radiation,horizontal,kWh/ft2,10.4980435168,Horizontal radiation,31
-nov,solar_radiation,horizontal,kWh/ft2,7.15353407781,Horizontal radiation,31
-dec,solar_radiation,horizontal,kWh/ft2,6.31740671807,Horizontal radiation,31
-jan,dew_point_temperature,,degF,15.44,Dew point temperature,32
-feb,dew_point_temperature,,degF,18.14,Dew point temperature,32
-mar,dew_point_temperature,,degF,24.26,Dew point temperature,32
-apr,dew_point_temperature,,degF,30.02,Dew point temperature,32
-may,dew_point_temperature,,degF,36.5,Dew point temperature,32
-jun,dew_point_temperature,,degF,42.8,Dew point temperature,32
-jul,dew_point_temperature,,degF,45.32,Dew point temperature,32
-aug,dew_point_temperature,,degF,48.92,Dew point temperature,32
-sep,dew_point_temperature,,degF,37.94,Dew point temperature,32
-oct,dew_point_temperature,,degF,27.32,Dew point temperature,32
-nov,dew_point_temperature,,degF,20.3,Dew point temperature,32
+mar,solar_radiation,north,kWh/ft2,3.25160639901,Radiation North,27
+apr,solar_radiation,north,kWh/ft2,4.45934591864,Radiation North,27
+may,solar_radiation,north,kWh/ft2,5.29547327838,Radiation North,27
+jun,solar_radiation,north,kWh/ft2,6.2245036781,Radiation North,27
+jul,solar_radiation,north,kWh/ft2,5.94579455818,Radiation North,27
+aug,solar_radiation,north,kWh/ft2,4.55224895861,Radiation North,27
+sep,solar_radiation,north,kWh/ft2,3.34450943898,Radiation North,27
+oct,solar_radiation,north,kWh/ft2,2.78709119915,Radiation North,27
+nov,solar_radiation,north,kWh/ft2,2.04386687938,Radiation North,27
+dec,solar_radiation,north,kWh/ft2,2.22967295932,Radiation North,27
+jan,solar_radiation,east,kWh/ft2,5.38837631835,Radiation East,28
+feb,solar_radiation,east,kWh/ft2,6.50321279801,Radiation East,28
+mar,solar_radiation,east,kWh/ft2,9.10449791722,Radiation East,28
+apr,solar_radiation,east,kWh/ft2,11.0554617566,Radiation East,28
+may,solar_radiation,east,kWh/ft2,11.3341708765,Radiation East,28
+jun,solar_radiation,east,kWh/ft2,12.2632012763,Radiation East,28
+jul,solar_radiation,east,kWh/ft2,12.3561043162,Radiation East,28
+aug,solar_radiation,east,kWh/ft2,10.8696556767,Radiation East,28
+sep,solar_radiation,east,kWh/ft2,9.38320703713,Radiation East,28
+oct,solar_radiation,east,kWh/ft2,7.33934015776,Radiation East,28
+nov,solar_radiation,east,kWh/ft2,5.75998847824,Radiation East,28
+dec,solar_radiation,east,kWh/ft2,5.10966719844,Radiation East,28
+jan,solar_radiation,south,kWh/ft2,13.7496499158,Radiation South,29
+feb,solar_radiation,south,kWh/ft2,13.192231676,Radiation South,29
+mar,solar_radiation,south,kWh/ft2,13.3780377559,Radiation South,29
+apr,solar_radiation,south,kWh/ft2,10.2193343969,Radiation South,29
+may,solar_radiation,south,kWh/ft2,7.80385535761,Radiation South,29
+jun,solar_radiation,south,kWh/ft2,7.33934015776,Radiation South,29
+jul,solar_radiation,south,kWh/ft2,7.98966143756,Radiation South,29
+aug,solar_radiation,south,kWh/ft2,9.29030399716,Radiation South,29
+sep,solar_radiation,south,kWh/ft2,11.9844921563,Radiation South,29
+oct,solar_radiation,south,kWh/ft2,12.9135225561,Radiation South,29
+nov,solar_radiation,south,kWh/ft2,13.192231676,Radiation South,29
+dec,solar_radiation,south,kWh/ft2,13.5638438359,Radiation South,29
+jan,solar_radiation,west,kWh/ft2,5.01676415847,Radiation West,30
+feb,solar_radiation,west,kWh/ft2,6.50321279801,Radiation West,30
+mar,solar_radiation,west,kWh/ft2,7.98966143756,Radiation West,30
+apr,solar_radiation,west,kWh/ft2,9.10449791722,Radiation West,30
+may,solar_radiation,west,kWh/ft2,9.84772223699,Radiation West,30
+jun,solar_radiation,west,kWh/ft2,10.6838495967,Radiation West,30
+jul,solar_radiation,west,kWh/ft2,11.1483647966,Radiation West,30
+aug,solar_radiation,west,kWh/ft2,10.4980435168,Radiation West,30
+sep,solar_radiation,west,kWh/ft2,8.8257887973,Radiation West,30
+oct,solar_radiation,west,kWh/ft2,6.68901887796,Radiation West,30
+nov,solar_radiation,west,kWh/ft2,5.10966719844,Radiation West,30
+dec,solar_radiation,west,kWh/ft2,5.10966719844,Radiation West,30
+jan,solar_radiation,horizontal,kWh/ft2,7.43224319773,Horizontal radiation,31
+feb,solar_radiation,horizontal,kWh/ft2,9.19740095719,Horizontal radiation,31
+mar,solar_radiation,horizontal,kWh/ft2,14.0283590357,Horizontal radiation,31
+apr,solar_radiation,horizontal,kWh/ft2,16.0722259151,Horizontal radiation,31
+may,solar_radiation,horizontal,kWh/ft2,17.9302867145,Horizontal radiation,31
+jun,solar_radiation,horizontal,kWh/ft2,19.602541434,Horizontal radiation,31
+jul,solar_radiation,horizontal,kWh/ft2,20.0670566339,Horizontal radiation,31
+aug,solar_radiation,horizontal,kWh/ft2,17.7444806346,Horizontal radiation,31
+sep,solar_radiation,horizontal,kWh/ft2,14.7715833555,Horizontal radiation,31
+oct,solar_radiation,horizontal,kWh/ft2,11.1483647966,Horizontal radiation,31
+nov,solar_radiation,horizontal,kWh/ft2,7.89675839759,Horizontal radiation,31
+dec,solar_radiation,horizontal,kWh/ft2,6.68901887796,Horizontal radiation,31
+jan,dew_point_temperature,,degF,13.46,Dew point temperature,32
+feb,dew_point_temperature,,degF,13.46,Dew point temperature,32
+mar,dew_point_temperature,,degF,18.86,Dew point temperature,32
+apr,dew_point_temperature,,degF,24.8,Dew point temperature,32
+may,dew_point_temperature,,degF,33.98,Dew point temperature,32
+jun,dew_point_temperature,,degF,41.54,Dew point temperature,32
+jul,dew_point_temperature,,degF,47.84,Dew point temperature,32
+aug,dew_point_temperature,,degF,46.22,Dew point temperature,32
+sep,dew_point_temperature,,degF,38.48,Dew point temperature,32
+oct,dew_point_temperature,,degF,28.04,Dew point temperature,32
+nov,dew_point_temperature,,degF,19.22,Dew point temperature,32
 dec,dew_point_temperature,,degF,12.92,Dew point temperature,32
-jan,sky_temperature,,degF,-6.52,Sky temperature,33
-feb,sky_temperature,,degF,-0.58,Sky temperature,33
-mar,sky_temperature,,degF,7.52,Sky temperature,33
-apr,sky_temperature,,degF,15.08,Sky temperature,33
-may,sky_temperature,,degF,24.44,Sky temperature,33
-jun,sky_temperature,,degF,32.9,Sky temperature,33
-jul,sky_temperature,,degF,38.12,Sky temperature,33
-aug,sky_temperature,,degF,40.82,Sky temperature,33
-sep,sky_temperature,,degF,27.5,Sky temperature,33
-oct,sky_temperature,,degF,14.54,Sky temperature,33
-nov,sky_temperature,,degF,4.46,Sky temperature,33
-dec,sky_temperature,,degF,-10.66,Sky temperature,33
+jan,sky_temperature,,degF,-9.04,Sky temperature,33
+feb,sky_temperature,,degF,-7.96,Sky temperature,33
+mar,sky_temperature,,degF,0.68,Sky temperature,33
+apr,sky_temperature,,degF,7.52,Sky temperature,33
+may,sky_temperature,,degF,19.94,Sky temperature,33
+jun,sky_temperature,,degF,28.94,Sky temperature,33
+jul,sky_temperature,,degF,37.04,Sky temperature,33
+aug,sky_temperature,,degF,34.52,Sky temperature,33
+sep,sky_temperature,,degF,26.42,Sky temperature,33
+oct,sky_temperature,,degF,12.74,Sky temperature,33
+nov,sky_temperature,,degF,-0.58,Sky temperature,33
+dec,sky_temperature,,degF,-9.58,Sky temperature,33

@@ -1,7 +1,7 @@
 metric_group,end_use,variant_id,units,value,source_field_id,source_label,excel_row
-site_energy,heating,code_min_boulder_co,kWh,7454.51110209,site_energy.heating,Heating,423
-site_energy,cooling,code_min_boulder_co,kWh,645.995615065,site_energy.cooling,Cooling,424
-site_energy,dhw,code_min_boulder_co,kWh,1034.548072,site_energy.dhw,DHW,425
+site_energy,heating,code_min_boulder_co,kWh,7965.94863993,site_energy.heating,Heating,423
+site_energy,cooling,code_min_boulder_co,kWh,578.151568071,site_energy.cooling,Cooling,424
+site_energy,dhw,code_min_boulder_co,kWh,1046.902884,site_energy.dhw,DHW,425
 site_energy,dishwashing,code_min_boulder_co,kWh,119.5,site_energy.dishwashing,Dishwashing,426
 site_energy,clothes_washing,code_min_boulder_co,kWh,60.5,site_energy.clothes_washing,Clothes Washing,427
 site_energy,clothes_drying,code_min_boulder_co,kWh,288.4196475,site_energy.clothes_drying,Clothes Drying,428
@@ -15,12 +15,12 @@ site_energy,phius_ext_lighting,code_min_boulder_co,kWh,38.510428,site_energy.phi
 site_energy,phius_mel,code_min_boulder_co,kWh,1788.3591584,site_energy.phius_mel,Phius MEL,436
 site_energy,aux_elec,code_min_boulder_co,kWh,9.3,site_energy.aux_elec,Aux Elec,437
 site_energy,solar_pv,code_min_boulder_co,kWh,0,site_energy.solar_pv,Solar PV,438
-primary_energy,heating,code_min_boulder_co,kWh,14909.0222042,primary_energy.heating,Heating,441
-phius_net_source_energy,heating,code_min_boulder_co,kWh,14909.0222042,primary_energy.heating,Heating,441
-primary_energy,cooling,code_min_boulder_co,kWh,1291.99123013,primary_energy.cooling,Cooling,442
-phius_net_source_energy,cooling,code_min_boulder_co,kWh,1291.99123013,primary_energy.cooling,Cooling,442
-primary_energy,dhw,code_min_boulder_co,kWh,2069.096144,primary_energy.dhw,DHW,443
-phius_net_source_energy,dhw,code_min_boulder_co,kWh,2069.096144,primary_energy.dhw,DHW,443
+primary_energy,heating,code_min_boulder_co,kWh,15931.8972799,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,code_min_boulder_co,kWh,15931.8972799,primary_energy.heating,Heating,441
+primary_energy,cooling,code_min_boulder_co,kWh,1156.30313614,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,code_min_boulder_co,kWh,1156.30313614,primary_energy.cooling,Cooling,442
+primary_energy,dhw,code_min_boulder_co,kWh,2093.805768,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,code_min_boulder_co,kWh,2093.805768,primary_energy.dhw,DHW,443
 primary_energy,dishwashing,code_min_boulder_co,kWh,239,primary_energy.dishwashing,Dishwashing,444
 phius_net_source_energy,dishwashing,code_min_boulder_co,kWh,239,primary_energy.dishwashing,Dishwashing,444
 primary_energy,clothes_washing,code_min_boulder_co,kWh,121,primary_energy.clothes_washing,Clothes Washing,445
@@ -47,9 +47,9 @@ primary_energy,aux_elec,code_min_boulder_co,kWh,18.6,primary_energy.aux_elec,Aux
 phius_net_source_energy,aux_elec,code_min_boulder_co,kWh,18.6,primary_energy.aux_elec,Aux Elec,455
 primary_energy,solar_pv,code_min_boulder_co,kWh,0,primary_energy.solar_pv,Solar PV,456
 phius_net_source_energy,solar_pv,code_min_boulder_co,kWh,0,primary_energy.solar_pv,Solar PV,456
-per,heating,code_min_boulder_co,kWh,14536.2966491,primary_energy_renewable.heating,Heating,520
-per,cooling,code_min_boulder_co,kWh,872.094080338,primary_energy_renewable.cooling,Cooling,521
-per,dhw,code_min_boulder_co,kWh,1241.4576864,primary_energy_renewable.dhw,DHW,522
+per,heating,code_min_boulder_co,kWh,15533.5998479,primary_energy_renewable.heating,Heating,520
+per,cooling,code_min_boulder_co,kWh,780.504616895,primary_energy_renewable.cooling,Cooling,521
+per,dhw,code_min_boulder_co,kWh,1256.2834608,primary_energy_renewable.dhw,DHW,522
 per,dishwashing,code_min_boulder_co,kWh,143.4,primary_energy_renewable.dishwashing,Dishwashing,523
 per,clothes_washing,code_min_boulder_co,kWh,72.6,primary_energy_renewable.clothes_washing,Clothes Washing,524
 per,clothes_drying,code_min_boulder_co,kWh,346.103577,primary_energy_renewable.clothes_drying,Clothes Drying,525
@@ -63,9 +63,9 @@ per,phius_ext_lighting,code_min_boulder_co,kWh,46.2125136,primary_energy_renewab
 per,phius_mel,code_min_boulder_co,kWh,2146.03099008,primary_energy_renewable.phius_mel,Phius MEL,533
 per,aux_elec,code_min_boulder_co,kWh,11.16,primary_energy_renewable.aux_elec,Aux Elec,534
 per,solar_pv,code_min_boulder_co,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
-co2e,heating,code_min_boulder_co,tonsCO2e,3.87098806687,co2e.heating,Heating,502
-co2e,cooling,code_min_boulder_co,tonsCO2e,0.335453429865,co2e.cooling,Cooling,503
-co2e,dhw,code_min_boulder_co,tonsCO2e,0.53722144705,co2e.dhw,DHW,504
+co2e,heating,code_min_boulder_co,tonsCO2e,4.13656800616,co2e.heating,Heating,502
+co2e,cooling,code_min_boulder_co,tonsCO2e,0.300223286302,co2e.cooling,Cooling,503
+co2e,dhw,code_min_boulder_co,tonsCO2e,0.543637069639,co2e.dhw,DHW,504
 co2e,dishwashing,code_min_boulder_co,tonsCO2e,0.06205411296,co2e.dishwashing,Dishwashing,505
 co2e,clothes_washing,code_min_boulder_co,tonsCO2e,0.03141651744,co2e.clothes_washing,Clothes Washing,506
 co2e,clothes_drying,code_min_boulder_co,tonsCO2e,0.149770923731,co2e.clothes_drying,Clothes Drying,507
@@ -79,11 +79,11 @@ co2e,phius_ext_lighting,code_min_boulder_co,tonsCO2e,0.0199977443452,co2e.phius_
 co2e,phius_mel,code_min_boulder_co,tonsCO2e,0.928661432874,co2e.phius_mel,Phius MEL,515
 co2e,aux_elec,code_min_boulder_co,tonsCO2e,0.004829315904,co2e.aux_elec,Aux Elec,516
 co2e,ipcc_limit,code_min_boulder_co,tonsCO2e,3,co2e.ipcc_limit,IPCC Limit,517
-phius_net_source_energy,total,code_min_boulder_co,kWh,25659.0490103,primary_energy.*,Primary Energy total,
+phius_net_source_energy,total,code_min_boulder_co,kWh,26570.945616,primary_energy.*,Primary Energy total,
 phius_net_source_energy,limit,code_min_boulder_co,kWh,17549.9999999,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
-site_energy,heating,as_drawn,kWh,3877.3778926,site_energy.heating,Heating,423
-site_energy,cooling,as_drawn,kWh,613.830340706,site_energy.cooling,Cooling,424
-site_energy,dhw,as_drawn,kWh,1034.548072,site_energy.dhw,DHW,425
+site_energy,heating,as_drawn,kWh,4240.40015708,site_energy.heating,Heating,423
+site_energy,cooling,as_drawn,kWh,546.351523404,site_energy.cooling,Cooling,424
+site_energy,dhw,as_drawn,kWh,1046.902884,site_energy.dhw,DHW,425
 site_energy,dishwashing,as_drawn,kWh,119.5,site_energy.dishwashing,Dishwashing,426
 site_energy,clothes_washing,as_drawn,kWh,60.5,site_energy.clothes_washing,Clothes Washing,427
 site_energy,clothes_drying,as_drawn,kWh,288.4196475,site_energy.clothes_drying,Clothes Drying,428
@@ -97,12 +97,12 @@ site_energy,phius_ext_lighting,as_drawn,kWh,38.510428,site_energy.phius_ext_ligh
 site_energy,phius_mel,as_drawn,kWh,1788.3591584,site_energy.phius_mel,Phius MEL,436
 site_energy,aux_elec,as_drawn,kWh,9.3,site_energy.aux_elec,Aux Elec,437
 site_energy,solar_pv,as_drawn,kWh,0,site_energy.solar_pv,Solar PV,438
-primary_energy,heating,as_drawn,kWh,7754.7557852,primary_energy.heating,Heating,441
-phius_net_source_energy,heating,as_drawn,kWh,7754.7557852,primary_energy.heating,Heating,441
-primary_energy,cooling,as_drawn,kWh,1227.66068141,primary_energy.cooling,Cooling,442
-phius_net_source_energy,cooling,as_drawn,kWh,1227.66068141,primary_energy.cooling,Cooling,442
-primary_energy,dhw,as_drawn,kWh,2069.096144,primary_energy.dhw,DHW,443
-phius_net_source_energy,dhw,as_drawn,kWh,2069.096144,primary_energy.dhw,DHW,443
+primary_energy,heating,as_drawn,kWh,8480.80031417,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,as_drawn,kWh,8480.80031417,primary_energy.heating,Heating,441
+primary_energy,cooling,as_drawn,kWh,1092.70304681,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,as_drawn,kWh,1092.70304681,primary_energy.cooling,Cooling,442
+primary_energy,dhw,as_drawn,kWh,2093.805768,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,as_drawn,kWh,2093.805768,primary_energy.dhw,DHW,443
 primary_energy,dishwashing,as_drawn,kWh,239,primary_energy.dishwashing,Dishwashing,444
 phius_net_source_energy,dishwashing,as_drawn,kWh,239,primary_energy.dishwashing,Dishwashing,444
 primary_energy,clothes_washing,as_drawn,kWh,121,primary_energy.clothes_washing,Clothes Washing,445
@@ -129,9 +129,9 @@ primary_energy,aux_elec,as_drawn,kWh,18.6,primary_energy.aux_elec,Aux Elec,455
 phius_net_source_energy,aux_elec,as_drawn,kWh,18.6,primary_energy.aux_elec,Aux Elec,455
 primary_energy,solar_pv,as_drawn,kWh,0,primary_energy.solar_pv,Solar PV,456
 phius_net_source_energy,solar_pv,as_drawn,kWh,0,primary_energy.solar_pv,Solar PV,456
-per,heating,as_drawn,kWh,7560.88689057,primary_energy_renewable.heating,Heating,520
-per,cooling,as_drawn,kWh,828.670959953,primary_energy_renewable.cooling,Cooling,521
-per,dhw,as_drawn,kWh,1241.4576864,primary_energy_renewable.dhw,DHW,522
+per,heating,as_drawn,kWh,8268.78030631,primary_energy_renewable.heating,Heating,520
+per,cooling,as_drawn,kWh,737.574556595,primary_energy_renewable.cooling,Cooling,521
+per,dhw,as_drawn,kWh,1256.2834608,primary_energy_renewable.dhw,DHW,522
 per,dishwashing,as_drawn,kWh,143.4,primary_energy_renewable.dishwashing,Dishwashing,523
 per,clothes_washing,as_drawn,kWh,72.6,primary_energy_renewable.clothes_washing,Clothes Washing,524
 per,clothes_drying,as_drawn,kWh,346.103577,primary_energy_renewable.clothes_drying,Clothes Drying,525
@@ -145,9 +145,9 @@ per,phius_ext_lighting,as_drawn,kWh,46.2125136,primary_energy_renewable.phius_ex
 per,phius_mel,as_drawn,kWh,2146.03099008,primary_energy_renewable.phius_mel,Phius MEL,533
 per,aux_elec,as_drawn,kWh,11.16,primary_energy_renewable.aux_elec,Aux Elec,534
 per,solar_pv,as_drawn,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
-co2e,heating,as_drawn,tonsCO2e,2.01344975511,co2e.heating,Heating,502
-co2e,cooling,as_drawn,tonsCO2e,0.318750605025,co2e.cooling,Cooling,503
-co2e,dhw,as_drawn,tonsCO2e,0.53722144705,co2e.dhw,DHW,504
+co2e,heating,as_drawn,tonsCO2e,2.20196042128,co2e.heating,Heating,502
+co2e,cooling,as_drawn,tonsCO2e,0.283710118403,co2e.cooling,Cooling,503
+co2e,dhw,as_drawn,tonsCO2e,0.543637069639,co2e.dhw,DHW,504
 co2e,dishwashing,as_drawn,tonsCO2e,0.06205411296,co2e.dishwashing,Dishwashing,505
 co2e,clothes_washing,as_drawn,tonsCO2e,0.03141651744,co2e.clothes_washing,Clothes Washing,506
 co2e,clothes_drying,as_drawn,tonsCO2e,0.149770923731,co2e.clothes_drying,Clothes Drying,507
@@ -161,11 +161,11 @@ co2e,phius_ext_lighting,as_drawn,tonsCO2e,0.0199977443452,co2e.phius_ext_lightin
 co2e,phius_mel,as_drawn,tonsCO2e,0.928661432874,co2e.phius_mel,Phius MEL,515
 co2e,aux_elec,as_drawn,tonsCO2e,0.004829315904,co2e.aux_elec,Aux Elec,516
 co2e,ipcc_limit,as_drawn,tonsCO2e,3,co2e.ipcc_limit,IPCC Limit,517
-phius_net_source_energy,total,as_drawn,kWh,18440.4520426,primary_energy.*,Primary Energy total,
+phius_net_source_energy,total,as_drawn,kWh,19056.2485609,primary_energy.*,Primary Energy total,
 phius_net_source_energy,limit,as_drawn,kWh,17549.9999999,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
-site_energy,heating,better_erv,kWh,3428.12770996,site_energy.heating,Heating,423
-site_energy,cooling,better_erv,kWh,412.737182149,site_energy.cooling,Cooling,424
-site_energy,dhw,better_erv,kWh,1034.548072,site_energy.dhw,DHW,425
+site_energy,heating,better_erv,kWh,3770.94263529,site_energy.heating,Heating,423
+site_energy,cooling,better_erv,kWh,356.773011337,site_energy.cooling,Cooling,424
+site_energy,dhw,better_erv,kWh,1046.902884,site_energy.dhw,DHW,425
 site_energy,dishwashing,better_erv,kWh,119.5,site_energy.dishwashing,Dishwashing,426
 site_energy,clothes_washing,better_erv,kWh,60.5,site_energy.clothes_washing,Clothes Washing,427
 site_energy,clothes_drying,better_erv,kWh,288.4196475,site_energy.clothes_drying,Clothes Drying,428
@@ -179,12 +179,12 @@ site_energy,phius_ext_lighting,better_erv,kWh,38.510428,site_energy.phius_ext_li
 site_energy,phius_mel,better_erv,kWh,1788.3591584,site_energy.phius_mel,Phius MEL,436
 site_energy,aux_elec,better_erv,kWh,9.3,site_energy.aux_elec,Aux Elec,437
 site_energy,solar_pv,better_erv,kWh,0,site_energy.solar_pv,Solar PV,438
-primary_energy,heating,better_erv,kWh,6856.25541992,primary_energy.heating,Heating,441
-phius_net_source_energy,heating,better_erv,kWh,6856.25541992,primary_energy.heating,Heating,441
-primary_energy,cooling,better_erv,kWh,825.474364299,primary_energy.cooling,Cooling,442
-phius_net_source_energy,cooling,better_erv,kWh,825.474364299,primary_energy.cooling,Cooling,442
-primary_energy,dhw,better_erv,kWh,2069.096144,primary_energy.dhw,DHW,443
-phius_net_source_energy,dhw,better_erv,kWh,2069.096144,primary_energy.dhw,DHW,443
+primary_energy,heating,better_erv,kWh,7541.88527058,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,better_erv,kWh,7541.88527058,primary_energy.heating,Heating,441
+primary_energy,cooling,better_erv,kWh,713.546022675,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,better_erv,kWh,713.546022675,primary_energy.cooling,Cooling,442
+primary_energy,dhw,better_erv,kWh,2093.805768,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,better_erv,kWh,2093.805768,primary_energy.dhw,DHW,443
 primary_energy,dishwashing,better_erv,kWh,239,primary_energy.dishwashing,Dishwashing,444
 phius_net_source_energy,dishwashing,better_erv,kWh,239,primary_energy.dishwashing,Dishwashing,444
 primary_energy,clothes_washing,better_erv,kWh,121,primary_energy.clothes_washing,Clothes Washing,445
@@ -211,9 +211,9 @@ primary_energy,aux_elec,better_erv,kWh,18.6,primary_energy.aux_elec,Aux Elec,455
 phius_net_source_energy,aux_elec,better_erv,kWh,18.6,primary_energy.aux_elec,Aux Elec,455
 primary_energy,solar_pv,better_erv,kWh,0,primary_energy.solar_pv,Solar PV,456
 phius_net_source_energy,solar_pv,better_erv,kWh,0,primary_energy.solar_pv,Solar PV,456
-per,heating,better_erv,kWh,6684.84903443,primary_energy_renewable.heating,Heating,520
-per,cooling,better_erv,kWh,557.195195902,primary_energy_renewable.cooling,Cooling,521
-per,dhw,better_erv,kWh,1241.4576864,primary_energy_renewable.dhw,DHW,522
+per,heating,better_erv,kWh,7353.33813881,primary_energy_renewable.heating,Heating,520
+per,cooling,better_erv,kWh,481.643565305,primary_energy_renewable.cooling,Cooling,521
+per,dhw,better_erv,kWh,1256.2834608,primary_energy_renewable.dhw,DHW,522
 per,dishwashing,better_erv,kWh,143.4,primary_energy_renewable.dishwashing,Dishwashing,523
 per,clothes_washing,better_erv,kWh,72.6,primary_energy_renewable.clothes_washing,Clothes Washing,524
 per,clothes_drying,better_erv,kWh,346.103577,primary_energy_renewable.clothes_drying,Clothes Drying,525
@@ -227,9 +227,9 @@ per,phius_ext_lighting,better_erv,kWh,46.2125136,primary_energy_renewable.phius_
 per,phius_mel,better_erv,kWh,2146.03099008,primary_energy_renewable.phius_mel,Phius MEL,533
 per,aux_elec,better_erv,kWh,11.16,primary_energy_renewable.aux_elec,Aux Elec,534
 per,solar_pv,better_erv,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
-co2e,heating,better_erv,tonsCO2e,1.78016254523,co2e.heating,Heating,502
-co2e,cooling,better_erv,tonsCO2e,0.21432669225,co2e.cooling,Cooling,503
-co2e,dhw,better_erv,tonsCO2e,0.53722144705,co2e.dhw,DHW,504
+co2e,heating,better_erv,tonsCO2e,1.95817991846,co2e.heating,Heating,502
+co2e,cooling,better_erv,tonsCO2e,0.185265545997,co2e.cooling,Cooling,503
+co2e,dhw,better_erv,tonsCO2e,0.543637069639,co2e.dhw,DHW,504
 co2e,dishwashing,better_erv,tonsCO2e,0.06205411296,co2e.dishwashing,Dishwashing,505
 co2e,clothes_washing,better_erv,tonsCO2e,0.03141651744,co2e.clothes_washing,Clothes Washing,506
 co2e,clothes_drying,better_erv,tonsCO2e,0.149770923731,co2e.clothes_drying,Clothes Drying,507
@@ -243,11 +243,11 @@ co2e,phius_ext_lighting,better_erv,tonsCO2e,0.0199977443452,co2e.phius_ext_light
 co2e,phius_mel,better_erv,tonsCO2e,0.928661432874,co2e.phius_mel,Phius MEL,515
 co2e,aux_elec,better_erv,tonsCO2e,0.004829315904,co2e.aux_elec,Aux Elec,516
 co2e,ipcc_limit,better_erv,tonsCO2e,3,co2e.ipcc_limit,IPCC Limit,517
-phius_net_source_energy,total,better_erv,kWh,17139.7653602,primary_energy.*,Primary Energy total,
+phius_net_source_energy,total,better_erv,kWh,17738.1764932,primary_energy.*,Primary Energy total,
 phius_net_source_energy,limit,better_erv,kWh,17549.9999999,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
-site_energy,heating,envelope,kWh,2460.92142222,site_energy.heating,Heating,423
-site_energy,cooling,envelope,kWh,473.109067602,site_energy.cooling,Cooling,424
-site_energy,dhw,envelope,kWh,1034.548072,site_energy.dhw,DHW,425
+site_energy,heating,envelope,kWh,2746.58252678,site_energy.heating,Heating,423
+site_energy,cooling,envelope,kWh,399.617939597,site_energy.cooling,Cooling,424
+site_energy,dhw,envelope,kWh,1046.902884,site_energy.dhw,DHW,425
 site_energy,dishwashing,envelope,kWh,119.5,site_energy.dishwashing,Dishwashing,426
 site_energy,clothes_washing,envelope,kWh,60.5,site_energy.clothes_washing,Clothes Washing,427
 site_energy,clothes_drying,envelope,kWh,288.4196475,site_energy.clothes_drying,Clothes Drying,428
@@ -261,12 +261,12 @@ site_energy,phius_ext_lighting,envelope,kWh,38.510428,site_energy.phius_ext_ligh
 site_energy,phius_mel,envelope,kWh,1788.3591584,site_energy.phius_mel,Phius MEL,436
 site_energy,aux_elec,envelope,kWh,9.3,site_energy.aux_elec,Aux Elec,437
 site_energy,solar_pv,envelope,kWh,0,site_energy.solar_pv,Solar PV,438
-primary_energy,heating,envelope,kWh,4921.84284443,primary_energy.heating,Heating,441
-phius_net_source_energy,heating,envelope,kWh,4921.84284443,primary_energy.heating,Heating,441
-primary_energy,cooling,envelope,kWh,946.218135203,primary_energy.cooling,Cooling,442
-phius_net_source_energy,cooling,envelope,kWh,946.218135203,primary_energy.cooling,Cooling,442
-primary_energy,dhw,envelope,kWh,2069.096144,primary_energy.dhw,DHW,443
-phius_net_source_energy,dhw,envelope,kWh,2069.096144,primary_energy.dhw,DHW,443
+primary_energy,heating,envelope,kWh,5493.16505356,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,envelope,kWh,5493.16505356,primary_energy.heating,Heating,441
+primary_energy,cooling,envelope,kWh,799.235879194,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,envelope,kWh,799.235879194,primary_energy.cooling,Cooling,442
+primary_energy,dhw,envelope,kWh,2093.805768,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,envelope,kWh,2093.805768,primary_energy.dhw,DHW,443
 primary_energy,dishwashing,envelope,kWh,239,primary_energy.dishwashing,Dishwashing,444
 phius_net_source_energy,dishwashing,envelope,kWh,239,primary_energy.dishwashing,Dishwashing,444
 primary_energy,clothes_washing,envelope,kWh,121,primary_energy.clothes_washing,Clothes Washing,445
@@ -293,9 +293,9 @@ primary_energy,aux_elec,envelope,kWh,18.6,primary_energy.aux_elec,Aux Elec,455
 phius_net_source_energy,aux_elec,envelope,kWh,18.6,primary_energy.aux_elec,Aux Elec,455
 primary_energy,solar_pv,envelope,kWh,0,primary_energy.solar_pv,Solar PV,456
 phius_net_source_energy,solar_pv,envelope,kWh,0,primary_energy.solar_pv,Solar PV,456
-per,heating,envelope,kWh,4798.79677332,primary_energy_renewable.heating,Heating,520
-per,cooling,envelope,kWh,638.697241262,primary_energy_renewable.cooling,Cooling,521
-per,dhw,envelope,kWh,1241.4576864,primary_energy_renewable.dhw,DHW,522
+per,heating,envelope,kWh,5355.83592722,primary_energy_renewable.heating,Heating,520
+per,cooling,envelope,kWh,539.484218456,primary_energy_renewable.cooling,Cooling,521
+per,dhw,envelope,kWh,1256.2834608,primary_energy_renewable.dhw,DHW,522
 per,dishwashing,envelope,kWh,143.4,primary_energy_renewable.dishwashing,Dishwashing,523
 per,clothes_washing,envelope,kWh,72.6,primary_energy_renewable.clothes_washing,Clothes Washing,524
 per,clothes_drying,envelope,kWh,346.103577,primary_energy_renewable.clothes_drying,Clothes Drying,525
@@ -309,9 +309,9 @@ per,phius_ext_lighting,envelope,kWh,46.2125136,primary_energy_renewable.phius_ex
 per,phius_mel,envelope,kWh,2146.03099008,primary_energy_renewable.phius_mel,Phius MEL,533
 per,aux_elec,envelope,kWh,11.16,primary_energy_renewable.aux_elec,Aux Elec,534
 per,solar_pv,envelope,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
-co2e,heating,envelope,tonsCO2e,1.27791042611,co2e.heating,Heating,502
-co2e,cooling,envelope,tonsCO2e,0.245676682204,co2e.cooling,Cooling,503
-co2e,dhw,envelope,tonsCO2e,0.53722144705,co2e.dhw,DHW,504
+co2e,heating,envelope,tonsCO2e,1.42624889013,co2e.heating,Heating,502
+co2e,cooling,envelope,tonsCO2e,0.207514115185,co2e.cooling,Cooling,503
+co2e,dhw,envelope,tonsCO2e,0.543637069639,co2e.dhw,DHW,504
 co2e,dishwashing,envelope,tonsCO2e,0.06205411296,co2e.dishwashing,Dishwashing,505
 co2e,clothes_washing,envelope,tonsCO2e,0.03141651744,co2e.clothes_washing,Clothes Washing,506
 co2e,clothes_drying,envelope,tonsCO2e,0.149770923731,co2e.clothes_drying,Clothes Drying,507
@@ -325,11 +325,11 @@ co2e,phius_ext_lighting,envelope,tonsCO2e,0.0199977443452,co2e.phius_ext_lightin
 co2e,phius_mel,envelope,tonsCO2e,0.928661432874,co2e.phius_mel,Phius MEL,515
 co2e,aux_elec,envelope,tonsCO2e,0.004829315904,co2e.aux_elec,Aux Elec,516
 co2e,ipcc_limit,envelope,tonsCO2e,3,co2e.ipcc_limit,IPCC Limit,517
-phius_net_source_energy,total,envelope,kWh,15326.0965556,primary_energy.*,Primary Energy total,
+phius_net_source_energy,total,envelope,kWh,15775.1461327,primary_energy.*,Primary Energy total,
 phius_net_source_energy,limit,envelope,kWh,17549.9999999,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
-site_energy,heating,hp_windows,kWh,2073.32035739,site_energy.heating,Heating,423
-site_energy,cooling,hp_windows,kWh,523.350638628,site_energy.cooling,Cooling,424
-site_energy,dhw,hp_windows,kWh,1034.548072,site_energy.dhw,DHW,425
+site_energy,heating,hp_windows,kWh,2335.12054014,site_energy.heating,Heating,423
+site_energy,cooling,hp_windows,kWh,438.328080185,site_energy.cooling,Cooling,424
+site_energy,dhw,hp_windows,kWh,1046.902884,site_energy.dhw,DHW,425
 site_energy,dishwashing,hp_windows,kWh,119.5,site_energy.dishwashing,Dishwashing,426
 site_energy,clothes_washing,hp_windows,kWh,60.5,site_energy.clothes_washing,Clothes Washing,427
 site_energy,clothes_drying,hp_windows,kWh,288.4196475,site_energy.clothes_drying,Clothes Drying,428
@@ -343,12 +343,12 @@ site_energy,phius_ext_lighting,hp_windows,kWh,38.510428,site_energy.phius_ext_li
 site_energy,phius_mel,hp_windows,kWh,1788.3591584,site_energy.phius_mel,Phius MEL,436
 site_energy,aux_elec,hp_windows,kWh,9.3,site_energy.aux_elec,Aux Elec,437
 site_energy,solar_pv,hp_windows,kWh,0,site_energy.solar_pv,Solar PV,438
-primary_energy,heating,hp_windows,kWh,4146.64071477,primary_energy.heating,Heating,441
-phius_net_source_energy,heating,hp_windows,kWh,4146.64071477,primary_energy.heating,Heating,441
-primary_energy,cooling,hp_windows,kWh,1046.70127726,primary_energy.cooling,Cooling,442
-phius_net_source_energy,cooling,hp_windows,kWh,1046.70127726,primary_energy.cooling,Cooling,442
-primary_energy,dhw,hp_windows,kWh,2069.096144,primary_energy.dhw,DHW,443
-phius_net_source_energy,dhw,hp_windows,kWh,2069.096144,primary_energy.dhw,DHW,443
+primary_energy,heating,hp_windows,kWh,4670.24108028,primary_energy.heating,Heating,441
+phius_net_source_energy,heating,hp_windows,kWh,4670.24108028,primary_energy.heating,Heating,441
+primary_energy,cooling,hp_windows,kWh,876.656160369,primary_energy.cooling,Cooling,442
+phius_net_source_energy,cooling,hp_windows,kWh,876.656160369,primary_energy.cooling,Cooling,442
+primary_energy,dhw,hp_windows,kWh,2093.805768,primary_energy.dhw,DHW,443
+phius_net_source_energy,dhw,hp_windows,kWh,2093.805768,primary_energy.dhw,DHW,443
 primary_energy,dishwashing,hp_windows,kWh,239,primary_energy.dishwashing,Dishwashing,444
 phius_net_source_energy,dishwashing,hp_windows,kWh,239,primary_energy.dishwashing,Dishwashing,444
 primary_energy,clothes_washing,hp_windows,kWh,121,primary_energy.clothes_washing,Clothes Washing,445
@@ -375,9 +375,9 @@ primary_energy,aux_elec,hp_windows,kWh,18.6,primary_energy.aux_elec,Aux Elec,455
 phius_net_source_energy,aux_elec,hp_windows,kWh,18.6,primary_energy.aux_elec,Aux Elec,455
 primary_energy,solar_pv,hp_windows,kWh,0,primary_energy.solar_pv,Solar PV,456
 phius_net_source_energy,solar_pv,hp_windows,kWh,0,primary_energy.solar_pv,Solar PV,456
-per,heating,hp_windows,kWh,4042.97469691,primary_energy_renewable.heating,Heating,520
-per,cooling,hp_windows,kWh,706.523362148,primary_energy_renewable.cooling,Cooling,521
-per,dhw,hp_windows,kWh,1241.4576864,primary_energy_renewable.dhw,DHW,522
+per,heating,hp_windows,kWh,4553.48505328,primary_energy_renewable.heating,Heating,520
+per,cooling,hp_windows,kWh,591.742908249,primary_energy_renewable.cooling,Cooling,521
+per,dhw,hp_windows,kWh,1256.2834608,primary_energy_renewable.dhw,DHW,522
 per,dishwashing,hp_windows,kWh,143.4,primary_energy_renewable.dishwashing,Dishwashing,523
 per,clothes_washing,hp_windows,kWh,72.6,primary_energy_renewable.clothes_washing,Clothes Washing,524
 per,clothes_drying,hp_windows,kWh,346.103577,primary_energy_renewable.clothes_drying,Clothes Drying,525
@@ -391,9 +391,9 @@ per,phius_ext_lighting,hp_windows,kWh,46.2125136,primary_energy_renewable.phius_
 per,phius_mel,hp_windows,kWh,2146.03099008,primary_energy_renewable.phius_mel,Phius MEL,533
 per,aux_elec,hp_windows,kWh,11.16,primary_energy_renewable.aux_elec,Aux Elec,534
 per,solar_pv,hp_windows,kWh,0,primary_energy_renewable.solar_pv,Solar PV,535
-co2e,heating,hp_windows,tonsCO2e,1.07663644903,co2e.heating,Heating,502
-co2e,cooling,hp_windows,tonsCO2e,0.271766189515,co2e.cooling,Cooling,503
-co2e,dhw,hp_windows,tonsCO2e,0.53722144705,co2e.dhw,DHW,504
+co2e,heating,hp_windows,tonsCO2e,1.21258438304,co2e.heating,Heating,502
+co2e,cooling,hp_windows,tonsCO2e,0.227615566538,co2e.cooling,Cooling,503
+co2e,dhw,hp_windows,tonsCO2e,0.543637069639,co2e.dhw,DHW,504
 co2e,dishwashing,hp_windows,tonsCO2e,0.06205411296,co2e.dishwashing,Dishwashing,505
 co2e,clothes_washing,hp_windows,tonsCO2e,0.03141651744,co2e.clothes_washing,Clothes Washing,506
 co2e,clothes_drying,hp_windows,tonsCO2e,0.149770923731,co2e.clothes_drying,Clothes Drying,507
@@ -407,5 +407,5 @@ co2e,phius_ext_lighting,hp_windows,tonsCO2e,0.0199977443452,co2e.phius_ext_light
 co2e,phius_mel,hp_windows,tonsCO2e,0.928661432874,co2e.phius_mel,Phius MEL,515
 co2e,aux_elec,hp_windows,tonsCO2e,0.004829315904,co2e.aux_elec,Aux Elec,516
 co2e,ipcc_limit,hp_windows,tonsCO2e,3,co2e.ipcc_limit,IPCC Limit,517
-phius_net_source_energy,total,hp_windows,kWh,14651.377568,primary_energy.*,Primary Energy total,
+phius_net_source_energy,total,hp_windows,kWh,15029.6424406,primary_energy.*,Primary Energy total,
 phius_net_source_energy,limit,hp_windows,kWh,17549.9999999,certification_limits.phius_net_source_energy_limit,PHIUS Net Source Energy Limit,371
